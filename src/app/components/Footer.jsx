@@ -233,19 +233,6 @@ export default function Footer() {
 
         {/* 4. Social Media Row: Centered recognizable icons with original brand colors */}
         <div className="mt-14 pt-6 flex items-center justify-center gap-6">
-          {/* X (formerly Twitter) - Black */}
-          <a
-            href="https://x.com/isarva"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="X (formerly Twitter)"
-            className="text-black hover:opacity-75 hover:scale-115 transition-all duration-200"
-          >
-            <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-            </svg>
-          </a>
-
           {/* Facebook - Official Blue */}
           <a
             href="https://facebook.com/isarvait"

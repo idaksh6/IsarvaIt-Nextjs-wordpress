@@ -231,7 +231,6 @@ export function generateEnhancedOrganizationSchema() {
     sameAs: [
       // Add your social media URLs here
       "https://www.linkedin.com/company/isarva",
-      "https://twitter.com/isarva",
       "https://www.facebook.com/isarva"
     ]
   };
