@@ -235,7 +235,7 @@ export default function Footer() {
         <div className="mt-14 pt-6 flex items-center justify-center gap-6">
           {/* Facebook - Official Blue */}
           <a
-            href="https://facebook.com/isarvait"
+            href="https://www.facebook.com/IsarvaInfotech"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Facebook"
@@ -261,7 +261,7 @@ export default function Footer() {
 
           {/* LinkedIn - Official Blue */}
           <a
-            href="https://linkedin.com/company/isarvait"
+            href="https://www.linkedin.com/company/isarvait"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
@@ -274,7 +274,7 @@ export default function Footer() {
 
           {/* Instagram - Official Brand Gradient */}
           <a
-            href="https://instagram.com/isarvait"
+            href="https://www.instagram.com/isarvait"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram"

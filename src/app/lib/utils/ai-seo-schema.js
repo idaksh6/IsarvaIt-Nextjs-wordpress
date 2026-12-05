@@ -230,8 +230,8 @@ export function generateEnhancedOrganizationSchema() {
     // Social media
     sameAs: [
       // Add your social media URLs here
-      "https://www.linkedin.com/company/isarva",
-      "https://www.facebook.com/isarva"
+      "https://www.linkedin.com/company/isarvait",
+      "https://www.facebook.com/IsarvaInfotech"
     ]
   };
 }
