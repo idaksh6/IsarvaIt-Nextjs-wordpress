@@ -130,6 +130,16 @@ const nextConfig = {
         destination: "/product/isarva-nethra",
         permanent: true,
       },
+      {
+        source: "/career/marketing-intern",
+        destination: "/career/digital-marketing-intern",
+        permanent: true,
+      },
+      {
+        source: "/career/ai-video-creator",
+        destination: "/career/digital-marketing-intern",
+        permanent: true,
+      },
     ];
   },
   

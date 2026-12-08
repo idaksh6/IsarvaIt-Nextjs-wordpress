@@ -548,68 +548,6 @@ export const jobsData = [
     preferredSkills: []
   },
   {
-    slug: "client-solution-executive",
-    title: "Client Solution Executive",
-    location: "Bajpe, Mangalore, India",
-    jobType: "Full-time",
-    experience: "0–3 years (Freshers Welcome)",
-    industry: "IT Consulting, Technology Solutions, and Business Services",
-    compensation: "Fixed Salary + Performance-Based Incentives",
-    category: "Marketing",
-    description: "ISARVA INFOTECH is a fast-growing technology solutions provider delivering IT Consulting, HRMS Solutions, Support & Inventory Management, Cybersecurity & Training, Industrial Automation, and International Business Solutions. We are looking for proactive and motivated individuals who can analyze the market, interact with clients, and forward qualified leads to our technical teams. This role is ideal for candidates who want to learn about industry-specific IT solutions and build a strong foundation in client engagement and consulting.",
-    responsibilities: [
-      {
-        category: "Market Research & Analysis",
-        items: [
-          "Conduct research to understand industry trends and client requirements",
-          "Share findings with the management team for strategy development"
-        ]
-      },
-      {
-        category: "Client Interaction & Engagement",
-        items: [
-          "Speak with potential clients, listen to their requirements, and document key details",
-          "Follow up regularly with clients to maintain engagement",
-          "Forward industry-specific leads to the relevant internal teams"
-        ]
-      },
-      {
-        category: "Product Understanding & Coordination",
-        items: [
-          "Learn and understand ISARVA's product portfolio: HRMS & Support Solutions, Inventory Management, Cybersecurity & Training, Industrial Automation, and International Business Solutions",
-          "Participate in product presentations and client discussions",
-          "Communicate product features effectively to prospective clients"
-        ]
-      },
-      {
-        category: "Reporting & Compliance",
-        items: [
-          "Maintain accurate records of leads, follow-ups, and client conversations in CRM tools",
-          "Prepare weekly reports on progress and share with management",
-          "Follow company policies and ensure adherence to timelines"
-        ]
-      }
-    ],
-    qualifications: {
-      education: "Bachelor's or Master's degree in Marketing, Business, IT, or related field",
-      experience: "0-3 years (Freshers are welcome to apply)"
-    },
-    requiredSkills: [
-      "Strong communication (verbal & written) and listening skills",
-      "Ability to perform market research and prepare reports",
-      "Proactive, self-motivated, and eager to learn about industry-specific solutions",
-      "Basic knowledge of CRM tools (training will be provided)",
-      "Professional approach with the ability to work under timelines"
-    ],
-    preferredSkills: [],
-    perks: [
-      "Fixed salary based on experience",
-      "Performance-based incentives and bonuses",
-      "Learning and development opportunities in IT consulting and client management",
-      "Career growth with exposure to international markets and industry-specific solutions"
-    ]
-  },
-  {
     slug: "business-development-executive",
     title: "Business Development Executive",
     location: "Bajpe, Mangalore, India",
@@ -684,71 +622,112 @@ export const jobsData = [
     preferredSkills: []
   },
   {
-    slug: "marketing-intern",
-    title: "Marketing Intern",
-    location: "Bajpe, Mangalore, India",
+    slug: "digital-marketing-intern",
+    title: "Digital Marketing Intern",
+    location: "Mangalore, Karnataka",
     jobType: "Internship",
-    experience: "Currently Pursuing MBA",
+    experience: "Fresher / Student",
+    duration: "2–3 Months",
+    workModel: "Full-time",
+    stipend: "Performance-based • PPO Opportunity",
     category: "Marketing",
-    description: "Support marketing and business development activities including lead generation, digital marketing, social media promotion, and product demonstrations.",
+    description: "ISARVA INFOTECH PVT. LTD. is a fast-growing IT solutions company based in Mangalore, specializing in website design, custom software development, mobile applications, HRMS, ERP, digital transformation, and ongoing maintenance services for educational institutions and businesses. Backed by experienced professionals in technology, branding, and business consulting, ISARVA delivers practical, scalable, and result-driven solutions that help organizations streamline operations, strengthen their digital presence, and achieve sustainable growth.\n\nWe are looking for a creative and driven Digital Marketing Intern who is passionate about online marketing and eager to create measurable business impact. You will work across multiple digital channels, supporting brand growth, lead generation, and campaign performance. This internship is ideal for candidates who want hands-on experience in real-time digital campaigns, content marketing, analytics, and performance optimization in both B2B and B2C markets.\n\nAs part of our brand expansion, we are also building a strong digital presence through educational, informative, and engaging video content across YouTube and other social media platforms. We are looking for creative individuals who are passionate about AI-powered content creation and digital storytelling, using the latest AI technologies to create professional-quality videos.\n\nYou will work closely with our marketing and leadership teams to create engaging videos that showcase technology trends, software solutions, business insights, tutorials, product demonstrations, and educational content for ISARVA's online platforms.",
     responsibilities: [
       {
-        category: "Lead Generation & Market Research",
+        category: "Digital Marketing & Campaign Execution",
         items: [
-          "Assist in identifying and researching potential clients",
-          "Support outreach activities via cold calling, LinkedIn, and email marketing",
-          "Maintain and update CRM records with lead details"
+          "Plan and execute integrated digital marketing campaigns across Email, WhatsApp, LinkedIn, Instagram, Facebook, and other relevant platforms",
+          "Manage social media activities including content planning, scheduling, publishing, and audience engagement",
+          "Conduct market research and competitor analysis to support growth and positioning strategies",
+          "Create compelling content for social media, blogs, email campaigns, landing pages, and paid advertisements",
+          "Support and optimize paid marketing campaigns (Google Ads, Meta Ads, LinkedIn Ads)",
+          "Maintain and update lead databases using CRM and marketing automation tools",
+          "Collaborate with design and development teams for creatives, website updates, and campaign landing pages",
+          "Utilize AI-powered tools such as ChatGPT, Canva AI, and Copy.ai to improve content quality and productivity",
+          "Track, measure, and analyze campaign performance using tools like Google Analytics, Meta Insights, and LinkedIn Analytics",
+          "Recommend data-driven improvements to enhance engagement, lead generation, and conversion rates"
         ]
       },
       {
-        category: "Handling & Qualifying Google Ads Leads (Inbound Marketing)",
+        category: "AI Video Content Creation & Video Production",
         items: [
-          "Qualify leads based on their business requirements and direct them to the sales team",
-          "Assist in scheduling and organizing product demonstrations"
+          "Create engaging short-form and long-form videos for YouTube, Instagram, Facebook, LinkedIn, and other social media platforms",
+          "Use AI-powered tools to generate scripts, voiceovers, visuals, animations, subtitles, and complete video edits",
+          "Convert blogs, presentations, websites, and software features into compelling video content",
+          "Design YouTube thumbnails, social media creatives, and promotional graphics using AI-assisted design tools",
+          "Edit videos with professional transitions, captions, background music, and motion graphics"
         ]
       },
       {
-        category: "Digital Marketing & Social Media Promotion",
+        category: "AI Video Strategy & YouTube SEO Optimization",
         items: [
-          "Assist in executing email marketing campaigns to nurture potential leads",
-          "Monitor social media performance and analyze engagement metrics"
+          "Optimize videos for YouTube SEO, titles, descriptions, hashtags, and audience engagement",
+          "Research trending topics in AI, technology, websites, software, startups, and digital transformation",
+          "Maintain a content calendar and ensure timely publishing of content across all digital platforms",
+          "Collaborate with the marketing and development teams to plan and execute content strategies",
+          "Continuously explore new AI tools and recommend innovative ways to improve content quality and production efficiency"
         ]
       },
       {
-        category: "Conducting Product Demonstrations & Presentations",
+        category: "AI Video Content Portfolio",
         items: [
-          "Learn and present key features of CRM, ERP, and website solutions",
-          "Assist in preparing sales materials and pitch decks",
-          "Participate in client calls and software demo sessions"
-        ]
-      },
-      {
-        category: "Sales & Marketing Support",
-        items: [
-          "Assist the Business Development team in aligning marketing strategies with sales objectives",
-          "Support in the creation of brochures, proposals, and promotional content",
-          "Help execute follow-up emails, customer engagement activities, and reporting"
-        ]
-      },
-      {
-        category: "Performance Tracking & Learning",
-        items: [
-          "Track campaign performance and report on key metrics",
-          "Learn best practices in digital marketing and sales support"
+          "Create product demos, feature explainers, client success stories, company updates, and educational videos",
+          "ISARVA will provide access to the necessary AI tools, platforms, and premium software required to complete assigned tasks and projects"
         ]
       }
     ],
     qualifications: {
-      education: "Pursuing or completed a Master's degree in Marketing, Business, IT, or a related field",
-      experience: "No prior experience required - perfect for students"
+      education: "Students or recent graduates in any discipline",
+      experience: "No prior experience required – strong interest in digital marketing and content creation is sufficient"
     },
     requiredSkills: [
-      "Strong verbal and written communication skills",
-      "Self-motivated and willing to learn in a fast-paced, target-driven environment"
+      "Passion for video editing, AI tools, social media, and digital marketing",
+      "Basic understanding of YouTube, Instagram Reels, LinkedIn, or similar platforms",
+      "Creative mindset with good storytelling and visual communication skills",
+      "Willingness to learn new AI technologies and experiment with innovative content formats",
+      "Self-motivated, proactive, and eager to learn",
+      "Good written English"
     ],
     preferredSkills: [
-      "Basic understanding of digital marketing, LinkedIn outreach, or cold calling is an advantage"
-    ]
+      "Creativity and attention to detail",
+      "Basic video editing knowledge",
+      "Interest in Artificial Intelligence and emerging technologies",
+      "Familiarity with social media trends",
+      "Basic understanding of SEO, Google Ads, Meta Ads, or CRM tools (Zoho, HubSpot)",
+      "Strong organizational and time management skills",
+      "Basic knowledge of video editing software is an added advantage but not mandatory"
+    ],
+    learnAndGain: [
+      "End-to-end exposure to digital marketing strategy, planning, and execution",
+      "Hands-on experience in social media marketing and performance marketing",
+      "Practical knowledge of SEO, content marketing, and lead generation techniques",
+      "Experience with CRM systems and marketing automation tools (e.g., Zoho, HubSpot)",
+      "Real-world understanding of campaign analytics, optimization, and ROI measurement",
+      "Exposure to AI-driven marketing workflows and automation tools"
+    ],
+    perks: [
+      "Performance-based stipend with Pre-Placement Offer (PPO) opportunity based on performance",
+      "Hands-on experience with industry-leading AI content creation tools",
+      "End-to-end video production workflow using Artificial Intelligence",
+      "Practical knowledge of YouTube growth strategies and content optimization",
+      "Real-world experience creating content for an IT company and technology brand",
+      "Exposure to digital branding, content marketing, and social media strategy",
+      "Opportunity to build an impressive professional portfolio with published work",
+      "Mentorship from experienced professionals",
+      "Internship Certificate",
+      "Letter of Recommendation (based on performance)",
+      "Potential opportunity for a full-time position based on performance"
+    ],
+    interviewProcess: [
+      "Resume Screening",
+      "Portfolio Review",
+      "Creative Assessment",
+      "HR Round"
+    ],
+    applyNote: "Please send your updated resume along with a brief note explaining your interest in the role, relevant skills, and portfolio (if available) or links to any videos or creative work you have created to:",
+    applyEmail: "hr@isarvait.com",
+    applyPhone: "8431673758",
+    applyWebsite: "https://www.isarvait.com/careers"
   },
   {
     slug: "hr-intern",
@@ -817,86 +796,6 @@ export const jobsData = [
       "Self-motivated and eager to learn in a dynamic HR environment"
     ],
     preferredSkills: []
-  },
-  {
-    slug: "ai-video-creator",
-    title: "AI Video Content Creator Intern",
-    location: "Mangaluru, Karnataka",
-    jobType: "Internship",
-    experience: "Fresher / Student",
-    duration: "2–3 Months",
-    workModel: "Full-time",
-    category: "Marketing",
-    description: "ISARVA INFO TECH PVT LTD is a fast-growing IT solutions company based in Mangaluru, specializing in website development, custom software solutions, mobile applications, HRMS, ERP, and digital transformation services. We help businesses leverage technology to improve efficiency, enhance customer experiences, and accelerate growth.\n\nAs part of our brand expansion, we are building a strong digital presence through educational, informative, and engaging video content across YouTube and other social media platforms. We are looking for creative individuals who are passionate about AI-powered content creation and digital storytelling.\n\nWe are seeking a highly creative AI Video Content Creator Intern who is passionate about using the latest AI technologies to create professional-quality videos. This role is ideal for candidates interested in content creation, video production, social media marketing, and artificial intelligence.\n\nYou will work closely with our marketing and leadership teams to create engaging videos that showcase technology trends, software solutions, business insights, tutorials, product demonstrations, and educational content for ISARVA's online platforms.",
-    responsibilities: [
-      {
-        category: "Content Creation & Video Production",
-        items: [
-          "Create engaging short-form and long-form videos for YouTube, Instagram, Facebook, LinkedIn, and other social media platforms",
-          "Use AI-powered tools to generate scripts, voiceovers, visuals, animations, subtitles, and complete video edits",
-          "Convert blogs, presentations, websites, and software features into compelling video content",
-          "Design YouTube thumbnails, social media creatives, and promotional graphics using AI-assisted design tools",
-          "Edit videos with professional transitions, captions, background music, and motion graphics"
-        ]
-      },
-      {
-        category: "Strategy & Optimization",
-        items: [
-          "Optimize videos for YouTube SEO, titles, descriptions, hashtags, and audience engagement",
-          "Research trending topics in AI, technology, websites, software, startups, and digital transformation",
-          "Maintain a content calendar and ensure timely publishing of content across all digital platforms",
-          "Collaborate with the marketing and development teams to plan and execute content strategies",
-          "Continuously explore new AI tools and recommend innovative ways to improve content quality and production efficiency"
-        ]
-      },
-      {
-        category: "Content Portfolio",
-        items: [
-          "Create product demos, feature explainers, client success stories, company updates, and educational videos",
-          "ISARVA will provide access to the necessary AI tools, platforms, and premium software required to complete assigned tasks and projects"
-        ]
-      }
-    ],
-    qualifications: {
-      education: "Students or recent graduates in any discipline",
-      experience: "No prior experience required – strong interest in content creation is sufficient"
-    },
-    requiredSkills: [
-      "Passion for video editing, AI tools, social media, and digital marketing",
-      "Basic understanding of YouTube, Instagram Reels, LinkedIn, or similar platforms",
-      "Creative mindset with good storytelling and visual communication skills",
-      "Willingness to learn new AI technologies and experiment with innovative content formats",
-      "Self-motivated, proactive, and eager to learn",
-      "Good written English"
-    ],
-    preferredSkills: [
-      "Creativity and attention to detail",
-      "Basic video editing knowledge",
-      "Interest in Artificial Intelligence and emerging technologies",
-      "Familiarity with social media trends",
-      "Strong organizational and time management skills",
-      "Basic knowledge of video editing software is an added advantage but not mandatory"
-    ],
-    perks: [
-      "Hands-on experience with industry-leading AI content creation tools",
-      "End-to-end video production workflow using Artificial Intelligence",
-      "Practical knowledge of YouTube growth strategies and content optimization",
-      "Real-world experience creating content for an IT company and technology brand",
-      "Exposure to digital branding, content marketing, and social media strategy",
-      "Opportunity to build an impressive professional portfolio with published work",
-      "Mentorship from experienced professionals",
-      "Internship Certificate",
-      "Letter of Recommendation (based on performance)",
-      "Potential opportunity for a full-time position based on performance"
-    ],
-    interviewProcess: [
-      "Resume Screening",
-      "Portfolio Review",
-      "Creative Assessment",
-      "HR Round"
-    ],
-    applyEmail: "hr@isarvait.com",
-    applyWebsite: "https://www.isarvait.com/careers"
   }
 ];
 

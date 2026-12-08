@@ -118,6 +118,12 @@ export default function JobDetailPage({ params }) {
                 <Clock className="w-5 h-5 text-[#10b981]" />
                 <span className="font-bold text-[#1a1f24]">{job.experience}</span>
               </div>
+              {job.stipend && (
+                <div className="flex items-center gap-2 px-5 py-3 bg-white rounded-xl border border-emerald-500/10 shadow-sm">
+                  <Award className="w-5 h-5 text-[#10b981]" />
+                  <span className="font-bold text-[#1a1f24]">{job.stipend}</span>
+                </div>
+              )}
             </div>
 
           </motion.div>
@@ -273,6 +279,30 @@ export default function JobDetailPage({ params }) {
                 </motion.div>
               )}
 
+              {/* What You'll Learn & Gain */}
+              {job.learnAndGain && job.learnAndGain.length > 0 && (
+                <motion.div
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  className="bg-white p-8 md:p-10 rounded-3xl border border-emerald-500/10 shadow-sm"
+                >
+                  <h2 className="font-display text-[#1a1f24] mb-6 flex items-center gap-3 text-3xl lg:text-5xl font-black leading-[1.25] lg:leading-[1.25] tracking-tighter capitalize">
+                    <div className="w-2 h-8 bg-[#10b981] rounded-full"></div>
+                    What You&apos;ll Learn & Gain
+                  </h2>
+
+                  <ul className="space-y-3">
+                    {job.learnAndGain.map((item, idx) => (
+                      <li key={idx} className="flex items-start gap-3">
+                        <CheckCircle2 className="w-5 h-5 text-[#10b981] mt-1 flex-shrink-0" />
+                        <span className="text-[#53606b] leading-relaxed font-medium">{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </motion.div>
+              )}
+
               {/* Perks (for internship) */}
               {job.perks && job.perks.length > 0 && (
                 <motion.div
@@ -339,14 +369,24 @@ export default function JobDetailPage({ params }) {
                     How to Apply
                   </h2>
                   <p className="text-[#53606b] text-lg leading-relaxed font-medium mb-4">
-                    Please send your updated resume along with your portfolio (if available) or links to any videos or creative work you have created to:
+                    {job.applyNote || "Please send your updated resume along with your portfolio (if available) or links to any videos or creative work you have created to:"}
                   </p>
-                  <a
-                    href={`mailto:${job.applyEmail}`}
-                    className="inline-flex items-center gap-2 text-[#10b981] font-bold text-lg hover:underline"
-                  >
-                    📧 {job.applyEmail}
-                  </a>
+                  <div className="flex flex-col gap-2">
+                    <a
+                      href={`mailto:${job.applyEmail}`}
+                      className="inline-flex items-center gap-2 text-[#10b981] font-bold text-lg hover:underline w-fit"
+                    >
+                      📧 {job.applyEmail}
+                    </a>
+                    {job.applyPhone && (
+                      <a
+                        href={`tel:${job.applyPhone}`}
+                        className="inline-flex items-center gap-2 text-[#10b981] font-bold text-lg hover:underline w-fit"
+                      >
+                        📞 {job.applyPhone}
+                      </a>
+                    )}
+                  </div>
                   {job.applyWebsite && (
                     <p className="mt-4 text-[#53606b] font-medium">
                       📌 Visit:{' '}
