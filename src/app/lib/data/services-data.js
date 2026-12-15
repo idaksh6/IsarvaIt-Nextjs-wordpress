@@ -1210,6 +1210,39 @@ export const servicesData = [
         answer: "Absolutely. We offer seamless migration services from platforms like WordPress, Drupal, or custom databases while preserving all your content, images, and SEO URLs."
       }
     ]
+  },
+  {
+    slug: "ai-assisted-development",
+    title: "AI-Assisted Development",
+    icon: "⚡",
+    heroImage: "/isarva-og.jpg",
+    shortDescription: "From Figma designs to flexible, editable, and production-ready WordPress websites—faster with engineering oversight.",
+    description: "Turn Figma designs and ideas into production-ready WordPress websites faster. We combine Figma MCP, coordinated specialist AI agents, custom themes, ACF dynamic content, and 5-viewport browser QA with human approval at every gate.",
+    features: [
+      {
+        title: "Figma MCP Integration",
+        description: "Direct access to Figma frames, spacing, typography, and approved assets instead of guessing from screenshots."
+      },
+      {
+        title: "Right-Fit WordPress Architecture",
+        description: "Custom themes, ACF-powered dynamic templates, core blocks, or hybrid delivery chosen per page type."
+      },
+      {
+        title: "5 Specialist Agent Roles",
+        description: "Planner, Coder, Designer, Tester, and Reviewer roles working against a real local WordPress environment."
+      },
+      {
+        title: "5-Viewport Browser QA & Quality Gates",
+        description: "Verified across 375px to 1440px viewports for visual fidelity, console errors, accessibility, SEO, and security."
+      }
+    ],
+    technologies: ["WordPress", "ACF Pro", "Figma MCP", "PHP", "WP-CLI", "React / Next.js"],
+    benefits: [
+      "Pixel-accurate Figma-to-WordPress delivery",
+      "Editable content without touching template code",
+      "Zero vendor lock-in with standard WordPress code",
+      "Human sign-off on design, code, and release"
+    ]
   }
 ];
 
