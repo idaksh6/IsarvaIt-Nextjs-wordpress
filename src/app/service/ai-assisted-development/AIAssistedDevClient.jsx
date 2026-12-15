@@ -42,8 +42,8 @@ function FAQItem({ question, answer }) {
   return (
     <div
       className={`rounded-2xl border transition-all duration-300 overflow-hidden ${open
-          ? "border-emerald-400 shadow-lg shadow-emerald-50 bg-emerald-50/20"
-          : "border-gray-200 bg-white hover:border-emerald-200"
+        ? "border-emerald-400 shadow-lg shadow-emerald-50 bg-emerald-50/20"
+        : "border-gray-200 bg-white hover:border-emerald-200"
         }`}
     >
       <button
@@ -56,8 +56,8 @@ function FAQItem({ question, answer }) {
         </span>
         <span
           className={`flex-shrink-0 w-9 h-9 rounded-xl flex items-center justify-center transition-all duration-300 ${open
-              ? "bg-emerald-600 text-white rotate-45 shadow-md shadow-emerald-500/30"
-              : "bg-gray-100 text-gray-500"
+            ? "bg-emerald-600 text-white rotate-45 shadow-md shadow-emerald-500/30"
+            : "bg-gray-100 text-gray-500"
             }`}
         >
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -642,8 +642,8 @@ export default function AIAssistedDevClient() {
                           type="button"
                           onClick={() => setActivePipeline(idx)}
                           className={`w-full text-left p-3 rounded-2xl border transition-all duration-200 cursor-pointer ${isSelected
-                              ? "bg-emerald-50 border-emerald-400 shadow-sm"
-                              : "bg-emerald-50/40 border-emerald-100 hover:border-emerald-300"
+                            ? "bg-emerald-50 border-emerald-400 shadow-sm"
+                            : "bg-emerald-50/40 border-emerald-100 hover:border-emerald-300"
                             }`}
                         >
                           <div className="flex items-center justify-between gap-3">
@@ -844,8 +844,8 @@ export default function AIAssistedDevClient() {
                       type="button"
                       onClick={() => setActiveApproach(isSelected ? null : idx)}
                       className={`w-full h-full text-left ai-card-hover rounded-2xl p-6 border flex flex-col justify-between cursor-pointer transition-all ${isSelected
-                          ? "bg-emerald-50 border-emerald-500 shadow-lg shadow-emerald-500/10"
-                          : "bg-gray-50/70 border-gray-200"
+                        ? "bg-emerald-50 border-emerald-500 shadow-lg shadow-emerald-500/10"
+                        : "bg-gray-50/70 border-gray-200"
                         }`}
                     >
                       <div>
@@ -896,8 +896,8 @@ export default function AIAssistedDevClient() {
                           <tr
                             key={idx}
                             className={`transition-colors ${highlightRow
-                                ? "bg-emerald-100/70"
-                                : "hover:bg-emerald-50/40"
+                              ? "bg-emerald-100/70"
+                              : "hover:bg-emerald-50/40"
                               }`}
                           >
                             <td className="py-4 px-6 font-bold text-gray-900">{row.pageType}</td>
@@ -1004,8 +1004,8 @@ export default function AIAssistedDevClient() {
                     type="button"
                     onClick={() => setActiveViewport(idx)}
                     className={`rounded-2xl p-5 text-center transition-all cursor-pointer border ${isSelected
-                        ? "bg-emerald-600 border-emerald-700 text-white shadow-lg shadow-emerald-600/25 -translate-y-1"
-                        : "bg-emerald-50 border-emerald-200 text-gray-900 hover:border-emerald-400"
+                      ? "bg-emerald-600 border-emerald-700 text-white shadow-lg shadow-emerald-600/25 -translate-y-1"
+                      : "bg-emerald-50 border-emerald-200 text-gray-900 hover:border-emerald-400"
                       }`}
                   >
                     <div className={`text-2xl sm:text-3xl font-black mb-1 ${isSelected ? "text-white" : "text-emerald-700"}`}>
@@ -1130,7 +1130,7 @@ export default function AIAssistedDevClient() {
                     </span>
                   </div>
                   <img
-                    src="/services/ai-assisted-development/trinaya-desktop-hero.png"
+                    src="/Services/ai-assisted-development/trinaya-desktop-hero.png"
                     alt="Trinaya Group website hero section built using AI-assisted development"
                     className="w-full h-auto block"
                   />
@@ -1151,7 +1151,7 @@ export default function AIAssistedDevClient() {
                     </span>
                   </div>
                   <img
-                    src="/services/ai-assisted-development/trinaya-desktop-services.png"
+                    src="/Services/ai-assisted-development/trinaya-desktop-services.png"
                     alt="Trinaya Group services and recent blogs sections built using AI-assisted development"
                     className="w-full h-auto block"
                   />
@@ -1166,7 +1166,7 @@ export default function AIAssistedDevClient() {
                     <span className="text-emerald-400">390px</span>
                   </div>
                   <img
-                    src="/services/ai-assisted-development/trinaya-mobile.png"
+                    src="/Services/ai-assisted-development/trinaya-mobile.png"
                     alt="Trinaya Group mobile responsive view built using AI-assisted development"
                     className="w-full h-auto block"
                   />
