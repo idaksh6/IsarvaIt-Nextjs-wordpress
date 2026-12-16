@@ -2,7 +2,7 @@ import { generateMetadata as generateSEOMetadata } from "../../../lib/utils/seo"
 import BillSoftPricingClient from "./BillSoftPricingClient";
 
 export const metadata = generateSEOMetadata({
-  title: "BillSoft Software Pricing — Billing & Multi-Branch Business Plans | Isarva Infotech",
+  title: "Billing Software Pricing — Billing & Multi-Branch Business Plans | Isarva Infotech",
   description:
     "Compare BillSoft pricing packages: Starter, Professional, and Enterprise. GST ready billing, multi-warehouse inventory management, and branch sync solutions.",
   keywords: [

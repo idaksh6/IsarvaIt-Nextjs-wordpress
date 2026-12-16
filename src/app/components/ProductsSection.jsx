@@ -76,7 +76,7 @@ const PRODUCTS = [
     textBackdrop: "from-[#F6F2FD] via-[#F6F2FD] via-68% to-transparent",
   },
   {
-    title: "BillSoft Software",
+    title: "Billing Software",
     slug: "bill-soft",
     link: "/product/bill-soft",
     description: "Simplify billing, invoicing, and business transactions.",

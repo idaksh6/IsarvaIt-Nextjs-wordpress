@@ -686,7 +686,7 @@ export const productsData = [
   },
   {
     slug: "bill-soft",
-    title: "Bill-Soft Software",
+    title: "Billing Software",
     ogImage: "/products/billsoft/Dashboard.jpg",
     category: "Billing & Inventory",
     icon: "🧾",

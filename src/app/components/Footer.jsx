@@ -51,7 +51,7 @@ export default function Footer() {
                 { label: "HRMS Software", href: "/product/hrms-software" },
                 { label: "CRM Software", href: "/product/crm-software" },
                 { label: "Support Software", href: "/product/support-software" },
-                { label: "BillSoft Software", href: "/product/bill-soft" },
+                { label: "Billing Software", href: "/product/bill-soft" },
                 { label: "Marine Service Software", href: "/product/marine-service-software" },
                 { label: "Dispatcher Panel", href: "/product/dispatcher-panel" },
 
