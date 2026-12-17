@@ -1216,32 +1216,20 @@ export const servicesData = [
     title: "AI-Assisted Development",
     icon: "⚡",
     heroImage: "/isarva-og.jpg",
-    shortDescription: "From Figma designs to flexible, editable, and production-ready WordPress websites—faster with engineering oversight.",
-    description: "Turn Figma designs and ideas into production-ready WordPress websites faster. We combine Figma MCP, coordinated specialist AI agents, custom themes, ACF dynamic content, and 5-viewport browser QA with human approval at every gate.",
+    shortDescription: "Approved designs turned into polished, editable websites faster, with engineers in charge of every release.",
+    description: "Turn approved designs into polished, editable WordPress websites faster. We pair experienced engineers with intelligent tooling, and every release is reviewed and signed off by people.",
     features: [
-      {
-        title: "Figma MCP Integration",
-        description: "Direct access to Figma frames, spacing, typography, and approved assets instead of guessing from screenshots."
-      },
-      {
-        title: "Right-Fit WordPress Architecture",
-        description: "Custom themes, ACF-powered dynamic templates, core blocks, or hybrid delivery chosen per page type."
-      },
-      {
-        title: "5 Specialist Agent Roles",
-        description: "Planner, Coder, Designer, Tester, and Reviewer roles working against a real local WordPress environment."
-      },
-      {
-        title: "5-Viewport Browser QA & Quality Gates",
-        description: "Verified across 375px to 1440px viewports for visual fidelity, console errors, accessibility, SEO, and security."
-      }
+      { title: "Faithful to Your Design", description: "What your designer approved is what your visitors see, on every screen size." },
+      { title: "Easy for Your Team to Run", description: "Simple editing screens so your team updates content without a developer." },
+      { title: "Faster Delivery", description: "Smart automation handles repetitive groundwork so projects reach launch sooner." },
+      { title: "Reviewed Before Launch", description: "Every page is inspected and approved by people before it goes live." }
     ],
-    technologies: ["WordPress", "ACF Pro", "Figma MCP", "PHP", "WP-CLI", "React / Next.js"],
+    technologies: ["WordPress", "PHP", "React / Next.js"],
     benefits: [
-      "Pixel-accurate Figma-to-WordPress delivery",
-      "Editable content without touching template code",
-      "Zero vendor lock-in with standard WordPress code",
-      "Human sign-off on design, code, and release"
+      "Faster path from design to live website",
+      "Content your team can edit without code",
+      "No lock-in: you own the site and its source",
+      "Human sign-off on design and release"
     ]
   }
 ];
