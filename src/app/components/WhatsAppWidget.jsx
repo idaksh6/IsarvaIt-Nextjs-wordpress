@@ -41,7 +41,7 @@ export default function WhatsAppWidget() {
             e.preventDefault();
             setIsOpen(false);
           }}
-          className="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-slate-800 text-white text-xs flex items-center justify-center border border-slate-700 shadow-md opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+          className="absolute -top-1.5 -right-1.5 w-6 h-6 rounded-full bg-slate-800 text-white text-xs flex items-center justify-center border border-slate-700 shadow-md opacity-0 group-hover:opacity-100 transition-opacity duration-300"
           title="Close"
           aria-label="Dismiss WhatsApp Chat"
         >

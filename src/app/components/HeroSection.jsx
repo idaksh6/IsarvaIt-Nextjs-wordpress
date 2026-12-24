@@ -101,12 +101,18 @@ function HeroSection() {
           {/* Headline */}
           <h1
             id="hero-heading"
-            className="text-[32px] sm:text-[42px] md:text-[48px] lg:text-[52px] xl:text-[56px] font-extrabold tracking-tight text-[#102A43] leading-[1.12] mb-3.5 sm:mb-4.5 font-display text-center sm:text-left"
+            className="text-[28px] sm:text-[40px] md:text-[46px] lg:text-[50px] xl:text-[54px] font-extrabold tracking-tight text-[#102A43] leading-[1.12] mb-2.5 sm:mb-3 font-display text-center sm:text-left"
           >
-            Intelligent Digital <br />
-            Solutions for a <br />
-            <span className="text-[#00A86B]">Better Tomorrow.</span>
+            Web &amp; Software <br />
+            Development Company <br />
+            <span className="text-[#00A86B]">in Mangalore</span>
           </h1>
+
+          {/* Slogan Subheading */}
+          <p className="text-[#102A43] text-[15px] sm:text-[17px] md:text-[18px] font-bold leading-snug mb-2.5 sm:mb-3 text-center sm:text-left">
+            Intelligent Digital Solutions for a{" "}
+            <span className="text-[#00A86B]">Better Tomorrow.</span>
+          </p>
 
           {/* High-Contrast Description */}
           <p className="text-slate-700 text-[14px] sm:text-base md:text-[16px] leading-relaxed max-w-[500px] mb-5 sm:mb-7 font-medium text-center sm:text-left mx-auto sm:mx-0">
@@ -228,9 +234,9 @@ function HeroSection() {
 
               {/* Right Content */}
               <div className="flex flex-col flex-grow justify-between min-w-0">
-                <h3 className="text-[#102A43] font-bold text-sm sm:text-[17px] leading-snug group-hover:text-[#00A86B] transition-colors truncate">
+                <h2 className="text-[#102A43] font-bold text-sm sm:text-[17px] leading-snug tracking-[-0.04em] group-hover:text-[#00A86B] transition-colors truncate">
                   {card.title}
-                </h3>
+                </h2>
                 <p className="text-slate-600 text-xs sm:text-[13px] leading-relaxed line-clamp-2 my-1 font-normal">
                   {card.description}
                 </p>

@@ -58,10 +58,10 @@ function ClientsSection({ data }) {
         </div>
 
         {/* Section Heading */}
-        <h3 className="text-xl sm:text-2xl lg:text-[28px] font-black text-[#102A43] tracking-tight mt-[15px] ">
+        <h2 className="text-xl sm:text-2xl lg:text-[28px] font-black text-[#102A43] leading-snug tracking-tight mt-[15px] ">
           Modern Frameworks &{" "}
           <span className="text-[#00A86B]">Proven Technologies</span>
-        </h3>
+        </h2>
       </div>
 
       {/* 2. Infinite Continuous Marquee Container */}
