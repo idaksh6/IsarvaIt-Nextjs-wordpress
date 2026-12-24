@@ -17,6 +17,7 @@ import {
 } from "../lib/utils/seo";
 import JsonLd from "../components/JsonLd";
 import AboutHeroSlider from "./AboutHeroSlider";
+import { yearsInBusinessLabel } from "../lib/company";
 
 const _aboutMeta = generateSEOMetadata({
   title: "IT Company in Mangalore",
@@ -87,7 +88,7 @@ export default function AboutPage() {
               <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-6">
                 <TrendingUp className="w-6 h-6 text-[#10b981]" />
               </div>
-              <span className="text-5xl md:text-6xl font-display font-bold mb-2">15+</span>
+              <span className="text-5xl md:text-6xl font-display font-bold mb-2">{yearsInBusinessLabel()}</span>
               <p className="text-[#FDF8F2]/60 text-sm md:text-base tracking-widest capitalize font-bold text-center lg:text-left">Years of <br className="hidden md:block" /> Expertise</p>
             </div>
 

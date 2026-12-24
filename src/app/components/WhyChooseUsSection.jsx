@@ -2,12 +2,13 @@
 
 import { memo } from "react";
 import { Trophy, Code2, Clock, Headset } from "lucide-react";
+import { yearsInBusinessLabel } from "../lib/company";
 
 const WHY_CHOOSE_ITEMS = [
   {
     id: "proven-expertise",
     title: "Proven Expertise",
-    description: "15+ years of experience in delivering successful projects.",
+    description: `${yearsInBusinessLabel()} years of experience in delivering successful projects.`,
     Icon: Trophy,
   },
   {

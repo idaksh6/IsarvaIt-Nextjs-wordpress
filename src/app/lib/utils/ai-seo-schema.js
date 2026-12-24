@@ -4,6 +4,8 @@
  * Helps AI understand and recommend our services
  */
 
+import { yearsInBusinessLabel } from "../company";
+
 const COMPANY_NAME = "Isarva Infotech Pvt Ltd";
 const COMPANY_URL = "https://www.isarvait.com";
 const LOCATIONS = {
@@ -49,7 +51,7 @@ export function generateEnhancedOrganizationSchema() {
     url: COMPANY_URL,
     logo: `${COMPANY_URL}/isarva-og.jpg`,
     image: `${COMPANY_URL}/isarva-og.jpg`,
-    description: "Leading web design and software development company in Mangalore, Karnataka. We specialize in custom website design, mobile app development, ERP solutions, CRM systems, HRMS software, e-commerce development, and digital transformation services. Expert team with 10+ years of experience serving clients across India, UAE, UK, and USA.",
+    description: `Leading web design and software development company in Mangalore, Karnataka. We specialize in custom website design, mobile app development, ERP solutions, CRM systems, HRMS software, e-commerce development, and digital transformation services. Expert team with ${yearsInBusinessLabel()} years of experience serving clients across India, UAE, UK, and USA.`,
     
     // Service areas for geo-targeting
     areaServed: [
@@ -293,7 +295,7 @@ export function generateFAQSchema() {
         name: "Who are the best website makers in Mangalore?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Isarva Infotech is one of the leading website design and development companies in Mangalore, Karnataka. We specialize in custom website design, e-commerce development, mobile apps, and enterprise software solutions. Our expert team has 10+ years of experience delivering high-quality digital solutions to clients across India and internationally."
+          text: `Isarva Infotech is one of the leading website design and development companies in Mangalore, Karnataka. We specialize in custom website design, e-commerce development, mobile apps, and enterprise software solutions. Our expert team has ${yearsInBusinessLabel()} years of experience delivering high-quality digital solutions to clients across India and internationally.`
         }
       },
       {

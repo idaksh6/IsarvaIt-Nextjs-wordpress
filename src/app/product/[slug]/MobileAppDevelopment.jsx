@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from 'react';
 import Link from '../../components/AppLink';
 import ContactFormModal from '../../components/ContactFormModal';
+import { COMPANY, yearsInBusinessLabel } from '../../lib/company';
 
 const GRAD_HERO = 'linear-gradient(135deg,#667eea 0%,#764ba2 50%,#6366f1 100%)';
 const GRAD_CARD = 'linear-gradient(145deg,rgba(99,102,241,.08),rgba(59,141,77,.06))';
@@ -39,7 +40,7 @@ const PROCESS_STEPS = [
 ];
 
 const WHY_STATS = [
-  { num: '15+', label: 'Years of Experience', desc: 'Deep expertise in mobile and web development since 2009.' },
+  { num: yearsInBusinessLabel(), label: 'Years of Experience', desc: `Deep expertise in mobile and web development since ${COMPANY.foundedYear}.` },
   { num: '50+', label: 'Apps Delivered', desc: 'Successful mobile apps across industries and use cases.' },
   { num: '100+', label: 'Happy Clients', desc: 'Trusted by startups and enterprises across the globe.' },
   { num: '24/7', label: 'Support Available', desc: 'Round-the-clock monitoring and maintenance for your apps.' },
@@ -264,7 +265,7 @@ export default function MobileAppDevelopment() {
                   </a>
                 </div>
                 <div className="flex gap-10 justify-center lg:justify-start">
-                  {[{ num: '50+', label: 'Apps Delivered' }, { num: '15+', label: 'Years Experience' }, { num: '2', label: 'Platforms, 1 Codebase' }].map(s => (
+                  {[{ num: '50+', label: 'Apps Delivered' }, { num: yearsInBusinessLabel(), label: 'Years Experience' }, { num: '2', label: 'Platforms, 1 Codebase' }].map(s => (
                     <div key={s.label}>
                       <strong className="block text-2xl lg:text-3xl font-bold text-gray-900 leading-none">{s.num}</strong>
                       <span className="text-[13px] text-gray-500 mt-1 block">{s.label}</span>

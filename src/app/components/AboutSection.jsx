@@ -3,11 +3,12 @@
 import { memo, useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import { Users, Layers, Building2, TrendingUp } from "lucide-react";
+import { yearsInBusiness } from "../lib/company";
 
 const ABOUT_STATS = [
   {
     id: "experience",
-    target: 15,
+    target: yearsInBusiness(),
     suffix: "+",
     label: "Years of Experience",
     Icon: Users,

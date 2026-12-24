@@ -10,6 +10,7 @@ import { servicesData as services } from "../lib/data/services-data";
 import { industriesData as industries } from "../lib/data/industries-data";
 import { jobsData as jobs } from "../lib/data/jobsData";
 import { getBlogPosts } from "../lib/services/blog-service";
+import { yearsInBusinessLabel } from "../lib/company";
 
 // Static Pages Data
 const staticPages = [
@@ -22,7 +23,7 @@ const staticPages = [
   {
     name: "About Us",
     slug: "/about",
-    description: "Learn about Isarva Infotech, our mission, vision, team, and 20+ years of experience in delivering world-class software solutions.",
+    description: `Learn about Isarva Infotech, our mission, vision, team, and ${yearsInBusinessLabel()} years of experience in delivering world-class software solutions.`,
     keywords: ["about", "company", "team", "mission", "vision", "who we are", "our story", "experience"]
   },
   {

@@ -2,9 +2,10 @@
 
 import React from "react";
 import { motion } from "framer-motion";
+import { yearsInBusinessLabel } from "../../lib/company";
 
 const stats = [
-  { value: "15+", label: "Years of Experience" },
+  { value: yearsInBusinessLabel(), label: "Years of Experience" },
   { value: "500+", label: "World Wide Clients" },
   { value: "1000+", label: "Successful Projects" },
   { value: "100+", label: "Industries Served" },
