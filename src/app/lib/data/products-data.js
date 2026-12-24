@@ -1111,6 +1111,7 @@ export const productsData = [
   {
     slug: "isarva-nethra",
     title: "Isarva Nethra",
+    noIndex: true,
     seoTitle: "Isarva Nethra AI Video Analytics (Coming Soon)",
     metaDescription: "Isarva Nethra is an upcoming AI computer vision platform for industrial safety, PPE checks, defect inspection and perimeter monitoring.",
     ogImage: "/products/isarva-nethra/nethra-og.jpg",
