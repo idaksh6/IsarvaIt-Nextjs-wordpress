@@ -488,13 +488,13 @@ export default function ProductDetailPremiumGodown({ product, relatedProducts, a
             <div className="max-w-5xl mx-auto p-2 bg-slate-50 rounded-3xl border border-slate-200/80 shadow-2xl overflow-hidden">
               {/* Desktop Infographic (Using smaller image sizes to avoid staging load issues) */}
               <img
-                src="/products/godown/godown_infographic_desktop.png"
+                src="/products/godown/godown_infographic_desktop.webp"
                 alt="Godown Management System Desktop Infographics"
                 className="hidden md:block w-full h-auto rounded-[1.4rem]"
               />
               {/* Mobile Infographic */}
               <img
-                src="/products/godown/godown_infographic_mobile.png"
+                src="/products/godown/godown_infographic_mobile.webp"
                 alt="Godown Management System Mobile Infographics"
                 className="block md:hidden w-full h-auto rounded-[1.4rem]"
               />

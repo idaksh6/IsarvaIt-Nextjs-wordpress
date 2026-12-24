@@ -10,7 +10,7 @@ import imgEcom from "../../../../public/products/woocommerce/Woo-commerce-slide-
 import imgRedesign from "../../../../public/website_redesign_service.png";
 import imgMaintenance from "../../../../public/web_maintenance_services.png";
 import imgUIDesign from "../../../../public/ui_design_screen_hero_1773850368381.png";
-import imgGrowth from "../../../../public/wp_growth_primary.png";
+import imgGrowth from "../../../../public/wp_growth_primary.webp";
 
 const services = [
   {

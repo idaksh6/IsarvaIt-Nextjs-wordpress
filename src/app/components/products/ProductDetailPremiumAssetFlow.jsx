@@ -57,9 +57,9 @@ const FAQS = [
 ];
 
 const CAPABILITIES = [
-  { img: "/products/assetflow/track.png", title: "Track every asset", desc: "One register for IT, equipment, and facilities with categories, locations, serial numbers, and custodians." },
-  { img: "/products/assetflow/operations.png", title: "Audit-ready operations", desc: "Full custody trail of assignments, returns, transfers, and physical audits for compliance and reviews." },
-  { img: "/products/assetflow/insights.png", title: "Smart insights", desc: "Live dashboards and CSV reports by register, location, and assignee — export when you need them." },
+  { img: "/products/assetflow/track.webp", title: "Track every asset", desc: "One register for IT, equipment, and facilities with categories, locations, serial numbers, and custodians." },
+  { img: "/products/assetflow/operations.webp", title: "Audit-ready operations", desc: "Full custody trail of assignments, returns, transfers, and physical audits for compliance and reviews." },
+  { img: "/products/assetflow/insights.webp", title: "Smart insights", desc: "Live dashboards and CSV reports by register, location, and assignee — export when you need them." },
 ];
 
 const REPORT_ITEMS = [

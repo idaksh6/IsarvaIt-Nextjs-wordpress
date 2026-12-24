@@ -2508,7 +2508,7 @@ export default function ProductDetailPremiumSupportStaging({
               <div className="absolute -inset-4 bg-gradient-to-r from-purple-500/10 to-transparent blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
               <div className="relative z-10 p-2 bg-white rounded-[2.5rem] shadow-[0_30px_100px_rgba(0,0,0,0.12)] border border-gray-100">
                 <img
-                  src="/products/support/Project info graphicsnew.png"
+                  src="/products/support/Project info graphicsnew.webp"
                   alt="ISS Workflow Desktop"
                   className="w-full h-auto rounded-[2rem]"
                 />
@@ -2525,7 +2525,7 @@ export default function ProductDetailPremiumSupportStaging({
                 className="relative p-2 bg-white rounded-3xl shadow-xl border border-gray-100"
               >
                 <img
-                  src="/products/support/iss_flow_pm_mobile.png"
+                  src="/products/support/iss_flow_pm_mobile.webp"
                   alt="ISS Project Management Flow"
                   className="w-full h-auto rounded-2xl"
                 />
@@ -2538,7 +2538,7 @@ export default function ProductDetailPremiumSupportStaging({
                 className="relative p-2 bg-white rounded-3xl shadow-xl border border-gray-100"
               >
                 <img
-                  src="/products/support/iss_flow_ticket_mobile.png"
+                  src="/products/support/iss_flow_ticket_mobile.webp"
                   alt="ISS Ticket Management Flow"
                   className="w-full h-auto rounded-2xl"
                 />

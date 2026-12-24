@@ -956,14 +956,14 @@ export default function ProductDetailPremiumBillSoft({
                         <div className="relative rounded-[2.5rem] overflow-hidden border border-gray-100 shadow-2xl bg-white p-2 ">
                           <div className="hidden lg:block relative w-full overflow-hidden rounded-[2rem]">
                             <img
-                              src="/products/billsoft/what_billsoft_covers.png"
+                              src="/products/billsoft/what_billsoft_covers.webp"
                               alt="What BillSoft Covers"
                               className="w-full h-auto object-cover"
                             />
                           </div>
                           <div className="lg:hidden relative w-full overflow-hidden rounded-[2rem]">
                             <img
-                              src="/products/billsoft/what_billsoft_covers_mobile_view.png"
+                              src="/products/billsoft/what_billsoft_covers_mobile_view.webp"
                               alt="What BillSoft Covers"
                               className="w-full h-auto object-cover"
                             />

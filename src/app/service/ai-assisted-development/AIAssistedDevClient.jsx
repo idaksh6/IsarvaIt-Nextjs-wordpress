@@ -416,7 +416,7 @@ export default function AIAssistedDevClient() {
                     <span className="ml-3 text-[11px] text-gray-500 truncate">A live site we delivered</span>
                   </div>
                   <img
-                    src="/Services/ai-assisted-development/trinaya-desktop-hero.png"
+                    src="/Services/ai-assisted-development/trinaya-desktop-hero.webp"
                     alt="Homepage of a website delivered with AI-assisted development"
                     className="w-full h-auto block"
                   />
@@ -582,7 +582,7 @@ export default function AIAssistedDevClient() {
                     <span className="ml-3 text-[11px] text-gray-500 truncate">trinayagroup.com</span>
                   </div>
                   <img
-                    src="/Services/ai-assisted-development/trinaya-desktop-services.png"
+                    src="/Services/ai-assisted-development/trinaya-desktop-services.webp"
                     alt="Services and blog sections of the Trinaya Group website"
                     className="w-full h-auto block lg:flex-1 lg:min-h-0 lg:object-cover lg:object-top"
                   />

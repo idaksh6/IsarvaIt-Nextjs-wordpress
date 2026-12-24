@@ -29,7 +29,7 @@ const CARD_BASE =
 const ICON_SIZE = "w-6 h-6";
 const ICON_STROKE = 2;
 
-const HERO_IMAGE = "/images/quality-policy/hero-banner.png";
+const HERO_IMAGE = "/images/quality-policy/hero-banner.webp";
 
 /* ── SEO: noindex + nofollow ─────────────────────────────── */
 export const metadata = generateSEOMetadata({

@@ -400,7 +400,7 @@ export default function ProductDetailPremiumAssociation({ product, relatedProduc
             <div className="relative lg:sticky lg:top-28 lg:self-start">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl bg-white border border-slate-100 p-2">
                 <img
-                  src="/products/membership-management/membership_dashboard.png"
+                  src="/products/membership-management/membership_dashboard.webp"
                   alt="Onboarding and Management Panel"
                   className="w-full h-auto object-cover rounded-2xl block"
                 />

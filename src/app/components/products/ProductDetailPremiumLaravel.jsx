@@ -381,7 +381,7 @@ export default function ProductDetailPremiumLaravel({
             </div>
             <div className="flex justify-center">
               <img
-                src="/products/laravel/figma_to_laravel.png"
+                src="/products/laravel/figma_to_laravel.webp"
                 alt="Custom requirements to custom Laravel software"
                 className="lv-figma-main-img"
               />

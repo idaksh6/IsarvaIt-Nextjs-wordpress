@@ -202,7 +202,7 @@ const products = [
       "Comprehensive Association Membership Management System with automated renewals, admin controls, direct printing, and digital library features.",
     gradient: "#d946ef",
     image:
-      "/products/membership-management/membership_dashboard.png",
+      "/products/membership-management/membership_dashboard.webp",
     badge: "New",
   },
 ];

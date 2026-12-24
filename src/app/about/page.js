@@ -86,7 +86,7 @@ export default function AboutPage() {
 
             {/* Full Width Image Content */}
             <div className="relative w-full h-[220px] sm:h-[300px] md:h-[450px] rounded-[2rem] md:rounded-[3rem] overflow-hidden mb-12 md:mb-16 shadow-2xl ring-4 ring-white/50">
-              <Image src="/enterprise-transformation-bg.png" alt="Digital Excellence" fill sizes="(max-width: 1024px) 100vw, 60vw" className="object-cover" />
+              <Image src="/enterprise-transformation-bg.webp" alt="Digital Excellence" fill sizes="(max-width: 1024px) 100vw, 60vw" className="object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#16423C]/90 via-transparent to-transparent flex items-end p-6 md:p-12">
                 <div className="flex flex-col">
                   <h3 className="text-white font-display leading-[1]">Crafting the Future of Enterprise Solutions.</h3>
@@ -239,7 +239,7 @@ export default function AboutPage() {
               <div className="relative w-full rounded-[4rem] overflow-hidden shadow-2xl ring-1 ring-[#10b981]/10">
                 <div className="pb-[100%] lg:pb-[95%]"></div>
                 <div className="absolute inset-0">
-                  <Image src="/globe-final-hd.png" alt="Digital Impact" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
+                  <Image src="/globe-final-hd.webp" alt="Digital Impact" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
                   <div className="absolute inset-0 bg-gradient-to-r from-[#10b981]/10 to-transparent pointer-events-none"></div>
                 </div>
               </div>
@@ -287,7 +287,7 @@ export default function AboutPage() {
             </div>
             <div className="lg:w-2/5 relative lg:block hidden">
               <div className="relative w-full h-[300px] md:h-[400px] rounded-[3rem] overflow-hidden shadow-2xl ring-4 ring-white/50">
-                <Image src="/about_tech_light_v2.png" alt="Our Tech Culture" fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" />
+                <Image src="/about_tech_light_v2.webp" alt="Our Tech Culture" fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" />
               </div>
               <div className="absolute -top-6 -right-6 w-24 h-24 bg-[#10b981] lg:flex hidden rounded-2xl  items-center justify-center text-white shadow-2xl transform rotate-12">
                 <Briefcase className="w-10 h-10" />

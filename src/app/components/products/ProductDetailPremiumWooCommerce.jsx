@@ -667,7 +667,7 @@ export default function ProductDetailPremiumWooCommerce({ product, relatedProduc
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
               <div className="wcs-fade-left relative order-2 lg:order-1">
                 <div className="rounded-3xl overflow-hidden" style={{ boxShadow: "0 32px 80px rgba(168,85,247,0.15)" }}>
-                  <img src="/products/woocommerce/woocommerce-core-staging.png" alt="WooCommerce Business Dashboard" className="w-full h-auto object-cover" />
+                  <img src="/products/woocommerce/woocommerce-core-staging.webp" alt="WooCommerce Business Dashboard" className="w-full h-auto object-cover" />
                 </div>
                 <div className="absolute -top-8 -left-8 w-32 h-32 rounded-full blur-3xl pointer-events-none" style={{ background: CLR.purple, opacity: 0.1 }} />
                 <div className="absolute -bottom-8 -right-8 w-44 h-44 rounded-full blur-3xl pointer-events-none" style={{ background: CLR.purpleDark, opacity: 0.08 }} />

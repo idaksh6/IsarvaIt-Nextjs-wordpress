@@ -58,7 +58,7 @@ const PartnerCTA = ({ onApply }: { onApply: () => void }) => {
               WebkitMaskImage: 'radial-gradient(ellipse at center, black 20%, transparent 85%)'
             }}
           >
-            <Image src="/partners/hero-banner.png" alt="" fill sizes="600px" className="object-contain" />
+            <Image src="/partners/hero-banner.webp" alt="" fill sizes="600px" className="object-contain" />
           </motion.div>
 
           <motion.div
@@ -70,7 +70,7 @@ const PartnerCTA = ({ onApply }: { onApply: () => void }) => {
               WebkitMaskImage: 'radial-gradient(ellipse at center, black 20%, transparent 85%)'
             }}
           >
-            <Image src="/partners/hero-banner.png" alt="" fill sizes="600px" className="object-contain" />
+            <Image src="/partners/hero-banner.webp" alt="" fill sizes="600px" className="object-contain" />
           </motion.div>
 
           <div className="relative z-10 w-full flex flex-col items-center">
