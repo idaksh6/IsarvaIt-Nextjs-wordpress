@@ -1070,22 +1070,6 @@ export const servicesData = [
     ]
   },
   {
-    slug: "wordpress-development-staging",
-    title: "WordPress Development Staging",
-    icon: "📝",
-    heroImage: "/wp_hero_aurora.png",
-    shortDescription: "Reviewing the new WordPress Ecosystem design",
-    description: "This is a staging environment for the new premium WordPress service layout.",
-    features: [
-      { title: "Review New Layout", description: "Auditing the visual flow and background rhythm." },
-      { title: "Verify Bento Grid", description: "Ensuring all capabilities are mapped correctly." }
-    ],
-    technologies: ["Next.js", "Tailwind", "Framer Motion"],
-    benefits: [
-      { title: "Iterative Feedback", description: "Design changes can be tested here before production deployment." }
-    ]
-  },
-  {
     slug: "news-and-magazine-portal",
     title: "News and Magazine Portal",
     icon: "📰",

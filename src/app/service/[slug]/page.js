@@ -88,11 +88,6 @@ export default async function ServiceDetailPage({ params }) {
     return <WordPressDevelopmentPremiumStaging service={service} servicesData={servicesData} />;
   }
 
-  // ── Premium page for WordPress Development STAGING ────────────────
-  if (slug === "wordpress-development-staging") {
-    return <WordPressDevelopmentPremiumStaging service={service} servicesData={servicesData} />;
-  }
-
   // ── Premium page for News and Magazine Portal ──────────────
   if (slug === "news-and-magazine-portal") {
     return <NewsAndMagazinePortal service={service} servicesData={servicesData} />;
@@ -148,7 +143,7 @@ export default async function ServiceDetailPage({ params }) {
 
   // Get related services (3 random services excluding current and hidden services)
   const relatedServices = servicesData
-    .filter(s => s.slug !== service.slug)
+    .filter(s => s.slug !== service.slug && !s.slug?.includes("-staging") && !s.noIndex)
     .sort(() => 0.5 - Math.random())
     .slice(0, 3);
 

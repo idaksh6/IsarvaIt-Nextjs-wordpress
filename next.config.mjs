@@ -71,6 +71,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: "/service/wordpress-development-staging",
+        destination: "/service/wordpress-development",
+        permanent: true,
+      },
+      {
         source: "/wordpress-maintenance",
         destination: "/service/wordpress-development",
         permanent: true,
