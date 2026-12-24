@@ -1,6 +1,21 @@
 import Image from "next/image";
 import Link from "../components/AppLink";
-import { generateMetadata as generateSEOMetadata } from "../lib/utils/seo";
+import {
+  Users,
+  Lightbulb,
+  TrendingUp,
+  Sparkles,
+  Cpu,
+  RefreshCcw,
+  CheckCircle2,
+  Briefcase
+} from "lucide-react";
+import {
+  generateMetadata as generateSEOMetadata,
+  generateAboutPageSchema,
+  generateBreadcrumbListSchema,
+} from "../lib/utils/seo";
+import JsonLd from "../components/JsonLd";
 import AboutHeroSlider from "./AboutHeroSlider";
 
 const _aboutMeta = generateSEOMetadata({
@@ -26,8 +41,20 @@ export const metadata = {
 };
 
 export default function AboutPage() {
+  const aboutSchema = generateAboutPageSchema({
+    title: "About Isarva Infotech | IT Company in Mangalore",
+    description: "Meet Isarva Infotech, a software and web development company in Mangalore. See how we work, what we build and the industries we serve.",
+    url: "/about",
+  });
+  const breadcrumbSchema = generateBreadcrumbListSchema([
+    { name: "Home", url: "/" },
+    { name: "About", url: "/about" },
+  ]);
+
   return (
     <div className="bg-[#FDF8F2] overflow-hidden font-sans text-[#1a1f24]">
+      <JsonLd data={aboutSchema} />
+      <JsonLd data={breadcrumbSchema} />
 
       {/* 1. HERO SECTION */}
       <section className="relative pt-36 lg:pt-48 pb-12 lg:pb-16 overflow-hidden bg-gradient-to-b from-[#F0F7F4] to-[#FDF8F2]">

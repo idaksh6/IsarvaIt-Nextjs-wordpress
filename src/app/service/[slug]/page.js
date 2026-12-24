@@ -17,6 +17,7 @@ import {
   generateServiceSchema,
   generateServiceBreadcrumbSchema,
 } from "../../lib/utils/seo";
+import JsonLd from "../../components/JsonLd";
 import NewsAndMagazinePortal from "./NewsAndMagazinePortal";
 import ErpServicesPremium from "./ErpServicesPremium";
 
@@ -78,19 +79,40 @@ export default async function ServiceDetailPage({ params }) {
   const featuresMainRowCount = hasLgOrphanFeatureRow ? service.features.length - lgFeatureRemainder : service.features.length;
   const featuresOrphanRow = hasLgOrphanFeatureRow ? service.features.slice(featuresMainRowCount) : [];
 
+  const serviceSchema = generateServiceSchema(service);
+  const breadcrumbSchema = generateServiceBreadcrumbSchema(service);
+
   // ── Premium page for Website Services ──────────────────────
   if (slug === "website-services") {
-    return <WebsiteServicesPremium service={service} servicesData={servicesData} />;
+    return (
+      <>
+        <JsonLd data={serviceSchema} />
+        <JsonLd data={breadcrumbSchema} />
+        <WebsiteServicesPremium service={service} servicesData={servicesData} />
+      </>
+    );
   }
 
   // ── Premium page for WordPress Development ──────────────────────
   if (slug === "wordpress-development") {
-    return <WordPressDevelopmentPremiumStaging service={service} servicesData={servicesData} />;
+    return (
+      <>
+        <JsonLd data={serviceSchema} />
+        <JsonLd data={breadcrumbSchema} />
+        <WordPressDevelopmentPremiumStaging service={service} servicesData={servicesData} />
+      </>
+    );
   }
 
   // ── Premium page for News and Magazine Portal ──────────────
   if (slug === "news-and-magazine-portal") {
-    return <NewsAndMagazinePortal service={service} servicesData={servicesData} />;
+    return (
+      <>
+        <JsonLd data={serviceSchema} />
+        <JsonLd data={breadcrumbSchema} />
+        <NewsAndMagazinePortal service={service} servicesData={servicesData} />
+      </>
+    );
   }
 
   // ── Premium page for ERP Services ───────────────────────────
@@ -100,14 +122,8 @@ export default async function ServiceDetailPage({ params }) {
 
     return (
       <>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-        />
+        <JsonLd data={serviceSchema} />
+        <JsonLd data={breadcrumbSchema} />
         <ErpServicesPremium service={service} servicesData={servicesData} />
       </>
     );
@@ -124,14 +140,8 @@ export default async function ServiceDetailPage({ params }) {
 
     return (
       <>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-        />
+        <JsonLd data={serviceSchema} />
+        <JsonLd data={breadcrumbSchema} />
         <ProductDetailPremiumLaravel
           product={service}
           allProducts={servicesData}
@@ -149,6 +159,8 @@ export default async function ServiceDetailPage({ params }) {
 
   return (
     <div className="bg-white">
+      <JsonLd data={serviceSchema} />
+      <JsonLd data={breadcrumbSchema} />
       {/* Hero Section */}
       <section
         className="relative pt-32 lg:pt-40 pb-12 lg:pb-16 overflow-hidden bg-gradient-to-br from-emerald-50 via-teal-50 to-white"

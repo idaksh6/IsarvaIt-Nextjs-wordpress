@@ -284,6 +284,7 @@ export function generateOrganizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": ORG_ID,
     name: SITE_NAME,
     url: SITE_URL,
     logo: `${SITE_URL}/isarva-og.jpg`,
@@ -298,9 +299,6 @@ export function generateOrganizationSchema() {
       telephone: "+919902863697",
       contactType: "Customer Service",
     },
-    sameAs: [
-      // Add social media URLs here
-    ],
   };
 }
 
@@ -358,62 +356,181 @@ export function generateServiceBreadcrumbSchema(service) {
   };
 }
 
+export function generateBreadcrumbListSchema(items = []) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((entry, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: entry.name,
+      item: toAbsoluteUrl(entry.url),
+    })),
+  };
+}
+
+export function generateIndustryBreadcrumbSchema(industry) {
+  return generateBreadcrumbListSchema([
+    { name: "Home", url: SITE_URL },
+    { name: "Industries", url: "/industries" },
+    { name: industry.title, url: `/industry/${industry.slug}` },
+  ]);
+}
+
 export function generateServiceSchema(service) {
   const serviceUrl = `${SITE_URL}/service/${service.slug}`;
-  return {
+  const description = service.metaDescription || service.shortDescription || service.description;
+  const keywords = normalizeKeywords(service.keywords);
+  const price = extractNumericPrice(service.price);
+
+  const schema = {
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": `${serviceUrl}#service`,
-    name: service.seoTitle || service.title,
-    alternateName: service.title,
-    description: service.metaDescription || service.shortDescription || service.description,
+    name: service.title || service.seoTitle,
     url: serviceUrl,
     serviceType: service.title,
-    keywords: (service.keywords || []).join(", "),
-    provider: {
-      "@type": "Organization",
-      name: SITE_NAME,
-      url: SITE_URL,
-    },
+    provider: getOrganizationRef(),
     areaServed: [
       { "@type": "Country", name: "India" },
       { "@type": "Country", name: "United States" },
       { "@type": "Country", name: "United Kingdom" },
       { "@type": "Country", name: "United Arab Emirates" },
     ],
-    offers: {
+  };
+
+  if (description) schema.description = description;
+  if (keywords) schema.keywords = keywords;
+  if (price !== null) {
+    schema.offers = {
       "@type": "Offer",
-      priceCurrency: "INR",
+      price,
+      priceCurrency: service.priceCurrency || "INR",
       availability: "https://schema.org/InStock",
       url: `${SITE_URL}/contact`,
-    },
-  };
+    };
+  }
+
+  return schema;
 }
 
 export function generateProductSchema(product) {
   const productUrl = `${SITE_URL}/product/${product.slug}`;
-  return {
+  const description = product.metaDescription || product.shortDescription || product.description;
+  const keywords = normalizeKeywords(product.keywords);
+  const price = extractNumericPrice(product.price);
+
+  const schema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: product.seoTitle || product.title,
-    alternateName: product.title,
-    description: product.metaDescription || product.shortDescription || product.description,
+    "@id": `${productUrl}#software`,
+    name: product.title || product.seoTitle,
     url: productUrl,
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web",
-    featureList: product.features,
-    keywords: (product.keywords || []).join(", "),
-    provider: {
-      "@type": "Organization",
+    provider: getOrganizationRef(),
+  };
+
+  if (description) schema.description = description;
+  if (Array.isArray(product.features) && product.features.length > 0) {
+    schema.featureList = product.features;
+  }
+  if (keywords) schema.keywords = keywords;
+  if (price !== null) {
+    schema.offers = {
+      "@type": "Offer",
+      price,
+      priceCurrency: product.priceCurrency || "INR",
+      availability: "https://schema.org/InStock",
+      url: `${SITE_URL}/contact`,
+    };
+  }
+
+  return schema;
+}
+
+export function generateCaseStudySchema({
+  title,
+  description,
+  url,
+  image,
+  datePublished,
+  dateModified,
+} = {}) {
+  const canonicalUrl = toAbsoluteUrl(url);
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${canonicalUrl}#article`,
+    headline: title,
+    url: canonicalUrl,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": canonicalUrl,
+    },
+    author: getOrganizationRef(),
+    publisher: {
+      ...getOrganizationRef(),
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}/isarva-og.jpg`,
+      },
+    },
+  };
+
+  if (description) schema.description = description;
+  if (image) schema.image = encodeURI(decodeURI(toAbsoluteUrl(image)));
+  if (datePublished) schema.datePublished = datePublished;
+  if (dateModified) schema.dateModified = dateModified;
+
+  return schema;
+}
+
+export function generateAboutPageSchema({
+  title = `About ${SITE_NAME}`,
+  description = DEFAULT_DESCRIPTION,
+  url = "/about",
+} = {}) {
+  const canonicalUrl = toAbsoluteUrl(url);
+  return {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "@id": `${canonicalUrl}#aboutpage`,
+    name: title,
+    description,
+    url: canonicalUrl,
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": WEBSITE_ID,
       name: SITE_NAME,
       url: SITE_URL,
     },
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "INR",
-      availability: "https://schema.org/InStock",
-      url: `${SITE_URL}/contact`,
+    about: getOrganizationRef(),
+    mainEntity: getOrganizationRef(),
+  };
+}
+
+export function generateContactPageSchema({
+  title = `Contact ${SITE_NAME}`,
+  description = DEFAULT_DESCRIPTION,
+  url = "/contact",
+} = {}) {
+  const canonicalUrl = toAbsoluteUrl(url);
+  return {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": `${canonicalUrl}#contactpage`,
+    name: title,
+    description,
+    url: canonicalUrl,
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": WEBSITE_ID,
+      name: SITE_NAME,
+      url: SITE_URL,
     },
+    about: getOrganizationRef(),
+    mainEntity: getOrganizationRef(),
   };
 }
 

@@ -1,5 +1,10 @@
 import AIAssistedDevClient from "./AIAssistedDevClient";
-import { generateMetadata as generateSEOMetadata } from "../../lib/utils/seo";
+import {
+  generateMetadata as generateSEOMetadata,
+  generateServiceSchema,
+  generateServiceBreadcrumbSchema,
+} from "../../lib/utils/seo";
+import JsonLd from "../../components/JsonLd";
 
 const _aiDevMeta = generateSEOMetadata({
   title: "AI-Assisted WordPress Website Development",
@@ -31,5 +36,25 @@ export const metadata = {
 };
 
 export default function AIAssistedDevelopmentPage() {
-  return <AIAssistedDevClient />;
+  const service = {
+    slug: "ai-assisted-development",
+    title: "AI-Assisted Website Development",
+    description:
+      "Turn approved designs into editable WordPress websites faster, with experienced engineers reviewing every release. Share your design.",
+    keywords: [
+      "AI-assisted development",
+      "AI-assisted WordPress development",
+      "Figma to WordPress",
+      "custom WordPress development",
+      "AI web development company",
+    ],
+  };
+
+  return (
+    <>
+      <JsonLd data={generateServiceSchema(service)} />
+      <JsonLd data={generateServiceBreadcrumbSchema(service)} />
+      <AIAssistedDevClient />
+    </>
+  );
 }

@@ -1,7 +1,12 @@
 import Link from "../components/AppLink";
 import ContactForm from "../components/ContactForm";
 import StickyContactInfoV2 from "../components/StickyContactInfoV2";
-import { generateMetadata as generateSEOMetadata } from "../lib/utils/seo";
+import {
+  generateMetadata as generateSEOMetadata,
+  generateContactPageSchema,
+  generateBreadcrumbListSchema,
+} from "../lib/utils/seo";
+import JsonLd from "../components/JsonLd";
 
 const _contactMeta = generateSEOMetadata({
   title: "Mangalore & Bangalore",
@@ -103,8 +108,20 @@ export default function Contact() {
     },
   ];
 
+  const contactSchema = generateContactPageSchema({
+    title: "Contact Isarva Infotech | Mangalore & Bangalore",
+    description: "Contact Isarva Infotech about web, mobile or software projects. Call +91 99028 63697, email marketing@isarvait.com or send us your requirement.",
+    url: "/contact",
+  });
+  const breadcrumbSchema = generateBreadcrumbListSchema([
+    { name: "Home", url: "/" },
+    { name: "Contact", url: "/contact" },
+  ]);
+
   return (
     <div className="bg-white overflow-hidden">
+      <JsonLd data={contactSchema} />
+      <JsonLd data={breadcrumbSchema} />
       {/* Contact Section with Banner Gradient */}
       <section className="relative pt-32 lg:pt-40 pb-10 lg:pb-20 bg-gradient-to-b from-[#d4f4dd] via-[#defae4] to-white">
         {/* Background Decorations - Wrapped to contain overflow without breaking sticky */}

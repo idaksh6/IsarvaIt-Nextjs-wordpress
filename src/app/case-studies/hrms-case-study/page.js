@@ -1,5 +1,10 @@
 import HrmsCaseStudyClient from "./HrmsCaseStudyClient";
-import { generateMetadata as generateSEOMetadata } from "../../lib/utils/seo";
+import {
+  generateMetadata as generateSEOMetadata,
+  generateCaseStudySchema,
+  generateBreadcrumbListSchema,
+} from "../../lib/utils/seo";
+import JsonLd from "../../components/JsonLd";
 
 const _caseMeta = generateSEOMetadata({
   title: "HRMS Case Study: Construction Payroll",
@@ -22,5 +27,23 @@ export const metadata = {
 };
 
 export default function HrmsCaseStudyPage() {
-  return <HrmsCaseStudyClient />;
+  const articleSchema = generateCaseStudySchema({
+    title: "Transforming Construction Workforce Management",
+    description: "How Isarva HRMS replaced manual Excel work with automated HR and payroll for a construction company. See the problem, solution and results.",
+    url: "/case-studies/hrms-case-study",
+    image: "/isarva-og.jpg",
+  });
+  const breadcrumbSchema = generateBreadcrumbListSchema([
+    { name: "Home", url: "/" },
+    { name: "Case Studies", url: "/case-studies" },
+    { name: "HRMS Case Study", url: "/case-studies/hrms-case-study" },
+  ]);
+
+  return (
+    <>
+      <JsonLd data={articleSchema} />
+      <JsonLd data={breadcrumbSchema} />
+      <HrmsCaseStudyClient />
+    </>
+  );
 }

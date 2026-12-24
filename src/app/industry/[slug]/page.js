@@ -2,7 +2,11 @@ import Link from "../../components/AppLink";
 import { notFound } from "next/navigation";
 import { getIndustryBySlug, getAllIndustrySlugs, industriesData } from "../../lib/data/industries-data";
 import IndustryDetailClient from "./IndustryDetailClient";
-import { generateIndustryMetadata } from "../../lib/utils/seo";
+import {
+  generateIndustryMetadata,
+  generateIndustryBreadcrumbSchema,
+} from "../../lib/utils/seo";
+import JsonLd from "../../components/JsonLd";
 
 export async function generateStaticParams() {
   return getAllIndustrySlugs().map((slug) => ({
@@ -241,8 +245,11 @@ export default async function IndustryDetailPage({ params }) {
     return <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />;
   };
 
+  const breadcrumbSchema = generateIndustryBreadcrumbSchema(industry);
+
   return (
     <div className="bg-white">
+      <JsonLd data={breadcrumbSchema} />
       {/* Hero Section */}
       <section
         className={`relative pt-32 lg:pt-40 pb-12 lg:pb-16 overflow-hidden bg-gradient-to-b ${industry.softColor}`}
