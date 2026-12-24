@@ -15,9 +15,6 @@ import { fetchPosts } from "./lib/api/wordpress-api";
 import { generateMetadata as generateSEOMetadata, generateOrganizationSchema } from "./lib/utils/seo";
 import {
   generateEnhancedOrganizationSchema,
-  generateLocalBusinessSchema,
-  generateProfessionalServiceSchema,
-  generateFAQSchema
 } from "./lib/utils/ai-seo-schema";
 
 export const metadata = generateSEOMetadata({
@@ -132,30 +129,15 @@ export default async function HomePage() {
   const servicesData = sections.services;
   const techStackData = sections.techStack;
 
-  // Generate comprehensive AI-optimized schemas
+  // Generate clean, policy-compliant Organization schema
   const enhancedOrgSchema = generateEnhancedOrganizationSchema();
-  const localBusinessSchema = generateLocalBusinessSchema();
-  const professionalServiceSchema = generateProfessionalServiceSchema();
-  const faqSchema = generateFAQSchema();
 
   return (
     <div className="relative min-h-screen">
-      {/* Comprehensive JSON-LD Schema for AI SEO */}
+      {/* JSON-LD Schema */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(enhancedOrgSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(professionalServiceSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <div className="relative">
         <HeroSection data={heroData} />
