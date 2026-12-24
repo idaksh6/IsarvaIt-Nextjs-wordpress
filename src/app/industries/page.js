@@ -3,8 +3,8 @@ import IndustriesListClient from "./IndustriesListClient";
 import { generateMetadata as generateSEOMetadata } from "../lib/utils/seo";
 
 export const metadata = generateSEOMetadata({
-  title: "Industries We Serve - Expert Solutions Across Sectors",
-  description: "Delivering specialized technology solutions across Banking, Healthcare, Education, Manufacturing, Insurance, Media, and BPO industries.",
+  title: "IT Solutions by Industry",
+  description: "Software solutions for banking, healthcare, education, insurance, manufacturing, media, BPO and restaurants. See how Isarva can help your sector.",
   keywords: ["industries", "verticals", "banking IT", "healthcare software", "education technology", "manufacturing solution"],
   url: "/industries",
   image: "https://www.isarvait.com/isarva-og.jpg",

@@ -1,10 +1,10 @@
 import CybersecurityPremium from "./CybersecurityPremium";
 import { generateMetadata as generateSEOMetadata } from "../../lib/utils/seo";
 
-export const metadata = generateSEOMetadata({
-  title: "Cybersecurity Services | VAPT, DPDP Compliance & Data Privacy",
+const _cyberMeta = generateSEOMetadata({
+  title: "VAPT & DPDP Compliance Services",
   description:
-    "Protect your business with comprehensive cybersecurity services: VAPT, web application security, API security, mobile app security, cloud security, DPDP compliance, network security, incident response and cybersecurity consulting.",
+    "Web, app, API, cloud and network security testing, DPDP compliance support and incident response from Isarva. Request a security assessment.",
   image: "/cybersecurity_hero_banner.jpg",
   url: "/service/cybersecurity-solutions",
   keywords: [
@@ -22,6 +22,19 @@ export const metadata = generateSEOMetadata({
     "vCISO",
   ],
 });
+
+export const metadata = {
+  ..._cyberMeta,
+  title: { absolute: "VAPT & DPDP Compliance Services | Isarva" },
+  openGraph: {
+    ..._cyberMeta.openGraph,
+    title: "VAPT & DPDP Compliance Services | Isarva",
+  },
+  twitter: {
+    ..._cyberMeta.twitter,
+    title: "VAPT & DPDP Compliance Services | Isarva",
+  },
+};
 
 export default function CybersecurityPage() {
   return <CybersecurityPremium />;

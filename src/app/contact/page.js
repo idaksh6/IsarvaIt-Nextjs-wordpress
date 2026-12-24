@@ -3,13 +3,26 @@ import ContactForm from "../components/ContactForm";
 import StickyContactInfoV2 from "../components/StickyContactInfoV2";
 import { generateMetadata as generateSEOMetadata } from "../lib/utils/seo";
 
-export const metadata = generateSEOMetadata({
-  title: "Contact Us - Get in Touch with Our Experts",
-  description: "Have a project in mind? Contact Isarva for expert technology solutions. We respond within 24 hours. Offices in Mangalore, Bangalore, Dubai, and UK. Call +91 9902863697 or email marketing@isarvait.com",
+const _contactMeta = generateSEOMetadata({
+  title: "Mangalore & Bangalore",
+  description: "Contact Isarva Infotech about web, mobile or software projects. Call +91 99028 63697, email marketing@isarvait.com or send us your requirement.",
   keywords: ["contact", "get in touch", "IT support", "project inquiry", "consultation", "reach us"],
   url: "/contact",
   image: "https://www.isarvait.com/isarva-og.jpg",
 });
+
+export const metadata = {
+  ..._contactMeta,
+  title: { absolute: "Contact Isarva Infotech | Mangalore & Bangalore" },
+  openGraph: {
+    ..._contactMeta.openGraph,
+    title: "Contact Isarva Infotech | Mangalore & Bangalore",
+  },
+  twitter: {
+    ..._contactMeta.twitter,
+    title: "Contact Isarva Infotech | Mangalore & Bangalore",
+  },
+};
 
 // Force static rendering
 export const dynamic = 'force-static';

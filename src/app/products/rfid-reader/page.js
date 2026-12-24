@@ -1,10 +1,10 @@
 import RfidProductClient from "./RfidProductClient";
 import { generateMetadata as generateSEOMetadata } from "../../lib/utils/seo";
 
-export const metadata = generateSEOMetadata({
-  title: "UHF RFID Reader & Antennas | Long-Range Asset & Access Control",
+const _rfidMeta = generateSEOMetadata({
+  title: "Industrial UHF RFID Reader",
   description:
-    "High-performance UHF RFID Readers & Antennas with fast multi-tag identification, IP65 housing, TCP/IP, MQTT, Wi-Fi, and 4G LTE uplink. Includes handheld, wall-mount, and desktop RFID reader models.",
+    "UHF RFID readers with fast multi-tag reading, IP65 housing, TCP/IP, MQTT, Wi-Fi and 4G. View specifications and request a quote.",
   image: "/products/rfid-reader/RFID.jpg",
   url: "/products/rfid-reader",
   keywords: [
@@ -16,6 +16,19 @@ export const metadata = generateSEOMetadata({
     "Industrial RFID Scanner",
   ],
 });
+
+export const metadata = {
+  ..._rfidMeta,
+  title: { absolute: "Industrial UHF RFID Reader | Isarva" },
+  openGraph: {
+    ..._rfidMeta.openGraph,
+    title: "Industrial UHF RFID Reader | Isarva",
+  },
+  twitter: {
+    ..._rfidMeta.twitter,
+    title: "Industrial UHF RFID Reader | Isarva",
+  },
+};
 
 export default function RfidPage() {
   return (

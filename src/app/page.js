@@ -17,9 +17,9 @@ import {
   generateEnhancedOrganizationSchema,
 } from "./lib/utils/ai-seo-schema";
 
-export const metadata = generateSEOMetadata({
-  title: "Offshore IT Partner for Scalable Digital Products — Web, Mobile & Cloud",
-  description: "Accelerate your digital growth with Isarva Infotech, your trusted offshore IT partner. We specialize in building scalable web, mobile, and cloud solutions for global businesses. Leverage 10+ years of expertise in custom software development and digital transformation.",
+const _homeMeta = generateSEOMetadata({
+  title: "Web & Software Development Company in Mangalore",
+  description: "Isarva Infotech builds websites, mobile apps, ERP, CRM and HRMS software for businesses in Mangalore, across India and overseas. Talk to our experts.",
   keywords: [
     "project management software",
     "project management application",
@@ -75,6 +75,19 @@ export const metadata = generateSEOMetadata({
   url: "/",
   image: "https://www.isarvait.com/isarva-og.jpg",
 });
+
+export const metadata = {
+  ..._homeMeta,
+  title: { absolute: "Web & Software Development Company in Mangalore | Isarva" },
+  openGraph: {
+    ..._homeMeta.openGraph,
+    title: "Web & Software Development Company in Mangalore | Isarva",
+  },
+  twitter: {
+    ..._homeMeta.twitter,
+    title: "Web & Software Development Company in Mangalore | Isarva",
+  },
+};
 
 // Revalidate this page every 60 seconds (ISR - Incremental Static Regeneration)
 // This prevents API calls on every page load, only rebuilds when cache expires

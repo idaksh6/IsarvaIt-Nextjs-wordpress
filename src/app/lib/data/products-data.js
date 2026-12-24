@@ -7,7 +7,8 @@ export const productsData = [
   {
     slug: "hrms-software",
     title: "HRMS Software",
-    metaDescription: "Attendance, leave & payroll in one dashboard. Employee records, compliance-ready reports, and self-service portal for your staff.",
+    seoTitle: "HRMS & Payroll Software in India",
+    metaDescription: "Manage attendance, leave, payroll and employee records in one HRMS dashboard with compliance-ready reports and staff self-service.",
     ogImage: "https://www.isarvait.com/images/HRMS_OG.png",
     category: "Human Resources",
     icon: "👥",
@@ -84,6 +85,8 @@ export const productsData = [
   {
     slug: "support-software",
     title: "Support Software",
+    seoTitle: "Support Ticket & Project Software",
+    metaDescription: "Manage projects, team tasks and customer support tickets in one workspace with Isarva Support System. Request a demo for your team.",
     ogImage: "/products/support/Support-dashboard-img-1.jpg",
     category: "Customer Support",
     icon: "🎧",
@@ -161,6 +164,8 @@ export const productsData = [
   {
     slug: "crm-software",
     title: "CRM Software",
+    seoTitle: "Cloud CRM Software for Sales Teams",
+    metaDescription: "Track leads, contacts, deals, quotations and your sales pipeline in one cloud CRM for growing businesses. Request an Isarva CRM demo.",
     ogImage: "/products/crm/CRM-dashboard-v2.png",
     category: "Customer Relationship Management",
     icon: "👔",
@@ -199,6 +204,8 @@ export const productsData = [
   {
     slug: "woocommerce-development",
     title: "WooCommerce Development",
+    seoTitle: "WooCommerce Development Company",
+    metaDescription: "Custom WooCommerce stores with the features your business needs, built to scale by Isarva Infotech. Tell us about your online store.",
     ogImage: "/products/woocommerce/woocommerce-hero-staging.png",
     category: "E-Commerce",
     icon: "🛒",
@@ -264,6 +271,8 @@ export const productsData = [
   {
     slug: "petro-care",
     title: "Petro Care",
+    seoTitle: "Petrol Pump Management Software | Petro Care",
+    metaDescription: "Petro Care helps fuel stations manage stock, sales and pump readings in one system. See the features and request a demo from Isarva Infotech.",
     ogImage: "/products/petro care/Petro-Dashboard.jpg",
     category: "Petroleum & Gas",
     icon: "⛽",
@@ -296,6 +305,8 @@ export const productsData = [
   {
     slug: "retail-billing-software",
     title: "Retail Billing Software with Multi Branch and Multi Warehouse",
+    seoTitle: "Multi-Branch Retail Billing Software",
+    metaDescription: "Retail billing software with multi-branch and multi-warehouse management and central control of stock and sales. Ask Isarva for a demo.",
     ogImage: "/products/retail billing multi branch/Multibranch-dashboard.jpg",
     category: "Enterprise Retail",
     icon: "🛍️",
@@ -335,6 +346,8 @@ export const productsData = [
   {
     slug: "document-management-system",
     title: "Document Management System",
+    seoTitle: "Document Management System (DMS)",
+    metaDescription: "Store documents securely with version control and team collaboration in the Isarva document management system. Request a demo.",
     ogImage: "/products/document Management System/Document-Dashboard.jpg",
     category: "Enterprise Software",
     icon: "📄",
@@ -367,6 +380,8 @@ export const productsData = [
   {
     slug: "lodge-booking-software",
     title: "Lodge Booking Software",
+    seoTitle: "Cloud Lodge & Hotel Booking Software",
+    metaDescription: "Manage bookings and rooms for hotels, lodges and guest houses with cloud-based lodge booking software from Isarva. Request a demo.",
     ogImage: "/products/loadge Booking/Lodge-Dashboard.jpg",
     category: "Hospitality",
     icon: "🏨",
@@ -399,6 +414,8 @@ export const productsData = [
   {
     slug: "mobile-service-center",
     title: "Mobile Service Center",
+    seoTitle: "Mobile Service Center Software",
+    metaDescription: "Run your mobile repair shop with one system for service jobs and daily operations. See Isarva mobile service center software and ask for a demo.",
     ogImage: "/products/mobile care/Mobile-Dashboard.jpg",
     category: "Repair & Services",
     icon: "📱",
@@ -431,6 +448,8 @@ export const productsData = [
   {
     slug: "marine-service-software",
     title: "Marine Service Software",
+    seoTitle: "Marine Service Management Software",
+    metaDescription: "Manage marine service jobs, vessel maintenance and daily operations in one system built by Isarva Infotech. Request a product demo.",
     ogImage: "/products/marnine service center/Marine-Dashboard.jpg",
     category: "Marine Industry",
     icon: "⚓",
@@ -469,6 +488,8 @@ export const productsData = [
   {
     slug: "dispatcher-panel",
     title: "Dispatcher Panel",
+    seoTitle: "Florist Delivery Dispatch Software",
+    metaDescription: "Assign, track and manage florist deliveries in real time with the Isarva dispatcher panel. See how it works and request a demo.",
     ogImage: "/products/dispatcher Panel/Dispatcher-dashboard.jpg",
     category: "Logistics Coordination",
     icon: "💐",
@@ -507,6 +528,8 @@ export const productsData = [
   {
     slug: "dealer-management-and-dealer-article-software",
     title: "Dealer Management and Dealer Article Software",
+    seoTitle: "Dealer Management Software",
+    metaDescription: "Manage dealers, inventory, orders, commissions and article distribution on one platform from Isarva Infotech. Request a demo.",
     ogImage: "/products/dealer management software/Dealer-Dashboard.jpg",
     category: "Distribution Management",
     icon: "🤝",
@@ -539,6 +562,8 @@ export const productsData = [
   {
     slug: "expense-tracker",
     title: "Expense Tracker",
+    seoTitle: "Business Expense Tracker Software",
+    metaDescription: "Record expenses, manage budgets and run reports with role-based approval workflows in the Isarva expense tracker. Request a demo.",
     ogImage: "/products/expense tracker/Expense-dashboard.jpg",
     category: "Finance & Accounting",
     icon: "💰",
@@ -577,6 +602,8 @@ export const productsData = [
   {
     slug: "website-analytics",
     title: "Website Analytics",
+    seoTitle: "Website Analytics Dashboard for GA4",
+    metaDescription: "Connect Google Analytics 4 and see live visitors, page views, traffic sources, countries and trends in one clear dashboard.",
     ogImage: "/products/isarva-analytics/Dashboard1.png",
     category: "Website Analytics",
     icon: "📊",
@@ -609,6 +636,8 @@ export const productsData = [
   {
     slug: "godown-management-software",
     title: "Smart Godown and Inventory Management System",
+    seoTitle: "Godown & Inventory Management Software",
+    metaDescription: "Manage warehouse stock, events, rentals and payments in one system with Isarva godown management software. Ask for a demo.",
     ogImage: "/products/godown/Dashboard.jpg",
     category: "Warehouse Management",
     icon: "📦",
@@ -641,9 +670,9 @@ export const productsData = [
   {
     slug: "restaurant-pos",
     title: "Restaurant POS Software",
-    seoTitle: "Restaurant POS Software for Saudi Arabia | Floor, Kitchen & ZATCA Billing",
+    seoTitle: "Restaurant POS Software for Saudi Arabia | ZATCA",
     metaDescription:
-      "Restaurant POS software for Saudi Arabia: table & floor management, kitchen tickets, inventory, online orders (HungerStation, Jahez), and ZATCA-ready VAT billing. Book a demo.",
+      "Manage tables, kitchen tickets, inventory, online orders and ZATCA-ready VAT billing with Isarva restaurant POS. Book a demo today.",
     ogImage: "/products/restaurant-pos/hero-clean.png",
     category: "Restaurant",
     icon: "🍽️",
@@ -687,6 +716,8 @@ export const productsData = [
   {
     slug: "bill-soft",
     title: "Billing Software",
+    seoTitle: "Billing & Inventory Software - BillSoft",
+    metaDescription: "Handle billing, inventory, branches and accounts in one place with Isarva BillSoft, built for growing multi-branch businesses. Request a demo.",
     ogImage: "/products/billsoft/Dashboard.jpg",
     category: "Billing & Inventory",
     icon: "🧾",
@@ -721,6 +752,8 @@ export const productsData = [
   {
     slug: "lawyer-legal-association-software",
     title: "Lawyer Legal Association Software",
+    seoTitle: "Bar Association Membership Software",
+    metaDescription: "Manage advocate members, renewals, ID cards, directory profiles and a digital library with Isarva bar association software.",
     ogImage: "/products/association/membership_dashboard.png",
     category: "Operations",
     icon: "👥",
@@ -772,10 +805,9 @@ export const productsData = [
     slug: "posh-compliance-software",
     pageTemplate: "poshact",
     title: "POSH Compliance Software",
-    seoTitle:
-      "POSH Compliance Software India | POSH Act 2013 Platform | Internal Committee & HRMS",
+    seoTitle: "POSH Compliance Software India | POSHact",
     metaDescription:
-      "POSHact is POSH compliance software for Indian workplaces — IC setup, confidential complaint intake, 9-step inquiry wizard, Section 19 duties, annual POSH report & HRMS integration. Request a demo.",
+      "Set up your Internal Committee, take confidential complaints, run inquiries and prepare the annual POSH report with POSHact.",
     category: "Human Resources",
     icon: "🛡️",
     tagline: "POSH Compliance Software",
@@ -830,6 +862,8 @@ export const productsData = [
   {
     slug: "mobile-app-development",
     title: "Mobile App Development",
+    seoTitle: "Mobile App Development Company",
+    metaDescription: "iOS and Android app development with React Native and Expo from Isarva Infotech. Share your idea and get a proposal for your app.",
     ogImage: "/mobile-app-development/hrms-dashboard.jpeg",
     category: "Mobile Application Development",
     icon: "📱",
@@ -858,6 +892,8 @@ export const productsData = [
   {
     slug: "lms-software",
     title: "LMS Software",
+    seoTitle: "College LMS Software in India",
+    metaDescription: "Run courses, assignments, grades and announcements online with the Isarva learning management system for schools and colleges.",
     ogImage: "/products/lms-software/Dashboard.png",
     category: "Education",
     icon: "🎓",
@@ -931,8 +967,8 @@ export const productsData = [
   {
     slug: "whatsapp-crm-software",
     title: "WhatsApp CRM Software",
-    seoTitle: "WhatsApp CRM Software",
-    metaDescription: "Self-hosted WhatsApp CRM with shared inbox, visual automations, broadcasts, and real-time analytics designed for modern teams.",
+    seoTitle: "WhatsApp CRM with Shared Inbox",
+    metaDescription: "Self-hosted WhatsApp CRM with a shared inbox, contacts, automations, broadcasts and analytics for your team. Request a demo.",
     ogImage: "/products/whatsapp-crm/hero.jpg",
     category: "Communication",
     icon: "💬",
@@ -990,6 +1026,8 @@ export const productsData = [
   {
     slug: "rfid-reader",
     title: "RFID Reader",
+    seoTitle: "Industrial UHF RFID Reader",
+    metaDescription: "UHF RFID readers with fast multi-tag reading, IP65 housing, TCP/IP, MQTT, Wi-Fi and 4G. View specifications and request a quote.",
     ogImage: "/products/rfid-reader/RFID.jpg",
     category: "Industrial IoT",
     icon: "📻",
@@ -1017,6 +1055,8 @@ export const productsData = [
   {
     slug: "r-lifi",
     title: "R-LiFi",
+    seoTitle: "R-LiFi Optical Wireless Data System",
+    metaDescription: "R-LiFi sends data using light for secure, high-speed, RF-free communication that is immune to electromagnetic interference. Enquire now.",
     ogImage: "/products/r-lifi/lifi-hardware.png",
     category: "Optical Wireless",
     icon: "💡",
@@ -1043,6 +1083,8 @@ export const productsData = [
   {
     slug: "vibration-sensor",
     title: "Vibration Sensor",
+    seoTitle: "3-Axis Vibration Sensor for Maintenance",
+    metaDescription: "Measure vibration velocity, acceleration, displacement and temperature for predictive maintenance. View specifications and request a quote.",
     ogImage: "/products/vibration-sensor/vibration-hero.png",
     category: "Condition Monitoring",
     icon: "📳",
@@ -1069,8 +1111,8 @@ export const productsData = [
   {
     slug: "isarva-nethra",
     title: "Isarva Nethra",
-    seoTitle: "Isarva Nethra — Next-Gen AI Vision & Video Intelligence Platform",
-    metaDescription: "Autonomous AI Computer Vision for industrial safety, PPE compliance, conveyor defect inspection, perimeter defense, and footfall heatmaps with edge-native speed.",
+    seoTitle: "Isarva Nethra AI Video Analytics (Coming Soon)",
+    metaDescription: "Isarva Nethra is an upcoming AI computer vision platform for industrial safety, PPE checks, defect inspection and perimeter monitoring.",
     ogImage: "/products/isarva-nethra/nethra-og.jpg",
     category: "AI & Computer Vision",
     icon: "👁️",

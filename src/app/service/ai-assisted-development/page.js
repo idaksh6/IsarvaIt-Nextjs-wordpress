@@ -1,10 +1,10 @@
 import AIAssistedDevClient from "./AIAssistedDevClient";
 import { generateMetadata as generateSEOMetadata } from "../../lib/utils/seo";
 
-export const metadata = generateSEOMetadata({
-  title: "AI-Assisted Website Development | Design to Live WordPress Site",
+const _aiDevMeta = generateSEOMetadata({
+  title: "AI-Assisted WordPress Website Development",
   description:
-    "Turn approved designs into polished, editable WordPress websites faster. Isarva Infotech pairs experienced engineers with intelligent tooling and human sign-off at every release.",
+    "Turn approved designs into editable WordPress websites faster, with experienced engineers reviewing every release. Share your design.",
   image: "/isarva-og.jpg",
   url: "/service/ai-assisted-development",
   keywords: [
@@ -16,6 +16,19 @@ export const metadata = generateSEOMetadata({
     "Isarva Infotech",
   ],
 });
+
+export const metadata = {
+  ..._aiDevMeta,
+  title: { absolute: "AI-Assisted WordPress Website Development | Isarva" },
+  openGraph: {
+    ..._aiDevMeta.openGraph,
+    title: "AI-Assisted WordPress Website Development | Isarva",
+  },
+  twitter: {
+    ..._aiDevMeta.twitter,
+    title: "AI-Assisted WordPress Website Development | Isarva",
+  },
+};
 
 export default function AIAssistedDevelopmentPage() {
   return <AIAssistedDevClient />;

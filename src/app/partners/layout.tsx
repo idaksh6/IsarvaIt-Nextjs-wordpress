@@ -2,7 +2,7 @@ import { generateMetadata as generateSEOMetadata } from "../lib/utils/seo";
 
 export const metadata = generateSEOMetadata({
   title: "Channel Partner Program",
-  description: "Join Isarva's Channel Partner Program — scale your business and deliver enterprise digital solutions without building an in-house team.",
+  description: "Join the Isarva channel partner program and offer business software and digital services to your clients without building your own tech team.",
   keywords: ["channel partner", "business partnership", "IT outsourcing partner", "Isarva Infotech", "digital solutions partner"],
   url: "/partners",
   image: "https://www.isarvait.com/isarva-og.jpg",

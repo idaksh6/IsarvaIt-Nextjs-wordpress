@@ -16,6 +16,40 @@ const getMimeType = (imgUrl = "") => {
   return "image/jpeg";
 };
 
+const ORG_ID = `${SITE_URL}#organization`;
+const WEBSITE_ID = `${SITE_URL}#website`;
+
+const toAbsoluteUrl = (pathOrUrl = "") => {
+  if (!pathOrUrl) return "";
+  if (pathOrUrl.startsWith("http://") || pathOrUrl.startsWith("https://")) {
+    return pathOrUrl;
+  }
+  return `${SITE_URL}${pathOrUrl.startsWith("/") ? pathOrUrl : `/${pathOrUrl}`}`;
+};
+
+const extractNumericPrice = (value) => {
+  if (typeof value === "number" && Number.isFinite(value) && value >= 0) {
+    return value;
+  }
+  if (typeof value === "string" && value.trim() !== "") {
+    const parsed = Number(value.trim());
+    if (Number.isFinite(parsed) && parsed >= 0) return parsed;
+  }
+  return null;
+};
+
+const normalizeKeywords = (keywords) => {
+  if (!Array.isArray(keywords)) return "";
+  return [...new Set(keywords.map((k) => (typeof k === "string" ? k.trim() : "")).filter(Boolean))].join(", ");
+};
+
+const getOrganizationRef = () => ({
+  "@type": "Organization",
+  "@id": ORG_ID,
+  name: SITE_NAME,
+  url: SITE_URL,
+});
+
 export function generateMetadata({
   title,
   description = DEFAULT_DESCRIPTION,
@@ -25,7 +59,19 @@ export function generateMetadata({
   type = "website",
   noIndex = false,
 }) {
-  const fullTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
+  const isAbsoluteTitleObj =
+    title && typeof title === "object" && typeof title.absolute === "string";
+  const rawTitle = isAbsoluteTitleObj
+    ? title.absolute.trim()
+    : typeof title === "string"
+      ? title.trim()
+      : "";
+  const alreadyBranded = /\|\s*Isarva\b[^|]*$/i.test(rawTitle);
+  const fullTitle = rawTitle
+    ? isAbsoluteTitleObj || alreadyBranded
+      ? rawTitle
+      : `${rawTitle} | ${SITE_NAME}`
+    : SITE_NAME;
   const canonicalUrl = url.startsWith('http') ? url : `${SITE_URL}${url}`;
   const rawImageUrl = image.startsWith('http') ? image : `${SITE_URL}${image.startsWith('/') ? image : `/${image}`}`;
   const safeImageUrl = encodeURI(decodeURI(rawImageUrl));
@@ -56,7 +102,7 @@ export function generateMetadata({
   ].join(", ");
 
   return {
-    title: fullTitle,
+    title: isAbsoluteTitleObj ? { absolute: rawTitle } : fullTitle,
     description,
     keywords: allKeywords,
     authors: [{ name: SITE_NAME }],
@@ -198,8 +244,8 @@ export function generateIndustryMetadata(industry) {
       : `${SITE_URL}/isarva-og.jpg`;
 
   return generateMetadata({
-    title: industry.title,
-    description: industry.shortDescription || industry.description,
+    title: industry.seoTitle || industry.title,
+    description: industry.metaDescription || industry.shortDescription || industry.description,
     keywords: [
       industry.title,
       "industry solutions",

@@ -1,26 +1,29 @@
 import Image from "next/image";
 import Link from "../components/AppLink";
-import {
-  Users,
-  Lightbulb,
-  TrendingUp,
-  Sparkles,
-  Cpu,
-  RefreshCcw,
-  CheckCircle2,
-  Briefcase
-} from "lucide-react";
 import { generateMetadata as generateSEOMetadata } from "../lib/utils/seo";
 import AboutHeroSlider from "./AboutHeroSlider";
 
-export const metadata = generateSEOMetadata({
-  title: "About Us - Leading IT Solutions Provider",
-  description: "Precision in Technology. Purpose in Impact. Learn about Isarva Infotech's legacy of innovation, our expert team, and commitment to delivering exceptional digital solutions since our founding.",
+const _aboutMeta = generateSEOMetadata({
+  title: "IT Company in Mangalore",
+  description: "Meet Isarva Infotech, a software and web development company in Mangalore. See how we work, what we build and the industries we serve.",
   keywords: ["about us", "company profile", "IT company", "software development company", "technology partner", "innovation"],
   url: "/about",
   image: "https://www.isarvait.com/isarva-og.jpg",
   noIndex: false,
 });
+
+export const metadata = {
+  ..._aboutMeta,
+  title: { absolute: "About Isarva Infotech | IT Company in Mangalore" },
+  openGraph: {
+    ..._aboutMeta.openGraph,
+    title: "About Isarva Infotech | IT Company in Mangalore",
+  },
+  twitter: {
+    ..._aboutMeta.twitter,
+    title: "About Isarva Infotech | IT Company in Mangalore",
+  },
+};
 
 export default function AboutPage() {
   return (

@@ -1,8 +1,8 @@
 import { generateMetadata as generateSEOMetadata } from "../lib/utils/seo";
 
 export const metadata = generateSEOMetadata({
-  title: "Internship Program - Launch Your Tech Career",
-  description: "Join the Isarva Infotech Internship Program. Gain hands-on experience with real-world projects, mentorship from industry experts, and accelerate your professional growth in web and software development.",
+  title: "IT Internship in Mangalore",
+  description: "Join the Isarva Infotech internship programme for hands-on work on real software and web projects with mentoring. See tracks and how to apply.",
   keywords: ["internship", "tech internship", "software developer internship", "student programs", "career launch", "Isarva internship"],
   url: "/internships",
   image: "https://www.isarvait.com/isarva-og.jpg",

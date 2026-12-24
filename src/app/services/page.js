@@ -3,8 +3,8 @@ import ServicesListClient from "./ServicesListClient";
 import { generateMetadata as generateSEOMetadata } from "../lib/utils/seo";
 
 export const metadata = generateSEOMetadata({
-  title: "Our Services - IT Solutions & Digital Transformation",
-  description: "Explore our comprehensive range of IT services including website development, cloud services, AI/ML consulting, ERP, CRM, digital marketing and more.",
+  title: "IT & Software Development Services",
+  description: "Website, mobile app, ERP, cloud, AI, cybersecurity and digital marketing services from Isarva Infotech. Compare services and discuss your project.",
   keywords: ["IT services", "web development", "cloud services", "digital marketing", "ERP", "CRM", "consulting"],
   url: "/services",
   image: "https://www.isarvait.com/isarva-og.jpg",

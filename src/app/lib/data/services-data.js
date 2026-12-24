@@ -2,6 +2,8 @@ export const servicesData = [
   {
     slug: "website-services",
     title: "Website Services",
+    seoTitle: "Website Design & Development Services",
+    metaDescription: "Custom websites designed and developed around your business, from planning to launch and support. Talk to Isarva Infotech about yours.",
     icon: "🌐",
     heroImage: "/website_services_hero.png",
     shortDescription: "Custom website development tailored to your business needs",
@@ -69,6 +71,8 @@ export const servicesData = [
   {
     slug: "cloud",
     title: "Cloud Services",
+    seoTitle: "Cloud Migration & Infrastructure Services",
+    metaDescription: "Plan, migrate and run your applications on scalable cloud infrastructure with help from Isarva Infotech. Discuss your cloud requirement.",
     icon: "☁️",
     heroImage: "/Services/Cloud services/Banner-image.jpg",
     shortDescription: "Scalable cloud infrastructure and migration solutions",
@@ -114,6 +118,8 @@ export const servicesData = [
   {
     slug: "odoo-apps-support-and-maintenance",
     title: "Odoo Apps Support and Maintenance",
+    seoTitle: "Odoo Support, Customisation & Maintenance",
+    metaDescription: "Odoo ERP customisation, app support, upgrades and maintenance for your business from Isarva Infotech. Ask about an Odoo support plan.",
     icon: "📦",
     heroImage: "/Services/oddo-app/Banner-img.jpg",
     shortDescription: "Expert Odoo ERP customization and support services",
@@ -163,6 +169,8 @@ export const servicesData = [
   {
     slug: "ai-ml-consulting",
     title: "AI & ML Consulting",
+    seoTitle: "AI & Machine Learning Consulting",
+    metaDescription: "Find where AI can help your business, then build and deploy machine learning and automation solutions with Isarva Infotech.",
     icon: "🤖",
     heroImage: "/Services/Ai consulting/Home-img.jpg",
     shortDescription: "Cutting-edge AI and machine learning solutions",
@@ -220,6 +228,8 @@ export const servicesData = [
   {
     slug: "staffing",
     title: "Staffing Services",
+    seoTitle: "IT Staffing & Resource Augmentation",
+    metaDescription: "Hire skilled developers and IT professionals on contract or long term through Isarva Infotech staffing and resource augmentation.",
     icon: "👥",
     heroImage: "/Services/Staffing/Banner-img.jpg",
     shortDescription: "Premium IT staffing and resource augmentation",
@@ -273,6 +283,8 @@ export const servicesData = [
   {
     slug: "consulting-services",
     title: "Consulting Services",
+    seoTitle: "IT Consulting for Digital Transformation",
+    metaDescription: "Practical IT consulting to assess your systems, plan digital change and choose the right technology. Speak with Isarva consultants.",
     icon: "💼",
     heroImage: "/Services/Consulting services/Banner-img.jpg",
     shortDescription: "Strategic IT consulting for digital transformation",
@@ -318,6 +330,8 @@ export const servicesData = [
   {
     slug: "erp-services",
     title: "ERP Services",
+    seoTitle: "ERP Implementation & Customisation",
+    metaDescription: "ERP implementation and customisation that brings your finance, inventory, sales and HR work into one system. Talk to Isarva ERP experts.",
     icon: "🏢",
     heroImage: "/Services/ERP-services/Banner-img.jpg",
     shortDescription: "Comprehensive ERP implementation and customization",
@@ -363,6 +377,8 @@ export const servicesData = [
   {
     slug: "offshore-development",
     title: "Offshore Development",
+    seoTitle: "Offshore Development Team in India",
+    metaDescription: "Extend your team with offshore developers in India for web, mobile and software projects, with clear communication and delivery.",
     icon: "🌍",
     heroImage: "/Services/Offshore-development/Banner-img.jpg",
     shortDescription: "Cost-effective offshore development teams",
@@ -408,6 +424,8 @@ export const servicesData = [
   {
     slug: "training",
     title: "Training",
+    seoTitle: "IT Training Courses in Mangalore",
+    metaDescription: "Practical IT training and skill development in Mangalore, led by working developers at Isarva Infotech. Ask about courses and schedules.",
     icon: "📚",
     heroImage: "/Services/Training/Banner-img.jpg",
     shortDescription: "Professional IT training and skill development",
@@ -453,9 +471,9 @@ export const servicesData = [
   {
     slug: "custom-laravel-application-development",
     title: "Custom Laravel Application Development",
-    seoTitle: "Custom Laravel Application Development Company | Laravel Web Development Services India",
+    seoTitle: "Laravel Development Company in India",
     metaDescription:
-      "Hire expert Laravel developers in India for custom web apps, APIs, SaaS & enterprise software. Laravel 13, Vue/React, Octane, AWS DevOps & legacy migration. Free consultation — Isarva Infotech.",
+      "Hire Laravel developers for web apps, APIs, SaaS and enterprise software, including legacy migration. Request a consultation with Isarva.",
     icon: "⚙️",
     heroImage: "/products/laravel/laravel_dashboard.png",
     ogImage: "/products/laravel/laravel_dashboard.png",
@@ -539,6 +557,8 @@ export const servicesData = [
   {
     slug: "wordpress-development",
     title: "WordPress Development",
+    seoTitle: "WordPress Development Company in India",
+    metaDescription: "Custom WordPress websites, themes and plugins built for speed and growth, with ongoing support from Isarva Infotech. Discuss your project.",
     icon: "📝",
     heroImage: "/wp_hero_aurora.png",
     shortDescription: "Expert WordPress development and customization",
@@ -592,6 +612,8 @@ export const servicesData = [
   {
     slug: "statamic-development",
     title: "Statamic Development",
+    seoTitle: "Statamic CMS Development Company",
+    metaDescription: "Fast, secure flat-file websites built with Statamic CMS, including custom templates and migration. Talk to Isarva about your Statamic project.",
     icon: "✨",
     heroImage: "/Services/Statamic/Banner-img.jpg",
     shortDescription: "Modern flat-file CMS development with Statamic",
@@ -645,6 +667,8 @@ export const servicesData = [
   {
     slug: "gps-tracking",
     title: "GPS Tracking",
+    seoTitle: "GPS Vehicle Tracking Software",
+    metaDescription: "Track vehicles and manage your fleet with GPS tracking solutions from Isarva Infotech. Tell us your fleet size and request a demo.",
     icon: "📍",
     heroImage: "/Services/GPS-Tracking/banner-img.jpg",
     shortDescription: "Advanced GPS tracking and fleet management solutions",
@@ -690,6 +714,8 @@ export const servicesData = [
   {
     slug: "wordpress-training",
     title: "WordPress Training",
+    seoTitle: "WordPress Training in Mangalore",
+    metaDescription: "Learn to build and manage WordPress websites with hands-on training from Isarva Infotech. Ask about the syllabus, duration and next batch.",
     icon: "🎓",
     heroImage: "/Services/Wordpress-training/Banner-img.jpg",
     shortDescription: "Comprehensive WordPress training and certification",
@@ -735,6 +761,8 @@ export const servicesData = [
   {
     slug: "digital-marketing",
     title: "Digital Marketing",
+    seoTitle: "Digital Marketing Agency in Mangalore",
+    metaDescription: "SEO, Google Ads and social media campaigns planned around your leads and budget. Speak to the Isarva digital marketing team.",
     icon: "📱",
     heroImage: "/Services/Digital-marketing/Banner-img.jpg",
     shortDescription: "Results-driven digital marketing strategies",
@@ -821,6 +849,8 @@ export const servicesData = [
   {
     slug: "seo",
     title: "Search Engine Optimization",
+    seoTitle: "SEO Services in Mangalore",
+    metaDescription: "Technical SEO, content and local SEO that bring relevant visitors and enquiries to your business. Ask Isarva for an SEO plan.",
     icon: "🔍",
     heroImage: "https://images.unsplash.com/photo-1562577309-2592ab84b1bc?w=1200&h=800&fit=crop&q=80",
     shortDescription: "Elevate your online presence with expert SEO",
@@ -858,6 +888,8 @@ export const servicesData = [
   {
     slug: "social-media-marketing",
     title: "Social Media Marketing",
+    seoTitle: "Social Media Marketing Agency",
+    metaDescription: "Content, posting and paid campaigns on social media to grow your audience and enquiries. Plan your campaign with Isarva Infotech.",
     icon: "📱",
     heroImage: "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=1200&h=800&fit=crop&q=80",
     shortDescription: "Engage and grow your audience on social media",
@@ -895,6 +927,8 @@ export const servicesData = [
   {
     slug: "google-ads",
     title: "Google Ads",
+    seoTitle: "Google Ads Management Services",
+    metaDescription: "Google Ads setup, targeting, tracking and ongoing optimisation to get more enquiries from your budget. Talk to Isarva Infotech.",
     icon: "💰",
     heroImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=800&fit=crop&q=80",
     shortDescription: "Maximize ROI with targeted Google Ads campaigns",
@@ -932,6 +966,8 @@ export const servicesData = [
   {
     slug: "website-design",
     title: "Website Design",
+    seoTitle: "Website Design Company in Mangalore",
+    metaDescription: "Custom, mobile-friendly website design for businesses in Mangalore and beyond. See our work and request a quote from Isarva Infotech.",
     icon: "🎨",
     heroImage: "/Services/Website-services/Expert-team.jpg",
     shortDescription: "Create visually stunning and user-friendly websites",
@@ -958,6 +994,8 @@ export const servicesData = [
   {
     slug: "website-maintenance-amc",
     title: "Website Maintenance – AMC",
+    seoTitle: "Website Maintenance & AMC Services",
+    metaDescription: "Annual website maintenance covering updates, backups, security and fixes, so your site stays fast and safe. Ask Isarva for an AMC plan.",
     icon: "🔧",
     heroImage: "/Services/website-maintenence/amc_services_hero.png",
     shortDescription: "Comprehensive annual maintenance contracts for your website",
@@ -1046,6 +1084,8 @@ export const servicesData = [
   {
     slug: "migrate-to-wordpress",
     title: "Migrate to WordPress",
+    seoTitle: "WordPress Migration Services",
+    metaDescription: "Move your existing website to WordPress with content, URLs and search rankings planned for. Ask Isarva for a migration assessment.",
     icon: "🚀",
     heroImage: "/wp_hero_aurora.png",
     shortDescription: "Seamless migration to WordPress platform",
@@ -1072,6 +1112,8 @@ export const servicesData = [
   {
     slug: "news-and-magazine-portal",
     title: "News and Magazine Portal",
+    seoTitle: "News & Magazine Portal Development",
+    metaDescription: "Custom news portals and digital magazines built for fast publishing and heavy traffic by Isarva Infotech. Discuss your media platform.",
     icon: "📰",
     heroImage: "/Services/News-portal/Hero-mockup.png",
     shortDescription: "Custom news portal and digital media platform development",
@@ -1197,6 +1239,8 @@ export const servicesData = [
   {
     slug: "ai-assisted-development",
     title: "AI-Assisted Development",
+    seoTitle: "AI-Assisted WordPress Website Development",
+    metaDescription: "Turn approved designs into editable WordPress websites faster, with experienced engineers reviewing every release. Share your design.",
     icon: "⚡",
     heroImage: "/isarva-og.jpg",
     shortDescription: "Approved designs turned into polished, editable websites faster, with engineers in charge of every release.",
