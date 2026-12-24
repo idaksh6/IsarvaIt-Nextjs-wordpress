@@ -853,6 +853,7 @@ export const servicesData = [
     metaDescription: "Technical SEO, content and local SEO that bring relevant visitors and enquiries to your business. Ask Isarva for an SEO plan.",
     icon: "🔍",
     heroImage: "https://images.unsplash.com/photo-1562577309-2592ab84b1bc?w=1200&h=800&fit=crop&q=80",
+    ogImage: "/isarva-og.jpg",
     shortDescription: "Elevate your online presence with expert SEO",
     description: "Our SEO service is designed to elevate your company's online presence by improving search engine rankings, driving targeted traffic, and increasing sales. We optimize your website with advanced keyword strategies and high-quality content, ensuring that it appeals to your ideal audience. This targeted approach results in higher conversion rates, sustainable growth, and a stronger connection with potential customers, ultimately leading to long-term business success.",
     features: [
@@ -892,6 +893,7 @@ export const servicesData = [
     metaDescription: "Content, posting and paid campaigns on social media to grow your audience and enquiries. Plan your campaign with Isarva Infotech.",
     icon: "📱",
     heroImage: "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=1200&h=800&fit=crop&q=80",
+    ogImage: "/isarva-og.jpg",
     shortDescription: "Engage and grow your audience on social media",
     description: "We specialize in helping small and medium businesses with their digital marketing and branding needs. Our team of experts will help you create a social media marketing plan, create content, develop campaigns, manage accounts, and optimize for visibility and engagement.",
     features: [
@@ -931,6 +933,7 @@ export const servicesData = [
     metaDescription: "Google Ads setup, targeting, tracking and ongoing optimisation to get more enquiries from your budget. Talk to Isarva Infotech.",
     icon: "💰",
     heroImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=800&fit=crop&q=80",
+    ogImage: "/isarva-og.jpg",
     shortDescription: "Maximize ROI with targeted Google Ads campaigns",
     description: "Google ads let businesses plan their budgets and create innovative techniques, targeting audiences when they are searching for items and services that are comparable to the ones the company offers. In addition, Google ads are the only type of advertising that enables businesses to thoroughly quantify their return on investment (ROI).",
     features: [
