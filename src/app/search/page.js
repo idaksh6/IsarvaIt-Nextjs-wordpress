@@ -141,11 +141,10 @@ function SearchResults() {
 
     // Search Services
     const serviceResults = services.filter((item) => {
-      // Exclude staging, old, and no-index services (like WhatsApp CRM, News & Magazine Portal)
+      // Exclude staging and old services
       const isHidden = 
         item.slug?.includes("staging") || 
-        item.slug?.includes("-old") || 
-        item.slug === "news-and-magazine-portal";
+        item.slug?.includes("-old");
       if (isHidden) return false;
 
       return (

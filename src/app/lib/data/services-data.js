@@ -1092,7 +1092,6 @@ export const servicesData = [
     heroImage: "/Services/News-portal/Hero-mockup.png",
     shortDescription: "Custom news portal and digital media platform development",
     description: "Build a High-Impact Digital Media Presence with Custom News Portals. Professional news portal development services for digital publishers, journalists, and media houses. We create fast, scalable, and SEO-optimized news platforms.",
-    noIndex: true,
     features: [
       {
         title: "Advanced CMS for Editors",

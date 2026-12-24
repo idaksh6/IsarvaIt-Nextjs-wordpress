@@ -154,7 +154,7 @@ export function generateProductMetadata(product) {
 
 export function generateServiceMetadata(service) {
   const isStaging = service.slug?.includes("-staging");
-  const isNoIndex = isStaging || !!service.noIndex || service.slug === "news-and-magazine-portal";
+  const isNoIndex = isStaging || !!service.noIndex;
   const seoTitle = service.seoTitle || service.title;
   const seoDescription = service.metaDescription || service.shortDescription || service.description;
   const ogImage = service.ogImage
