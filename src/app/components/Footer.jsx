@@ -25,6 +25,7 @@ export default function Footer() {
                 { label: "Blog", href: "https://blog.isarvait.com/", isExternal: true },
                 { label: "Partners", href: "/partners" },
                 { label: "White Label", href: "/white-label-agency-partnerships" },
+                { label: "Referral Program", href: "/referral-program" },
                 { label: "Careers", href: "/careers" },
               ].map((item) => (
                 <li key={item.label} className="leading-[30px] text-center sm:text-left">

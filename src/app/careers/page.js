@@ -29,6 +29,11 @@ import ContactSection from "../components/ContactSection";
 import { getJobsListData } from "../lib/data/jobsData";
 import GeneralApplicationModal from "../components/GeneralApplicationModal";
 
+const getShortJobLabel = (title = "") => {
+  const cleaned = title.split("–")[0].split("(")[0].trim();
+  return cleaned || title;
+};
+
 const jobCategories = [
   { id: 'all', name: 'All Jobs', icon: <Briefcase className="w-5 h-5" />, emoji: '💼' },
   { id: 'Development', name: 'Development', icon: <Code className="w-5 h-5" />, emoji: '⚙️' },
@@ -417,9 +422,9 @@ export default function CareerPage() {
                     <Link
                       href={`/career/${job.slug}`}
                       rel="noopener noreferrer"
-                      className="press-illusion-btn-orange bg-orange-600 text-white w-fit font-bold px-6 py-2 text-base items-center space-x-2 flex"
+                      className="press-illusion-btn-orange bg-orange-600 text-white w-fit shrink-0 font-bold px-6 py-2 text-sm md:text-base items-center space-x-2 flex"
                     >
-                      <span>View Details</span>
+                      <span>View {getShortJobLabel(job.title)}</span>
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         fill="none"

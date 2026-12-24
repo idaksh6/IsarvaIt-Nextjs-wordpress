@@ -579,7 +579,7 @@ function SearchResults() {
                         {job.description}
                       </p>
                       <span className="inline-flex items-center text-orange-600 font-semibold text-sm">
-                        View Job Details
+                        View {job.title} Role
                         <svg
                           className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"
                           fill="none"
