@@ -23,6 +23,7 @@ import {
   DollarSign,
   Settings
 } from "lucide-react";
+import { COMPANY } from "../lib/company";
 import Link from "../components/AppLink";
 import Image from "next/image";
 import ContactSection from "../components/ContactSection";
@@ -229,7 +230,7 @@ export default function CareerPage() {
                       <CheckCircle2 className="w-8 h-8" />
                     </div>
                     <div>
-                      <div className="text-4xl font-display font-bold text-[#1a1f24]">500+</div>
+                      <div className="text-4xl font-display font-bold text-[#1a1f24]">{COMPANY.stats.projectsLabel}</div>
                       <div className="text-emerald-700 font-bold tracking-widest text-[10px] capitalize">Impactful Projects</div>
                     </div>
                   </div>
@@ -238,7 +239,7 @@ export default function CareerPage() {
                       <Users className="w-8 h-8" />
                     </div>
                     <div>
-                      <div className="text-4xl font-display font-bold text-[#1a1f24]">200+</div>
+                      <div className="text-4xl font-display font-bold text-[#1a1f24]">{COMPANY.stats.employeesLabel}</div>
                       <div className="text-emerald-700 font-bold tracking-widest text-[10px] capitalize">Engineers & Designers</div>
                     </div>
                   </div>

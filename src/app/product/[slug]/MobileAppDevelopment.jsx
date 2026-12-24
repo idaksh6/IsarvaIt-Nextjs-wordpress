@@ -42,7 +42,7 @@ const PROCESS_STEPS = [
 const WHY_STATS = [
   { num: yearsInBusinessLabel(), label: 'Years of Experience', desc: `Deep expertise in mobile and web development since ${COMPANY.foundedYear}.` },
   { num: '50+', label: 'Apps Delivered', desc: 'Successful mobile apps across industries and use cases.' },
-  { num: '100+', label: 'Happy Clients', desc: 'Trusted by startups and enterprises across the globe.' },
+  { num: COMPANY.stats.clientsLabel, label: 'Happy Clients', desc: 'Trusted by startups and enterprises across the globe.' },
   { num: '24/7', label: 'Support Available', desc: 'Round-the-clock monitoring and maintenance for your apps.' },
 ];
 

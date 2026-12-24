@@ -7,6 +7,7 @@ import {
   generateIndustryBreadcrumbSchema,
 } from "../../lib/utils/seo";
 import JsonLd from "../../components/JsonLd";
+import { COMPANY } from "../../lib/company";
 
 export async function generateStaticParams() {
   return getAllIndustrySlugs().map((slug) => ({
@@ -801,11 +802,11 @@ export default async function IndustryDetailPage({ params }) {
           <div className="mt-10 pt-8 border-t border-gray-300">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div>
-                <div className={`text-4xl font-bold mb-2 bg-gradient-to-r ${industry.color} bg-clip-text text-transparent`}>100+</div>
+                <div className={`text-4xl font-bold mb-2 bg-gradient-to-r ${industry.color} bg-clip-text text-transparent`}>{COMPANY.stats.projectsLabel}</div>
                 <div className="text-gray-700 text-sm font-medium">Projects Delivered</div>
               </div>
               <div>
-                <div className={`text-4xl font-bold mb-2 bg-gradient-to-r ${industry.color} bg-clip-text text-transparent`}>50+</div>
+                <div className={`text-4xl font-bold mb-2 bg-gradient-to-r ${industry.color} bg-clip-text text-transparent`}>{COMPANY.stats.clientsLabel}</div>
                 <div className="text-gray-700 text-sm font-medium">Happy Clients</div>
               </div>
               <div>

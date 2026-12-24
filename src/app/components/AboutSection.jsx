@@ -3,7 +3,7 @@
 import { memo, useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import { Users, Layers, Building2, TrendingUp } from "lucide-react";
-import { yearsInBusiness } from "../lib/company";
+import { COMPANY, yearsInBusiness } from "../lib/company";
 
 const ABOUT_STATS = [
   {
@@ -15,14 +15,14 @@ const ABOUT_STATS = [
   },
   {
     id: "projects",
-    target: 500,
+    target: COMPANY.stats.projects,
     suffix: "+",
     label: "Projects Delivered",
     Icon: Layers,
   },
   {
     id: "clients",
-    target: 300,
+    target: COMPANY.stats.clients,
     suffix: "+",
     label: "Happy Clients",
     Icon: Building2,

@@ -4,7 +4,7 @@
  * Helps AI understand and recommend our services
  */
 
-import { yearsInBusinessLabel } from "../company";
+import { COMPANY, yearsInBusinessLabel } from "../company";
 
 const COMPANY_NAME = "Isarva Infotech Pvt Ltd";
 const COMPANY_URL = "https://www.isarvait.com";
@@ -190,7 +190,7 @@ export function generateEnhancedOrganizationSchema() {
     // Number of employees
     numberOfEmployees: {
       "@type": "QuantitativeValue",
-      value: "50+"
+      value: COMPANY.stats.employeesLabel
     },
     
     // Social media
@@ -227,9 +227,7 @@ export function generateLocalBusinessSchema() {
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        opens: "09:00",
-        closes: "18:00"
+        ...COMPANY.openingHours
       }
     ]
   };

@@ -17,7 +17,7 @@ import {
 } from "../lib/utils/seo";
 import JsonLd from "../components/JsonLd";
 import AboutHeroSlider from "./AboutHeroSlider";
-import { yearsInBusinessLabel } from "../lib/company";
+import { COMPANY, yearsInBusinessLabel } from "../lib/company";
 
 const _aboutMeta = generateSEOMetadata({
   title: "IT Company in Mangalore",
@@ -96,7 +96,7 @@ export default function AboutPage() {
               <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-6">
                 <Cpu className="w-6 h-6 text-[#10b981]" />
               </div>
-              <span className="text-5xl md:text-6xl font-display font-bold mb-2">1,000+</span>
+              <span className="text-5xl md:text-6xl font-display font-bold mb-2">{COMPANY.stats.projectsLabel}</span>
               <p className="text-[#FDF8F2]/60 text-sm md:text-base tracking-widest capitalize font-bold text-center lg:text-left">Projects <br className="hidden md:block" /> Delivered</p>
             </div>
 
@@ -104,7 +104,7 @@ export default function AboutPage() {
               <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-6">
                 <Users className="w-6 h-6 text-[#10b981]" />
               </div>
-              <span className="text-5xl md:text-6xl font-display font-bold mb-2">500+</span>
+              <span className="text-5xl md:text-6xl font-display font-bold mb-2">{COMPANY.stats.clientsLabel}</span>
               <p className="text-[#FDF8F2]/60 text-sm md:text-base tracking-widest capitalize font-bold text-center lg:text-left">Global <br className="hidden md:block" /> Enterprises</p>
             </div>
           </div>

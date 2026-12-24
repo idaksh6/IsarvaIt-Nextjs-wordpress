@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "./AppLink";
 import { Phone, Mail, Clock, ArrowRight, ChevronRight } from "lucide-react";
+import { COMPANY } from "../lib/company";
 
 export default function Footer() {
   return (
@@ -170,7 +171,7 @@ export default function Footer() {
                 +91 9902863697
               </a>
               <p className="text-[13px] text-[#6B7280] mt-0.5">
-                Mon–Fri from 9:30 AM to 6:30 PM
+                {COMPANY.hoursShort}
               </p>
             </div>
 
@@ -198,7 +199,7 @@ export default function Footer() {
                 <span>Working Hours</span>
               </div>
               <p className="text-[14px] text-[#1F2937] leading-snug">
-                Monday–Friday: 9:30 AM–6:30 PM
+                {COMPANY.hoursDisplay}
               </p>
 
             </div>

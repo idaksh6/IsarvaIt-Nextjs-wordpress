@@ -7,6 +7,7 @@ import {
   generateBreadcrumbListSchema,
 } from "../lib/utils/seo";
 import JsonLd from "../components/JsonLd";
+import { COMPANY } from "../lib/company";
 
 const _contactMeta = generateSEOMetadata({
   title: "Mangalore & Bangalore",
@@ -53,7 +54,7 @@ export default function Contact() {
       ),
       title: "Call Us",
       content: "+91 9902863697",
-      description: "Mon-Fri from 9.30am to 6.30pm",
+      description: COMPANY.hoursShort,
       link: "tel:+919902863697",
     },
     {
@@ -63,7 +64,7 @@ export default function Contact() {
         </svg>
       ),
       title: "Working Hours",
-      content: "Monday - Friday: 9.30AM - 6.30PM",
+      content: COMPANY.hoursDisplay,
       description: "Weekend appointments available",
       link: null,
     },

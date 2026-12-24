@@ -20,6 +20,7 @@ import {
 import JsonLd from "../../components/JsonLd";
 import NewsAndMagazinePortal from "./NewsAndMagazinePortal";
 import ErpServicesPremium from "./ErpServicesPremium";
+import { COMPANY } from "../../lib/company";
 
 export async function generateStaticParams() {
   return getAllServiceSlugs().map((slug) => ({
@@ -1112,11 +1113,11 @@ export default async function ServiceDetailPage({ params }) {
           <div className="mt-16 pt-12 border-t border-white/20">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-white">
               <div>
-                <div className="text-4xl font-bold mb-2">100+</div>
+                <div className="text-4xl font-bold mb-2">{COMPANY.stats.projectsLabel}</div>
                 <div className="text-emerald-100 text-sm font-medium">Projects Delivered</div>
               </div>
               <div>
-                <div className="text-4xl font-bold mb-2">50+</div>
+                <div className="text-4xl font-bold mb-2">{COMPANY.stats.clientsLabel}</div>
                 <div className="text-emerald-100 text-sm font-medium">Happy Clients</div>
               </div>
               <div>

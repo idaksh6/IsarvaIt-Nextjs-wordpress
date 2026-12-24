@@ -10,12 +10,13 @@ import {
   Zap,
   BarChart3
 } from "lucide-react";
+import { COMPANY } from "../../lib/company";
 
 const props = [
   {
     icon: <Users className="w-8 h-8 text-emerald-600" />,
     title: "Expand Without Adding Resources",
-    desc: "Leverage our 50+ expert team without overhead costs.",
+    desc: `Leverage our ${COMPANY.stats.employeesLabel} expert team without overhead costs.`,
     color: "emerald"
   },
   {
