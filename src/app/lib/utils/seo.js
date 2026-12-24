@@ -395,25 +395,45 @@ export function generateArticleSchema(post) {
 }
 
 export function generateJobPostingSchema(job) {
-  return {
+  const isIntern = /intern/i.test(job.jobType || "");
+  const isRemote = /remote/i.test(job.location || "");
+  const city = (job.location || "Bangalore").split(",")[0].trim();
+
+  const schema = {
     "@context": "https://schema.org",
     "@type": "JobPosting",
     title: job.title,
     description: job.description,
-    datePosted: job.postedDate || new Date().toISOString(),
+    employmentType: isIntern ? "INTERN" : "FULL_TIME",
     hiringOrganization: {
       "@type": "Organization",
       name: SITE_NAME,
       sameAs: SITE_URL,
     },
-    jobLocation: {
+    directApply: true,
+  };
+
+  if (job.postedDate) {
+    schema.datePosted = job.postedDate;
+  }
+
+  if (isRemote) {
+    schema.jobLocationType = "TELECOMMUTE";
+    schema.applicantLocationRequirements = {
+      "@type": "Country",
+      name: "IN",
+    };
+  } else {
+    schema.jobLocation = {
       "@type": "Place",
       address: {
         "@type": "PostalAddress",
-        addressLocality: job.location || "Bangalore",
+        addressLocality: city,
+        addressRegion: "Karnataka",
         addressCountry: "IN",
       },
-    },
-    employmentType: job.type || "FULL_TIME",
-  };
+    };
+  }
+
+  return schema;
 }
