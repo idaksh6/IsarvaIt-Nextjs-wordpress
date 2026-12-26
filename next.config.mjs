@@ -61,6 +61,16 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: "/products/hmi-&-display-board",
+        destination: "/products/hmi-display-board",
+        permanent: true,
+      },
+      {
+        source: "/products/hmi-%26-display-board",
+        destination: "/products/hmi-display-board",
+        permanent: true,
+      },
+      {
         source: "/blog",
         destination: "https://blog.isarvait.com/",
         permanent: true,

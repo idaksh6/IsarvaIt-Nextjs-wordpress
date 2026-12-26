@@ -2,11 +2,11 @@ import HmiProductClient from "./HmiProductClient";
 import { generateMetadata as generateSEOMetadata } from "../../lib/utils/seo";
 
 export const metadata = generateSEOMetadata({
-  title: "HMI & Display Board | Industrial Human Machine Interface",
+  title: "HMI & Display Board | Industrial HMI | Isarva",
   description:
-    "HMI & Display Board solutions for industrial control. Supports standee and panel mount HMI models, custom .NET, QT, Web apps integration, WinCC RT, EXOR JMobile SCADA, and plant floor display boards.",
+    "Industrial HMI and display boards for plant floor monitoring and control, with standee and panel mount models and SCADA, .NET, QT and web app support.",
   image: "/products/hmi-display-board/hmi-scada-runtime.png",
-  url: "/products/hmi-&-display-board",
+  url: "/products/hmi-display-board",
   keywords: [
     "HMI Display Board",
     "Industrial HMI",
