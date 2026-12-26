@@ -187,8 +187,7 @@ export async function POST(request) {
     }
 
     console.log('=== CRM API Request Successful ===');
-    // Temporary: confirms the env key is set before the fallback key is removed
-    return NextResponse.json({ success: true, data, keyConfigured: Boolean(process.env.CRM_API_KEY) });
+    return NextResponse.json({ success: true, data });
   } catch (error) {
     console.error('=== CRM API Request Failed ===');
     console.error('Error details:', {
