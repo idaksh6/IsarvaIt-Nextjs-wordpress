@@ -1,10 +1,10 @@
 import RLiFiProductClient from "./RLiFiProductClient";
 import { generateMetadata as generateSEOMetadata } from "../../lib/utils/seo";
 
-export const metadata = generateSEOMetadata({
-  title: "R-LiFi 3.0 | Visible Light Communication & Secure Optical Wireless",
+const _rlifiMeta = generateSEOMetadata({
+  title: "R-LiFi Optical Wireless Data System",
   description:
-    "R-LiFi (Light Fidelity) enables secure, high-speed, line-of-sight wireless optical communication using visible light spectrums. 100% RF-free & EMI immune for defense, healthcare, aviation, and underwater applications.",
+    "R-LiFi sends data using light for secure, high-speed, RF-free communication that is immune to electromagnetic interference. Enquire now.",
   image: "/products/r-lifi/lifi-hardware.png",
   url: "/products/r-lifi",
   keywords: [
@@ -17,6 +17,19 @@ export const metadata = generateSEOMetadata({
     "Secure Wireless Communication",
   ],
 });
+
+export const metadata = {
+  ..._rlifiMeta,
+  title: { absolute: "R-LiFi Optical Wireless Data System | Isarva" },
+  openGraph: {
+    ..._rlifiMeta.openGraph,
+    title: "R-LiFi Optical Wireless Data System | Isarva",
+  },
+  twitter: {
+    ..._rlifiMeta.twitter,
+    title: "R-LiFi Optical Wireless Data System | Isarva",
+  },
+};
 
 export default function RLiFiPage() {
   return (

@@ -3,11 +3,94 @@
 import Link from "../components/AppLink";
 import { useState, useMemo, useRef } from "react";
 
+const IOT_HARDWARE_PRODUCTS = [
+  {
+    slug: "r-lifi",
+    href: "/products/r-lifi",
+    title: "R-LiFi",
+    category: "Optical Wireless",
+    icon: "📡",
+    tagline: "Visible Light Communication & Optical Wireless",
+    shortDescription:
+      "Secure, high-speed, RF-free optical wireless data transmission immune to electromagnetic interference for defense, healthcare, aviation, and subsea applications.",
+  },
+  {
+    slug: "vibration-sensor",
+    href: "/products/vibration-sensor",
+    title: "Vibration Sensor",
+    category: "Condition Monitoring",
+    icon: "📈",
+    tagline: "3-Axis Industrial Vibration & Temperature Sensor",
+    shortDescription:
+      "Predictive maintenance sensor measuring RMS velocity, peak acceleration, displacement, and bearing temperature over Modbus RS485, Wi-Fi, and 4G LTE.",
+  },
+  {
+    slug: "rfid-reader",
+    href: "/products/rfid-reader",
+    title: "RFID Reader",
+    category: "Industrial IoT",
+    icon: "🏷️",
+    tagline: "Long-Range UHF RFID Readers & Antennas",
+    shortDescription:
+      "Industrial UHF RFID readers with fast multi-tag scanning, IP65 housing, TCP/IP, MQTT, Wi-Fi, and 4G LTE uplink for asset tracking and access control.",
+  },
+  {
+    slug: "data-logger-iiot-4-0-1",
+    href: "/products/data-logger-iiot-4-0-1",
+    title: "Data Logger IIoT 4.0",
+    category: "Industrial IoT",
+    icon: "📊",
+    tagline: "Industrial IoT Gateway & Telemetry Unit",
+    shortDescription:
+      "Intelligent industrial data logger with isolated I/O, Modbus RTU/TCP, MQTT, 4G LTE, and IP65 options for remote telemetry and OEM builds.",
+  },
+  {
+    slug: "cloud-plc-4-0-1",
+    href: "/products/cloud-plc-4-0-1",
+    title: "Cloud PLC 4.0",
+    category: "Industrial Automation",
+    icon: "☁️",
+    tagline: "Programmable Industrial Edge Controller",
+    shortDescription:
+      "Cloud-connected PLC edge controller with isolated I/O, Modbus RTU/TCP, MQTT, Wi-Fi/4G, and OPC support for SCADA and automation workloads.",
+  },
+  {
+    slug: "data-acquisition-system",
+    href: "/products/data-acquisition-system",
+    title: "Data Acquisition System",
+    category: "Industrial IoT",
+    icon: "⚡",
+    tagline: "64-Channel DAS with Integrated Display",
+    shortDescription:
+      "Industrial Data Acquisition System featuring a built-in Windows 11 PC, 64-channel logging, Modbus integration, and real-time visualization.",
+  },
+  {
+    slug: "das-datalogger",
+    href: "/products/das-datalogger",
+    title: "DAS Datalogger",
+    category: "Industrial IoT",
+    icon: "💾",
+    tagline: "Real-Time Parameter Monitoring & Logging",
+    shortDescription:
+      "Comprehensive DAS data logger for continuous 64-channel parameter logging, industrial monitoring, and cloud IoT integration.",
+  },
+  {
+    slug: "biometric-authentication",
+    href: "/products/biometric-authentication",
+    title: "Biometric Authentication",
+    category: "Industrial Security",
+    icon: "🔒",
+    tagline: "PLC, SCADA & HMI Fingerprint Access Control",
+    shortDescription:
+      "Industrial biometric authentication system with encrypted logs and Modbus RTU/TCP integration for operator verification on PLC and HMI panels.",
+  },
+];
+
 export default function ProductsListClient({ productsData }) {
   const [searchQuery, setSearchQuery] = useState("");
   const productsGridRef = useRef(null);
 
-  // Filter products based on search query and exclude staging items
+  // Filter software products based on search query and exclude staging / IoT items (shown in dedicated section below)
   const filteredProducts = useMemo(() => {
     // First, exclude any items that are meant for staging only
     const IOT_SLUGS = [
@@ -46,6 +129,19 @@ export default function ProductsListClient({ productsData }) {
     const insertAt = Math.min(3, others.length);
     return [...others.slice(0, insertAt), billSoft, ...others.slice(insertAt)];
   }, [searchQuery, productsData]);
+
+  const filteredIotProducts = useMemo(() => {
+    if (!searchQuery.trim()) return IOT_HARDWARE_PRODUCTS;
+    const query = searchQuery.toLowerCase();
+    return IOT_HARDWARE_PRODUCTS.filter((product) =>
+      product.title.toLowerCase().includes(query) ||
+      product.tagline.toLowerCase().includes(query) ||
+      product.shortDescription.toLowerCase().includes(query) ||
+      product.category.toLowerCase().includes(query)
+    );
+  }, [searchQuery]);
+
+  const totalMatches = filteredProducts.length + filteredIotProducts.length;
 
   // Scroll to products grid
   const scrollToProducts = () => {
@@ -163,10 +259,10 @@ export default function ProductsListClient({ productsData }) {
               {/* Search Results Count */}
               {searchQuery && (
                 <div className="mt-4 text-sm text-gray-600 font-medium lg:text-left text-center">
-                  {filteredProducts.length === 0 ? (
+                  {totalMatches === 0 ? (
                     <span className="text-red-600">No products found matching "{searchQuery}"</span>
                   ) : (
-                    <span>Found {filteredProducts.length} product{filteredProducts.length !== 1 ? 's' : ''} matching "{searchQuery}"</span>
+                    <span>Found {totalMatches} product{totalMatches !== 1 ? 's' : ''} matching "{searchQuery}"</span>
                   )}
                 </div>
               )}
@@ -178,7 +274,7 @@ export default function ProductsListClient({ productsData }) {
       {/* Products Grid Section */}
       <section ref={productsGridRef} className="py-12 lg:py-16 bg-white scroll-mt-8">
         <div className="max-w-7xl mx-auto px-6">
-          {filteredProducts.length === 0 ? (
+          {totalMatches === 0 ? (
             /* No Results State */
             <div className="text-center py-20">
               <div className="w-24 h-24 rounded-full bg-gray-100 flex items-center justify-center mx-auto mb-6">
@@ -199,76 +295,143 @@ export default function ProductsListClient({ productsData }) {
               </button>
             </div>
           ) : (
-            /* Products Grid — flex + justify-center centers incomplete last rows */
-            <div className="flex flex-wrap justify-center gap-8 items-stretch">
-              {filteredProducts.map((product) => (
-                <Link
-                  key={product.slug}
-                  href={`/product/${product.slug}`}
-                  prefetch={false}
-                  className="product-click-trigger group flex self-stretch w-full md:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.333rem)]"
-                  data-product-name={product.title}
-                  onClick={() => {
-                    if (window.dataLayer) {
-                      window.dataLayer.push({
-                        event: 'product_click',
-                        'product-name': product.title
-                      });
-                    }
-                  }}
-                >
-                  <div className="relative rounded-3xl p-8 w-full flex flex-col flex-1 transition-all duration-300 hover:scale-[1.02] bg-white border-2 border-gray-100 hover:border-emerald-300 shadow-lg hover:shadow-2xl items-center text-center">
-                    {/* Hover Gradient Effect */}
-                    <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-emerald-400/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+            <>
+              {filteredProducts.length > 0 && (
+                /* Products Grid — flex + justify-center centers incomplete last rows */
+                <div className="flex flex-wrap justify-center gap-8 items-stretch">
+                  {filteredProducts.map((product) => (
+                    <Link
+                      key={product.slug}
+                      href={`/product/${product.slug}`}
+                      prefetch={false}
+                      className="product-click-trigger group flex self-stretch w-full md:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.333rem)]"
+                      data-product-name={product.title}
+                      onClick={() => {
+                        if (window.dataLayer) {
+                          window.dataLayer.push({
+                            event: 'product_click',
+                            'product-name': product.title
+                          });
+                        }
+                      }}
+                    >
+                      <div className="relative rounded-3xl p-8 w-full flex flex-col flex-1 transition-all duration-300 hover:scale-[1.02] bg-white border-2 border-gray-100 hover:border-emerald-300 shadow-lg hover:shadow-2xl items-center text-center">
+                        {/* Hover Gradient Effect */}
+                        <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-emerald-400/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
 
-                    <div className="relative z-[1] w-full flex flex-col flex-1 min-h-0">
-                      {/* Category Badge */}
-                      <div className="mb-4 h-7 flex items-center justify-center shrink-0">
-                        <span className="bg-emerald-50 text-emerald-700 text-xs font-bold px-3 py-1 rounded-full border-2 border-emerald-200 shadow-md whitespace-nowrap">
-                          {product.category}
-                        </span>
+                        <div className="relative z-[1] w-full flex flex-col flex-1 min-h-0">
+                          {/* Category Badge */}
+                          <div className="mb-4 h-7 flex items-center justify-center shrink-0">
+                            <span className="bg-emerald-50 text-emerald-700 text-xs font-bold px-3 py-1 rounded-full border-2 border-emerald-200 shadow-md whitespace-nowrap">
+                              {product.category}
+                            </span>
+                          </div>
+
+                          {/* Icon */}
+                          <div className="w-16 h-16 shrink-0 rounded-2xl bg-gradient-to-br from-emerald-400 to-green-500 flex items-center justify-center mb-6 mx-auto shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <span className="text-3xl">{product.icon}</span>
+                          </div>
+
+                          {/* Title */}
+                          <div className="mb-2 w-full h-16 flex items-center justify-center shrink-0">
+                            <h3 className="line-clamp-2 group-hover:text-emerald-700 transition-colors duration-300">
+                              {product.title}
+                            </h3>
+                          </div>
+
+                          {/* Tagline */}
+                          <div className="mb-2 flex h-[3.25rem] w-full items-center justify-center shrink-0">
+                            {product.tagline ? (
+                              <p className="text-emerald-600 font-semibold line-clamp-2 leading-snug">
+                                {product.tagline}
+                              </p>
+                            ) : (
+                              <span className="sr-only">No tagline</span>
+                            )}
+                          </div>
+
+                          {/* Description */}
+                          <p className="flex-1 text-gray-700 text-sm leading-relaxed min-h-[4.75rem] line-clamp-4 w-full mb-6">
+                            {product.shortDescription}
+                          </p>
+
+                          {/* CTA pinned to bottom */}
+                          <div className="mt-auto shrink-0 flex items-center justify-center gap-2 text-emerald-600 font-semibold group-hover:gap-3 transition-all duration-200 pt-4 border-t border-gray-50 w-full min-w-0">
+                            <span className="truncate">Explore {product.title}</span>
+                            <svg className="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                            </svg>
+                          </div>
+                        </div>
                       </div>
+                    </Link>
+                  ))}
+                </div>
+              )}
 
-                      {/* Icon */}
-                      <div className="w-16 h-16 shrink-0 rounded-2xl bg-gradient-to-br from-emerald-400 to-green-500 flex items-center justify-center mb-6 mx-auto shadow-lg group-hover:scale-110 transition-transform duration-300">
-                        <span className="text-3xl">{product.icon}</span>
-                      </div>
+              {/* Industrial IoT & Hardware Products Section */}
+              {filteredIotProducts.length > 0 && (
+                <div className={filteredProducts.length > 0 ? "mt-16 pt-14 border-t border-emerald-100" : ""}>
+                  <div className="text-center mb-10">
+                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-50 text-emerald-800 font-semibold text-sm mb-4 border border-emerald-200">
+                      Industrial Hardware &amp; IIoT
+                    </div>
+                    <h2 className="mb-4 capitalize">
+                      Industrial IoT &amp; Hardware Products
+                    </h2>
+                    <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                      Edge controllers, optical wireless systems, RFID readers, and condition-monitoring sensors engineered for demanding environments.
+                    </p>
+                  </div>
 
-                      {/* Title */}
-                      <div className="mb-2 w-full h-16 flex items-center justify-center shrink-0">
-                        <h3 className="line-clamp-2 group-hover:text-emerald-700 transition-colors duration-300">
-                          {product.title}
-                        </h3>
-                      </div>
-
-                      {/* Tagline */}
-                      <div className="mb-2 flex h-[3.25rem] w-full items-center justify-center shrink-0">
-                        {product.tagline ? (
-                          <p className="text-emerald-600 font-semibold line-clamp-2 leading-snug">
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+                    {filteredIotProducts.map((product) => (
+                      <Link
+                        key={product.slug}
+                        href={product.href}
+                        prefetch={false}
+                        className="product-click-trigger group flex self-stretch"
+                        data-product-name={product.title}
+                        onClick={() => {
+                          if (window.dataLayer) {
+                            window.dataLayer.push({
+                              event: 'product_click',
+                              'product-name': product.title
+                            });
+                          }
+                        }}
+                      >
+                        <div className="relative rounded-3xl p-6 w-full flex flex-col flex-1 transition-all duration-300 hover:scale-[1.02] bg-white border-2 border-gray-100 hover:border-emerald-300 shadow-md hover:shadow-xl items-center text-center">
+                          <div className="mb-3 h-6 flex items-center justify-center shrink-0">
+                            <span className="bg-emerald-50 text-emerald-700 text-xs font-bold px-3 py-1 rounded-full border border-emerald-200 whitespace-nowrap">
+                              {product.category}
+                            </span>
+                          </div>
+                          <div className="w-14 h-14 shrink-0 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center mb-4 mx-auto shadow-md group-hover:scale-110 transition-transform duration-300">
+                            <span className="text-2xl">{product.icon}</span>
+                          </div>
+                          <h3 className="text-xl mb-2 group-hover:text-emerald-700 transition-colors duration-300">
+                            {product.title}
+                          </h3>
+                          <p className="text-emerald-600 font-semibold text-sm leading-snug mb-3">
                             {product.tagline}
                           </p>
-                        ) : (
-                          <span className="sr-only">No tagline</span>
-                        )}
-                      </div>
-
-                      {/* Description */}
-                      <p className="flex-1 text-gray-700 text-sm leading-relaxed min-h-[4.75rem] line-clamp-4 w-full mb-6">
-                        {product.shortDescription}
-                      </p>
-
-                      {/* CTA pinned to bottom */}
-                      <div className="mt-auto shrink-0 flex items-center justify-center gap-2 text-emerald-600 font-semibold group-hover:gap-3 transition-all duration-200 pt-4 border-t border-gray-50 w-full">
-                        Explore Product
-                        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                        </svg>
-                      </div>
-                    </div>
+                          <p className="flex-1 text-gray-700 text-sm leading-relaxed mb-5">
+                            {product.shortDescription}
+                          </p>
+                          <div className="mt-auto shrink-0 flex items-center justify-center gap-2 text-emerald-600 font-semibold text-sm group-hover:gap-3 transition-all duration-200 pt-3 border-t border-gray-50 w-full min-w-0">
+                            <span className="truncate">Explore {product.title}</span>
+                            <svg className="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                            </svg>
+                          </div>
+                        </div>
+                      </Link>
+                    ))}
                   </div>
-                </Link>
-              ))}
-            </div>
+                </div>
+              )}
+            </>
           )}
         </div>
       </section>

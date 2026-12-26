@@ -7,6 +7,8 @@ export const industriesData = [
   {
     slug: "banking-and-financial-services",
     title: "Banking & Financial Services",
+    seoTitle: "Banking & Fintech Software Solutions",
+    metaDescription: "Digital solutions for banks, financial institutions and fintech firms that improve customer service and operations. Talk to Isarva.",
     icon: "🏦",
     heroImage: "/Industries/Banking & Financial/Banner-img.jpg",
     color: "from-blue-500 to-indigo-600",
@@ -76,6 +78,8 @@ export const industriesData = [
   {
     slug: "education",
     title: "Education",
+    seoTitle: "Education & EdTech Software Solutions",
+    metaDescription: "Learning management systems and digital education platforms for schools, colleges and training providers, built by Isarva Infotech.",
     icon: "🎓",
     heroImage: "/Industries/Education/Banner-img.jpg",
     color: "from-purple-500 to-pink-600",
@@ -143,6 +147,8 @@ export const industriesData = [
   {
     slug: "insurance",
     title: "Insurance",
+    seoTitle: "Insurance Software Solutions",
+    metaDescription: "Software for policy management, claims processing and customer engagement to modernise insurance operations. Talk to Isarva.",
     icon: "🛡️",
     heroImage: "/Industries/Insurance/Banner-img.jpg",
     color: "from-teal-500 to-cyan-600",
@@ -206,6 +212,8 @@ export const industriesData = [
   {
     slug: "health-care-life-sciences",
     title: "Healthcare & Life Sciences",
+    seoTitle: "Healthcare Software Development",
+    metaDescription: "Healthcare software including patient management, health records and telemedicine platforms from Isarva Infotech. Discuss your needs.",
     icon: "🏥",
     heroImage: "/Industries/Healthcare & Lifesciences/Banner-img.jpg",
     color: "from-red-500 to-rose-600",
@@ -273,6 +281,8 @@ export const industriesData = [
   {
     slug: "manufacturing",
     title: "Manufacturing",
+    seoTitle: "Manufacturing Software & IoT Solutions",
+    metaDescription: "IoT, automation and ERP solutions that improve production and supply chain management for manufacturers. Speak with Isarva Infotech.",
     icon: "🏭",
     heroImage: "/Industries/Manufacturing/Banner-img.jpg",
     color: "from-orange-500 to-amber-600",
@@ -340,6 +350,8 @@ export const industriesData = [
   {
     slug: "media-entertainment",
     title: "Media & Entertainment",
+    seoTitle: "Media & Entertainment Software",
+    metaDescription: "Content management, digital media and streaming platforms for media and entertainment businesses, built by Isarva Infotech.",
     icon: "🎬",
     heroImage: "/Industries/Media & Entertainment/Banner-img.jpg",
     color: "from-pink-500 to-purple-600",
@@ -407,6 +419,8 @@ export const industriesData = [
   {
     slug: "bpo-services-ites",
     title: "BPO Services – ITES",
+    seoTitle: "BPO & ITES Software Solutions",
+    metaDescription: "CRM, workforce management and automation platforms for BPO and IT-enabled service companies. Discuss your workflow with Isarva.",
     icon: "💼",
     heroImage: "/Industries/BPO-Services/Banner-img.jpg",
     color: "from-green-500 to-emerald-600",
@@ -474,6 +488,8 @@ export const industriesData = [
   {
     slug: "restaurant",
     title: "Restaurant",
+    seoTitle: "Restaurant Technology Solutions",
+    metaDescription: "Cloud POS, table management, kitchen display and billing solutions for restaurants and cafes from Isarva Infotech.",
     icon: "🍽️",
     heroImage: "/products/restaurant-pos/hero-clean.png",
     color: "from-[#2aa35f] to-[#1f6b5c]",

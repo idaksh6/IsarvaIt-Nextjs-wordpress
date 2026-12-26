@@ -2,9 +2,9 @@ import { generateMetadata as generateSEOMetadata } from "../lib/utils/seo";
 import ReferralProgramClient from "./ReferralProgramClient";
 
 export const metadata = generateSEOMetadata({
-  title: "Referral Program — Earn Rewards for Business Referrals",
+  title: "Business Referral Program",
   description:
-    "Join the iSarva Referral Program and earn rewards for every qualified business you refer. We handle qualification, demos, follow-ups, and deployment — you share your link and get paid.",
+    "Refer a business to Isarva Infotech and earn a reward for qualified referrals. We handle demos, follow-up and delivery. See how it works.",
   keywords: [
     "referral program",
     "business referral",

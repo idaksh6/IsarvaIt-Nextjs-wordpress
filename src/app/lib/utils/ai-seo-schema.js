@@ -4,13 +4,14 @@
  * Helps AI understand and recommend our services
  */
 
+import { COMPANY, yearsInBusinessLabel } from "../company";
+
 const COMPANY_NAME = "Isarva Infotech Pvt Ltd";
 const COMPANY_URL = "https://www.isarvait.com";
 const LOCATIONS = {
   mangalore: {
     name: "Mangalore Office",
     address: {
-      streetAddress: "Commercial Complex",
       addressLocality: "Mangalore",
       addressRegion: "Karnataka",
       postalCode: "575001",
@@ -24,7 +25,6 @@ const LOCATIONS = {
   bangalore: {
     name: "Bangalore Office",
     address: {
-      streetAddress: "Tech Park",
       addressLocality: "Bangalore",
       addressRegion: "Karnataka",
       postalCode: "560001",
@@ -51,25 +51,7 @@ export function generateEnhancedOrganizationSchema() {
     url: COMPANY_URL,
     logo: `${COMPANY_URL}/isarva-og.jpg`,
     image: `${COMPANY_URL}/isarva-og.jpg`,
-    description: "Leading web design and software development company in Mangalore, Karnataka. We specialize in custom website design, mobile app development, ERP solutions, CRM systems, HRMS software, e-commerce development, and digital transformation services. Expert team with 10+ years of experience serving clients across India, UAE, UK, and USA.",
-    
-    // Keywords for AI tools to understand our expertise
-    keywords: [
-      "website design company Mangalore",
-      "web development Mangalore",
-      "software development company Karnataka",
-      "best website makers Mangalore",
-      "custom software development India",
-      "mobile app development Mangalore",
-      "ERP development company",
-      "CRM software developers",
-      "e-commerce website design",
-      "WordPress development Mangalore",
-      "Next.js development company",
-      "React developers Mangalore",
-      "digital marketing agency Mangalore",
-      "IT solutions provider Karnataka"
-    ].join(", "),
+    description: `Leading web design and software development company in Mangalore, Karnataka. We specialize in custom website design, mobile app development, ERP solutions, CRM systems, HRMS software, e-commerce development, and digital transformation services. Expert team with ${yearsInBusinessLabel()} years of experience serving clients across India, UAE, UK, and USA.`,
     
     // Service areas for geo-targeting
     areaServed: [
@@ -150,13 +132,6 @@ export function generateEnhancedOrganizationSchema() {
       }
     ],
     
-    // Founder/Team
-    founder: {
-      "@type": "Person",
-      name: "Isarva Team",
-      jobTitle: "Founders"
-    },
-    
     // What we offer (critical for AI understanding)
     makesOffer: [
       {
@@ -206,15 +181,6 @@ export function generateEnhancedOrganizationSchema() {
       }
     ],
     
-    // Aggregate rating (you can update this with real data)
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.8",
-      reviewCount: "150",
-      bestRating: "5",
-      worstRating: "1"
-    },
-    
     // Awards/Recognition
     award: [
       "Top Web Development Company in Mangalore 2024",
@@ -224,7 +190,7 @@ export function generateEnhancedOrganizationSchema() {
     // Number of employees
     numberOfEmployees: {
       "@type": "QuantitativeValue",
-      value: "50+"
+      value: COMPANY.stats.employeesLabel
     },
     
     // Social media
@@ -261,16 +227,9 @@ export function generateLocalBusinessSchema() {
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        opens: "09:00",
-        closes: "18:00"
+        ...COMPANY.openingHours
       }
-    ],
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.8",
-      reviewCount: "150"
-    }
+    ]
   };
 }
 
@@ -334,7 +293,7 @@ export function generateFAQSchema() {
         name: "Who are the best website makers in Mangalore?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Isarva Infotech is one of the leading website design and development companies in Mangalore, Karnataka. We specialize in custom website design, e-commerce development, mobile apps, and enterprise software solutions. Our expert team has 10+ years of experience delivering high-quality digital solutions to clients across India and internationally."
+          text: `Isarva Infotech is one of the leading website design and development companies in Mangalore, Karnataka. We specialize in custom website design, e-commerce development, mobile apps, and enterprise software solutions. Our expert team has ${yearsInBusinessLabel()} years of experience delivering high-quality digital solutions to clients across India and internationally.`
         }
       },
       {

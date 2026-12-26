@@ -28,9 +28,9 @@ const ICON_STROKE = 2;
 
 /* -- SEO metadata ---------------------------------- */
 export const metadata = generateSEOMetadata({
-  title: "Privacy Policy",
+  title: "Privacy Policy & Terms",
   description:
-    "Learn how Isarva Infotech collects, uses, and protects your personal information. Our privacy policy outlines your rights and our commitment to data security and transparency.",
+    "How Isarva Infotech collects, uses and protects your personal information, plus cookie, refund, trademark and abuse policies and your rights.",
   keywords: [
     "privacy policy",
     "data protection",

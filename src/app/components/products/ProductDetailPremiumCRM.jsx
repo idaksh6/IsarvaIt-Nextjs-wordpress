@@ -501,7 +501,7 @@ export default function ProductDetailPremiumCRM({
                     className="relative z-10 w-full max-w-[500px]"
                   >
                     <img
-                      src="/products/crm/mockups/CRM-mobile-mockup.png"
+                      src="/products/crm/mockups/CRM-mobile-mockup.webp"
                       alt="Isarva CRM Mobile App"
                       className="h-auto w-full scale-105 object-contain drop-shadow-2xl"
                     />

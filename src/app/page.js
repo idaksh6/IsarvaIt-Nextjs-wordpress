@@ -15,14 +15,11 @@ import { fetchPosts } from "./lib/api/wordpress-api";
 import { generateMetadata as generateSEOMetadata, generateOrganizationSchema } from "./lib/utils/seo";
 import {
   generateEnhancedOrganizationSchema,
-  generateLocalBusinessSchema,
-  generateProfessionalServiceSchema,
-  generateFAQSchema
 } from "./lib/utils/ai-seo-schema";
 
-export const metadata = generateSEOMetadata({
-  title: "Offshore IT Partner for Scalable Digital Products — Web, Mobile & Cloud",
-  description: "Accelerate your digital growth with Isarva Infotech, your trusted offshore IT partner. We specialize in building scalable web, mobile, and cloud solutions for global businesses. Leverage 10+ years of expertise in custom software development and digital transformation.",
+const _homeMeta = generateSEOMetadata({
+  title: "Web & Software Development Company in Mangalore",
+  description: "Isarva Infotech builds websites, mobile apps, ERP, CRM and HRMS software for businesses in Mangalore, across India and overseas. Talk to our experts.",
   keywords: [
     "project management software",
     "project management application",
@@ -79,6 +76,19 @@ export const metadata = generateSEOMetadata({
   image: "https://www.isarvait.com/isarva-og.jpg",
 });
 
+export const metadata = {
+  ..._homeMeta,
+  title: { absolute: "Web & Software Development Company in Mangalore | Isarva" },
+  openGraph: {
+    ..._homeMeta.openGraph,
+    title: "Web & Software Development Company in Mangalore | Isarva",
+  },
+  twitter: {
+    ..._homeMeta.twitter,
+    title: "Web & Software Development Company in Mangalore | Isarva",
+  },
+};
+
 // Revalidate this page every 60 seconds (ISR - Incremental Static Regeneration)
 // This prevents API calls on every page load, only rebuilds when cache expires
 export const revalidate = 60;
@@ -132,30 +142,15 @@ export default async function HomePage() {
   const servicesData = sections.services;
   const techStackData = sections.techStack;
 
-  // Generate comprehensive AI-optimized schemas
+  // Generate clean, policy-compliant Organization schema
   const enhancedOrgSchema = generateEnhancedOrganizationSchema();
-  const localBusinessSchema = generateLocalBusinessSchema();
-  const professionalServiceSchema = generateProfessionalServiceSchema();
-  const faqSchema = generateFAQSchema();
 
   return (
     <div className="relative min-h-screen">
-      {/* Comprehensive JSON-LD Schema for AI SEO */}
+      {/* JSON-LD Schema */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(enhancedOrgSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(professionalServiceSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <div className="relative">
         <HeroSection data={heroData} />

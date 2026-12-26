@@ -1,15 +1,34 @@
 import Link from "../components/AppLink";
 import ContactForm from "../components/ContactForm";
 import StickyContactInfoV2 from "../components/StickyContactInfoV2";
-import { generateMetadata as generateSEOMetadata } from "../lib/utils/seo";
+import {
+  generateMetadata as generateSEOMetadata,
+  generateContactPageSchema,
+  generateBreadcrumbListSchema,
+} from "../lib/utils/seo";
+import JsonLd from "../components/JsonLd";
+import { COMPANY } from "../lib/company";
 
-export const metadata = generateSEOMetadata({
-  title: "Contact Us - Get in Touch with Our Experts",
-  description: "Have a project in mind? Contact Isarva for expert technology solutions. We respond within 24 hours. Offices in Mangalore, Bangalore, Dubai, and UK. Call +91 9902863697 or email marketing@isarvait.com",
+const _contactMeta = generateSEOMetadata({
+  title: "Mangalore & Bangalore",
+  description: "Contact Isarva Infotech about web, mobile or software projects. Call +91 99028 63697, email marketing@isarvait.com or send us your requirement.",
   keywords: ["contact", "get in touch", "IT support", "project inquiry", "consultation", "reach us"],
   url: "/contact",
   image: "https://www.isarvait.com/isarva-og.jpg",
 });
+
+export const metadata = {
+  ..._contactMeta,
+  title: { absolute: "Contact Isarva Infotech | Mangalore & Bangalore" },
+  openGraph: {
+    ..._contactMeta.openGraph,
+    title: "Contact Isarva Infotech | Mangalore & Bangalore",
+  },
+  twitter: {
+    ..._contactMeta.twitter,
+    title: "Contact Isarva Infotech | Mangalore & Bangalore",
+  },
+};
 
 // Force static rendering
 export const dynamic = 'force-static';
@@ -35,7 +54,7 @@ export default function Contact() {
       ),
       title: "Call Us",
       content: "+91 9902863697",
-      description: "Mon-Fri from 9.30am to 6.30pm",
+      description: COMPANY.hoursShort,
       link: "tel:+919902863697",
     },
     {
@@ -45,7 +64,7 @@ export default function Contact() {
         </svg>
       ),
       title: "Working Hours",
-      content: "Monday - Friday: 9.30AM - 6.30PM",
+      content: COMPANY.hoursDisplay,
       description: "Weekend appointments available",
       link: null,
     },
@@ -90,8 +109,20 @@ export default function Contact() {
     },
   ];
 
+  const contactSchema = generateContactPageSchema({
+    title: "Contact Isarva Infotech | Mangalore & Bangalore",
+    description: "Contact Isarva Infotech about web, mobile or software projects. Call +91 99028 63697, email marketing@isarvait.com or send us your requirement.",
+    url: "/contact",
+  });
+  const breadcrumbSchema = generateBreadcrumbListSchema([
+    { name: "Home", url: "/" },
+    { name: "Contact", url: "/contact" },
+  ]);
+
   return (
     <div className="bg-white overflow-hidden">
+      <JsonLd data={contactSchema} />
+      <JsonLd data={breadcrumbSchema} />
       {/* Contact Section with Banner Gradient */}
       <section className="relative pt-32 lg:pt-40 pb-10 lg:pb-20 bg-gradient-to-b from-[#d4f4dd] via-[#defae4] to-white">
         {/* Background Decorations - Wrapped to contain overflow without breaking sticky */}

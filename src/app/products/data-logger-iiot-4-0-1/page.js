@@ -1,10 +1,10 @@
 import RdlProductClient from "./RdlProductClient";
 import { generateMetadata as generateSEOMetadata } from "../../lib/utils/seo";
 
-export const metadata = generateSEOMetadata({
-  title: "Data Logger IIoT 4.0 | Industrial IoT Gateway",
+const _dataLoggerMeta = generateSEOMetadata({
+  title: "Industrial IoT Data Logger & Gateway",
   description:
-    "Intelligent Industrial Data Logger with isolated I/O, Modbus RTU/TCP, MQTT, 4G LTE & IP65 options. Custom OEM solutions, downloads & SDKs.",
+    "Data logger with isolated I/O, Modbus RTU/TCP, MQTT, 4G and IP65 options, plus custom OEM builds. Download details or enquire.",
   image: "/products/rdl-product/data-logger-og.jpg",
   url: "/products/data-logger-iiot-4-0-1",
   keywords: [
@@ -16,6 +16,19 @@ export const metadata = generateSEOMetadata({
     "Remote Telemetry Unit",
   ],
 });
+
+export const metadata = {
+  ..._dataLoggerMeta,
+  title: { absolute: "Industrial IoT Data Logger & Gateway | Isarva" },
+  openGraph: {
+    ..._dataLoggerMeta.openGraph,
+    title: "Industrial IoT Data Logger & Gateway | Isarva",
+  },
+  twitter: {
+    ..._dataLoggerMeta.twitter,
+    title: "Industrial IoT Data Logger & Gateway | Isarva",
+  },
+};
 
 export default function RdlProductPage() {
   return (

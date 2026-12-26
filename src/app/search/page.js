@@ -10,6 +10,7 @@ import { servicesData as services } from "../lib/data/services-data";
 import { industriesData as industries } from "../lib/data/industries-data";
 import { jobsData as jobs } from "../lib/data/jobsData";
 import { getBlogPosts } from "../lib/services/blog-service";
+import { yearsInBusinessLabel } from "../lib/company";
 
 // Static Pages Data
 const staticPages = [
@@ -22,7 +23,7 @@ const staticPages = [
   {
     name: "About Us",
     slug: "/about",
-    description: "Learn about Isarva Infotech, our mission, vision, team, and 20+ years of experience in delivering world-class software solutions.",
+    description: `Learn about Isarva Infotech, our mission, vision, team, and ${yearsInBusinessLabel()} years of experience in delivering world-class software solutions.`,
     keywords: ["about", "company", "team", "mission", "vision", "who we are", "our story", "experience"]
   },
   {
@@ -141,11 +142,10 @@ function SearchResults() {
 
     // Search Services
     const serviceResults = services.filter((item) => {
-      // Exclude staging, old, and no-index services (like WhatsApp CRM, News & Magazine Portal)
+      // Exclude staging and old services
       const isHidden = 
         item.slug?.includes("staging") || 
-        item.slug?.includes("-old") || 
-        item.slug === "news-and-magazine-portal";
+        item.slug?.includes("-old");
       if (isHidden) return false;
 
       return (
@@ -580,7 +580,7 @@ function SearchResults() {
                         {job.description}
                       </p>
                       <span className="inline-flex items-center text-orange-600 font-semibold text-sm">
-                        View Job Details
+                        View {job.title} Role
                         <svg
                           className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"
                           fill="none"

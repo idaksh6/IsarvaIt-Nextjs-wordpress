@@ -10,21 +10,52 @@ import {
   CheckCircle2,
   Briefcase
 } from "lucide-react";
-import { generateMetadata as generateSEOMetadata } from "../lib/utils/seo";
+import {
+  generateMetadata as generateSEOMetadata,
+  generateAboutPageSchema,
+  generateBreadcrumbListSchema,
+} from "../lib/utils/seo";
+import JsonLd from "../components/JsonLd";
 import AboutHeroSlider from "./AboutHeroSlider";
+import { COMPANY, yearsInBusinessLabel } from "../lib/company";
 
-export const metadata = generateSEOMetadata({
-  title: "About Us - Leading IT Solutions Provider",
-  description: "Precision in Technology. Purpose in Impact. Learn about Isarva Infotech's legacy of innovation, our expert team, and commitment to delivering exceptional digital solutions since our founding.",
+const _aboutMeta = generateSEOMetadata({
+  title: "IT Company in Mangalore",
+  description: "Meet Isarva Infotech, a software and web development company in Mangalore. See how we work, what we build and the industries we serve.",
   keywords: ["about us", "company profile", "IT company", "software development company", "technology partner", "innovation"],
   url: "/about",
   image: "https://www.isarvait.com/isarva-og.jpg",
   noIndex: false,
 });
 
+export const metadata = {
+  ..._aboutMeta,
+  title: { absolute: "About Isarva Infotech | IT Company in Mangalore" },
+  openGraph: {
+    ..._aboutMeta.openGraph,
+    title: "About Isarva Infotech | IT Company in Mangalore",
+  },
+  twitter: {
+    ..._aboutMeta.twitter,
+    title: "About Isarva Infotech | IT Company in Mangalore",
+  },
+};
+
 export default function AboutPage() {
+  const aboutSchema = generateAboutPageSchema({
+    title: "About Isarva Infotech | IT Company in Mangalore",
+    description: "Meet Isarva Infotech, a software and web development company in Mangalore. See how we work, what we build and the industries we serve.",
+    url: "/about",
+  });
+  const breadcrumbSchema = generateBreadcrumbListSchema([
+    { name: "Home", url: "/" },
+    { name: "About", url: "/about" },
+  ]);
+
   return (
     <div className="bg-[#FDF8F2] overflow-hidden font-sans text-[#1a1f24]">
+      <JsonLd data={aboutSchema} />
+      <JsonLd data={breadcrumbSchema} />
 
       {/* 1. HERO SECTION */}
       <section className="relative pt-36 lg:pt-48 pb-12 lg:pb-16 overflow-hidden bg-gradient-to-b from-[#F0F7F4] to-[#FDF8F2]">
@@ -57,7 +88,7 @@ export default function AboutPage() {
               <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-6">
                 <TrendingUp className="w-6 h-6 text-[#10b981]" />
               </div>
-              <span className="text-5xl md:text-6xl font-display font-bold mb-2">15+</span>
+              <span className="text-5xl md:text-6xl font-display font-bold mb-2">{yearsInBusinessLabel()}</span>
               <p className="text-[#FDF8F2]/60 text-sm md:text-base tracking-widest capitalize font-bold text-center lg:text-left">Years of <br className="hidden md:block" /> Expertise</p>
             </div>
 
@@ -65,7 +96,7 @@ export default function AboutPage() {
               <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-6">
                 <Cpu className="w-6 h-6 text-[#10b981]" />
               </div>
-              <span className="text-5xl md:text-6xl font-display font-bold mb-2">1,000+</span>
+              <span className="text-5xl md:text-6xl font-display font-bold mb-2">{COMPANY.stats.projectsLabel}</span>
               <p className="text-[#FDF8F2]/60 text-sm md:text-base tracking-widest capitalize font-bold text-center lg:text-left">Projects <br className="hidden md:block" /> Delivered</p>
             </div>
 
@@ -73,7 +104,7 @@ export default function AboutPage() {
               <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-6">
                 <Users className="w-6 h-6 text-[#10b981]" />
               </div>
-              <span className="text-5xl md:text-6xl font-display font-bold mb-2">500+</span>
+              <span className="text-5xl md:text-6xl font-display font-bold mb-2">{COMPANY.stats.clientsLabel}</span>
               <p className="text-[#FDF8F2]/60 text-sm md:text-base tracking-widest capitalize font-bold text-center lg:text-left">Global <br className="hidden md:block" /> Enterprises</p>
             </div>
           </div>
@@ -86,7 +117,7 @@ export default function AboutPage() {
 
             {/* Full Width Image Content */}
             <div className="relative w-full h-[220px] sm:h-[300px] md:h-[450px] rounded-[2rem] md:rounded-[3rem] overflow-hidden mb-12 md:mb-16 shadow-2xl ring-4 ring-white/50">
-              <Image src="/enterprise-transformation-bg.png" alt="Digital Excellence" fill sizes="(max-width: 1024px) 100vw, 60vw" className="object-cover" />
+              <Image src="/enterprise-transformation-bg.webp" alt="Digital Excellence" fill sizes="(max-width: 1024px) 100vw, 60vw" className="object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#16423C]/90 via-transparent to-transparent flex items-end p-6 md:p-12">
                 <div className="flex flex-col">
                   <h3 className="text-white font-display leading-[1]">Crafting the Future of Enterprise Solutions.</h3>
@@ -239,7 +270,7 @@ export default function AboutPage() {
               <div className="relative w-full rounded-[4rem] overflow-hidden shadow-2xl ring-1 ring-[#10b981]/10">
                 <div className="pb-[100%] lg:pb-[95%]"></div>
                 <div className="absolute inset-0">
-                  <Image src="/globe-final-hd.png" alt="Digital Impact" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
+                  <Image src="/globe-final-hd.webp" alt="Digital Impact" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
                   <div className="absolute inset-0 bg-gradient-to-r from-[#10b981]/10 to-transparent pointer-events-none"></div>
                 </div>
               </div>
@@ -287,7 +318,7 @@ export default function AboutPage() {
             </div>
             <div className="lg:w-2/5 relative lg:block hidden">
               <div className="relative w-full h-[300px] md:h-[400px] rounded-[3rem] overflow-hidden shadow-2xl ring-4 ring-white/50">
-                <Image src="/about_tech_light_v2.png" alt="Our Tech Culture" fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" />
+                <Image src="/about_tech_light_v2.webp" alt="Our Tech Culture" fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" />
               </div>
               <div className="absolute -top-6 -right-6 w-24 h-24 bg-[#10b981] lg:flex hidden rounded-2xl  items-center justify-center text-white shadow-2xl transform rotate-12">
                 <Briefcase className="w-10 h-10" />

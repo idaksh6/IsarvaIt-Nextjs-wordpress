@@ -558,7 +558,7 @@ export default function TrainingProgramsPremium() {
                 <div className="absolute -inset-4 bg-gradient-to-br from-indigo-100/60 to-violet-100/60 blur-[50px] rounded-3xl" />
                 <div className="relative rounded-3xl overflow-hidden border border-indigo-100 shadow-2xl">
                   <img
-                    src="/Services/Training/training_courses_grid.png"
+                    src="/Services/Training/training_courses_grid.webp"
                     alt="Training Courses at iSARVA"
                     className="w-full object-cover rounded-3xl"
                   />
@@ -751,7 +751,7 @@ export default function TrainingProgramsPremium() {
               {/* Image */}
               <div className="relative rounded-3xl overflow-hidden border border-indigo-100 shadow-xl">
                 <img
-                  src="/Services/Training/training_benefits_banner_indian.png"
+                  src="/Services/Training/training_benefits_banner_indian.webp"
                   alt="Training Benefits at iSARVA"
                   className="w-full h-72 lg:h-80 object-cover"
                 />

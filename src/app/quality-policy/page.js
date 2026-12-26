@@ -29,13 +29,13 @@ const CARD_BASE =
 const ICON_SIZE = "w-6 h-6";
 const ICON_STROKE = 2;
 
-const HERO_IMAGE = "/images/quality-policy/hero-banner.png";
+const HERO_IMAGE = "/images/quality-policy/hero-banner.webp";
 
 /* ── SEO: noindex + nofollow ─────────────────────────────── */
 export const metadata = generateSEOMetadata({
-  title: "Quality Policy",
+  title: "Quality Policy & Delivery Process",
   description:
-    "At Isarva Infotech, quality is achieved through clear planning, structured execution, strong technical standards, and continuous improvement. Discover our quality commitment and delivery methodology.",
+    "How Isarva Infotech maintains quality through clear planning, structured delivery, technical standards and continuous improvement.",
   keywords: [
     "quality policy",
     "quality assurance",

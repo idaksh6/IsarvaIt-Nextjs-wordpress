@@ -1,10 +1,15 @@
 import AIAssistedDevClient from "./AIAssistedDevClient";
-import { generateMetadata as generateSEOMetadata } from "../../lib/utils/seo";
+import {
+  generateMetadata as generateSEOMetadata,
+  generateServiceSchema,
+  generateServiceBreadcrumbSchema,
+} from "../../lib/utils/seo";
+import JsonLd from "../../components/JsonLd";
 
-export const metadata = generateSEOMetadata({
-  title: "AI-Assisted Website Development | Design to Live WordPress Site",
+const _aiDevMeta = generateSEOMetadata({
+  title: "AI-Assisted WordPress Website Development",
   description:
-    "Turn approved designs into polished, editable WordPress websites faster. Isarva Infotech pairs experienced engineers with intelligent tooling and human sign-off at every release.",
+    "Turn approved designs into editable WordPress websites faster, with experienced engineers reviewing every release. Share your design.",
   image: "/isarva-og.jpg",
   url: "/service/ai-assisted-development",
   keywords: [
@@ -17,6 +22,39 @@ export const metadata = generateSEOMetadata({
   ],
 });
 
+export const metadata = {
+  ..._aiDevMeta,
+  title: { absolute: "AI-Assisted WordPress Website Development | Isarva" },
+  openGraph: {
+    ..._aiDevMeta.openGraph,
+    title: "AI-Assisted WordPress Website Development | Isarva",
+  },
+  twitter: {
+    ..._aiDevMeta.twitter,
+    title: "AI-Assisted WordPress Website Development | Isarva",
+  },
+};
+
 export default function AIAssistedDevelopmentPage() {
-  return <AIAssistedDevClient />;
+  const service = {
+    slug: "ai-assisted-development",
+    title: "AI-Assisted Website Development",
+    description:
+      "Turn approved designs into editable WordPress websites faster, with experienced engineers reviewing every release. Share your design.",
+    keywords: [
+      "AI-assisted development",
+      "AI-assisted WordPress development",
+      "Figma to WordPress",
+      "custom WordPress development",
+      "AI web development company",
+    ],
+  };
+
+  return (
+    <>
+      <JsonLd data={generateServiceSchema(service)} />
+      <JsonLd data={generateServiceBreadcrumbSchema(service)} />
+      <AIAssistedDevClient />
+    </>
+  );
 }

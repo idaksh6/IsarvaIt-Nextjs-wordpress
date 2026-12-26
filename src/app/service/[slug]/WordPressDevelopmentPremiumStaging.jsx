@@ -290,7 +290,7 @@ export default function WordPressDevelopmentPremiumStaging({ service, servicesDa
                   </div>
 
                   <div className="absolute bottom-2 left-4 lg:-bottom-6 lg:-left-6 w-[55%] lg:w-[250px] h-[50%] lg:h-[280px] image-card wp-float2 z-20 shadow-[0_30px_60px_-15px_rgba(0,0,0,0.3)] border-2 sm:border-4 border-white transform -rotate-3 hover:rotate-0 transition-transform duration-500">
-                    <img src="/wp_hero_floating_new.png" alt="Code Quality" className="w-full h-full object-cover" />
+                    <img src="/wp_hero_floating_new.webp" alt="Code Quality" className="w-full h-full object-cover" />
                   </div>
 
                   {/* Floating Tech Tag */}
@@ -741,7 +741,7 @@ export default function WordPressDevelopmentPremiumStaging({ service, servicesDa
                 </p>
 
                 <div className="mb-10 rounded-[48px] overflow-hidden shadow-2xl border-8 border-white float-animation relative group">
-                  <img src="/wp_growth_clear_light_primary.png" alt="Enterprise Dashboard" className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105" />
+                  <img src="/wp_growth_clear_light_primary.webp" alt="Enterprise Dashboard" className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105" />
                   <div className="absolute inset-0 bg-white/10 group-hover:bg-transparent transition-colors duration-500" />
                 </div>
 
@@ -766,7 +766,7 @@ export default function WordPressDevelopmentPremiumStaging({ service, servicesDa
               <div className="relative">
                 <div className="absolute -inset-4 bg-emerald-100/50 blur-3xl rounded-full" />
                 <div className="relative rounded-[56px] overflow-hidden shadow-3xl border-8 border-white">
-                  <img src="/wp_growth_secondary_light.png" alt="Enterprise Scalability" className="w-full h-full object-cover" />
+                  <img src="/wp_growth_secondary_light.webp" alt="Enterprise Scalability" className="w-full h-full object-cover" />
                   <div className="absolute inset-0 bg-white/10 group-hover:bg-transparent transition-colors duration-500" />
                   <div className="absolute bottom-8 left-8 right-8 text-gray-900">
                     <p className="text-2xl font-black mb-2 leading-tight">Scale Without Limits</p>

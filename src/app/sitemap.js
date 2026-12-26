@@ -3,15 +3,20 @@ import { servicesData } from './lib/data/services-data';
 import { industriesData } from './lib/data/industries-data';
 import { jobsData } from './lib/data/jobsData';
 
+// Product slugs that live under /products/<slug> instead of /product/<slug>
+const PLURAL_PRODUCT_SLUGS = new Set([
+  'hmi-&-display-board',
+  'data-logger-iiot-4-0-1',
+]);
+
 export default function sitemap() {
   const baseUrl = 'https://www.isarvait.com';
 
-  // Static pages
+  // Static & standalone indexable pages (excludes /blog 308 redirect and /thank-you)
   const routes = [
     '',
     '/about',
     '/contact',
-    '/blog',
     '/careers',
     '/internships',
     '/products',
@@ -25,49 +30,54 @@ export default function sitemap() {
     '/testimonial',
     '/quality-policy',
     '/referral-program',
+    '/partners',
+    '/white-label-agency-partnerships',
+    '/privacy-policy',
+    '/service/cybersecurity-solutions',
+    '/product/hrms-software/hrms-pricing',
+    '/products/data-logger-iiot-4-0-1',
+    '/products/hmi-&-display-board',
   ].map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date(),
-    changeFrequency: route === '' ? 'daily' : 'weekly',
-    priority: route === '' ? 1 : 0.8,
   }));
 
-  // Dynamic product pages
+  // Dynamic product pages (/product/<slug>)
   const products = productsData
-    .filter((product) => !product.slug?.includes("-staging") && !product.slug?.includes("-old") && !product.noIndex)
+    .filter(
+      (product) =>
+        !product.slug?.includes('-staging') &&
+        !product.slug?.includes('-old') &&
+        !product.noIndex &&
+        !PLURAL_PRODUCT_SLUGS.has(product.slug)
+    )
     .map((product) => ({
       url: `${baseUrl}/product/${product.slug}`,
-      lastModified: new Date(),
-      changeFrequency: product.pageTemplate === "poshact" ? "weekly" : "monthly",
-      priority: product.pageTemplate === "poshact" ? 0.95 : 0.9,
     }));
 
   // Dynamic service pages
   const services = servicesData
-    .filter((service) => !service.slug?.includes("-staging") && !service.noIndex && service.slug !== "news-and-magazine-portal")
+    .filter((service) => !service.slug?.includes('-staging') && !service.noIndex)
     .map((service) => ({
       url: `${baseUrl}/service/${service.slug}`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.9,
     }));
 
+  // Dynamic industry pages
   const industries = industriesData
     .filter((industry) => !industry.noIndex && !industry.hidden)
     .map((industry) => ({
       url: `${baseUrl}/industry/${industry.slug}`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
     }));
 
   // Dynamic career pages
   const careers = jobsData.map((job) => ({
     url: `${baseUrl}/career/${job.slug}`,
-    lastModified: new Date(),
-    changeFrequency: 'monthly',
-    priority: 0.7,
   }));
 
-  return [...routes, ...products, ...services, ...industries, ...careers];
+  // Deduplicate URLs in case a standalone route also appears in data arrays
+  const seen = new Set();
+  return [...routes, ...products, ...services, ...industries, ...careers].filter((entry) => {
+    if (seen.has(entry.url)) return false;
+    seen.add(entry.url);
+    return true;
+  });
 }

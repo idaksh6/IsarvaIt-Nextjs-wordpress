@@ -16,6 +16,40 @@ const getMimeType = (imgUrl = "") => {
   return "image/jpeg";
 };
 
+const ORG_ID = `${SITE_URL}#organization`;
+const WEBSITE_ID = `${SITE_URL}#website`;
+
+const toAbsoluteUrl = (pathOrUrl = "") => {
+  if (!pathOrUrl) return "";
+  if (pathOrUrl.startsWith("http://") || pathOrUrl.startsWith("https://")) {
+    return pathOrUrl;
+  }
+  return `${SITE_URL}${pathOrUrl.startsWith("/") ? pathOrUrl : `/${pathOrUrl}`}`;
+};
+
+const extractNumericPrice = (value) => {
+  if (typeof value === "number" && Number.isFinite(value) && value >= 0) {
+    return value;
+  }
+  if (typeof value === "string" && value.trim() !== "") {
+    const parsed = Number(value.trim());
+    if (Number.isFinite(parsed) && parsed >= 0) return parsed;
+  }
+  return null;
+};
+
+const normalizeKeywords = (keywords) => {
+  if (!Array.isArray(keywords)) return "";
+  return [...new Set(keywords.map((k) => (typeof k === "string" ? k.trim() : "")).filter(Boolean))].join(", ");
+};
+
+const getOrganizationRef = () => ({
+  "@type": "Organization",
+  "@id": ORG_ID,
+  name: SITE_NAME,
+  url: SITE_URL,
+});
+
 export function generateMetadata({
   title,
   description = DEFAULT_DESCRIPTION,
@@ -25,7 +59,19 @@ export function generateMetadata({
   type = "website",
   noIndex = false,
 }) {
-  const fullTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
+  const isAbsoluteTitleObj =
+    title && typeof title === "object" && typeof title.absolute === "string";
+  const rawTitle = isAbsoluteTitleObj
+    ? title.absolute.trim()
+    : typeof title === "string"
+      ? title.trim()
+      : "";
+  const alreadyBranded = /\|\s*Isarva\b[^|]*$/i.test(rawTitle);
+  const fullTitle = rawTitle
+    ? isAbsoluteTitleObj || alreadyBranded
+      ? rawTitle
+      : `${rawTitle} | ${SITE_NAME}`
+    : SITE_NAME;
   const canonicalUrl = url.startsWith('http') ? url : `${SITE_URL}${url}`;
   const rawImageUrl = image.startsWith('http') ? image : `${SITE_URL}${image.startsWith('/') ? image : `/${image}`}`;
   const safeImageUrl = encodeURI(decodeURI(rawImageUrl));
@@ -56,7 +102,7 @@ export function generateMetadata({
   ].join(", ");
 
   return {
-    title: fullTitle,
+    title: isAbsoluteTitleObj ? { absolute: rawTitle } : fullTitle,
     description,
     keywords: allKeywords,
     authors: [{ name: SITE_NAME }],
@@ -154,7 +200,7 @@ export function generateProductMetadata(product) {
 
 export function generateServiceMetadata(service) {
   const isStaging = service.slug?.includes("-staging");
-  const isNoIndex = isStaging || !!service.noIndex || service.slug === "news-and-magazine-portal";
+  const isNoIndex = isStaging || !!service.noIndex;
   const seoTitle = service.seoTitle || service.title;
   const seoDescription = service.metaDescription || service.shortDescription || service.description;
   const ogImage = service.ogImage
@@ -198,8 +244,8 @@ export function generateIndustryMetadata(industry) {
       : `${SITE_URL}/isarva-og.jpg`;
 
   return generateMetadata({
-    title: industry.title,
-    description: industry.shortDescription || industry.description,
+    title: industry.seoTitle || industry.title,
+    description: industry.metaDescription || industry.shortDescription || industry.description,
     keywords: [
       industry.title,
       "industry solutions",
@@ -238,6 +284,7 @@ export function generateOrganizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": ORG_ID,
     name: SITE_NAME,
     url: SITE_URL,
     logo: `${SITE_URL}/isarva-og.jpg`,
@@ -252,9 +299,6 @@ export function generateOrganizationSchema() {
       telephone: "+919902863697",
       contactType: "Customer Service",
     },
-    sameAs: [
-      // Add social media URLs here
-    ],
   };
 }
 
@@ -312,62 +356,181 @@ export function generateServiceBreadcrumbSchema(service) {
   };
 }
 
+export function generateBreadcrumbListSchema(items = []) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((entry, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: entry.name,
+      item: toAbsoluteUrl(entry.url),
+    })),
+  };
+}
+
+export function generateIndustryBreadcrumbSchema(industry) {
+  return generateBreadcrumbListSchema([
+    { name: "Home", url: SITE_URL },
+    { name: "Industries", url: "/industries" },
+    { name: industry.title, url: `/industry/${industry.slug}` },
+  ]);
+}
+
 export function generateServiceSchema(service) {
   const serviceUrl = `${SITE_URL}/service/${service.slug}`;
-  return {
+  const description = service.metaDescription || service.shortDescription || service.description;
+  const keywords = normalizeKeywords(service.keywords);
+  const price = extractNumericPrice(service.price);
+
+  const schema = {
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": `${serviceUrl}#service`,
-    name: service.seoTitle || service.title,
-    alternateName: service.title,
-    description: service.metaDescription || service.shortDescription || service.description,
+    name: service.title || service.seoTitle,
     url: serviceUrl,
     serviceType: service.title,
-    keywords: (service.keywords || []).join(", "),
-    provider: {
-      "@type": "Organization",
-      name: SITE_NAME,
-      url: SITE_URL,
-    },
+    provider: getOrganizationRef(),
     areaServed: [
       { "@type": "Country", name: "India" },
       { "@type": "Country", name: "United States" },
       { "@type": "Country", name: "United Kingdom" },
       { "@type": "Country", name: "United Arab Emirates" },
     ],
-    offers: {
+  };
+
+  if (description) schema.description = description;
+  if (keywords) schema.keywords = keywords;
+  if (price !== null) {
+    schema.offers = {
       "@type": "Offer",
-      priceCurrency: "INR",
+      price,
+      priceCurrency: service.priceCurrency || "INR",
       availability: "https://schema.org/InStock",
       url: `${SITE_URL}/contact`,
-    },
-  };
+    };
+  }
+
+  return schema;
 }
 
 export function generateProductSchema(product) {
   const productUrl = `${SITE_URL}/product/${product.slug}`;
-  return {
+  const description = product.metaDescription || product.shortDescription || product.description;
+  const keywords = normalizeKeywords(product.keywords);
+  const price = extractNumericPrice(product.price);
+
+  const schema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: product.seoTitle || product.title,
-    alternateName: product.title,
-    description: product.metaDescription || product.shortDescription || product.description,
+    "@id": `${productUrl}#software`,
+    name: product.title || product.seoTitle,
     url: productUrl,
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web",
-    featureList: product.features,
-    keywords: (product.keywords || []).join(", "),
-    provider: {
-      "@type": "Organization",
+    provider: getOrganizationRef(),
+  };
+
+  if (description) schema.description = description;
+  if (Array.isArray(product.features) && product.features.length > 0) {
+    schema.featureList = product.features;
+  }
+  if (keywords) schema.keywords = keywords;
+  if (price !== null) {
+    schema.offers = {
+      "@type": "Offer",
+      price,
+      priceCurrency: product.priceCurrency || "INR",
+      availability: "https://schema.org/InStock",
+      url: `${SITE_URL}/contact`,
+    };
+  }
+
+  return schema;
+}
+
+export function generateCaseStudySchema({
+  title,
+  description,
+  url,
+  image,
+  datePublished,
+  dateModified,
+} = {}) {
+  const canonicalUrl = toAbsoluteUrl(url);
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${canonicalUrl}#article`,
+    headline: title,
+    url: canonicalUrl,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": canonicalUrl,
+    },
+    author: getOrganizationRef(),
+    publisher: {
+      ...getOrganizationRef(),
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}/isarva-og.jpg`,
+      },
+    },
+  };
+
+  if (description) schema.description = description;
+  if (image) schema.image = encodeURI(decodeURI(toAbsoluteUrl(image)));
+  if (datePublished) schema.datePublished = datePublished;
+  if (dateModified) schema.dateModified = dateModified;
+
+  return schema;
+}
+
+export function generateAboutPageSchema({
+  title = `About ${SITE_NAME}`,
+  description = DEFAULT_DESCRIPTION,
+  url = "/about",
+} = {}) {
+  const canonicalUrl = toAbsoluteUrl(url);
+  return {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "@id": `${canonicalUrl}#aboutpage`,
+    name: title,
+    description,
+    url: canonicalUrl,
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": WEBSITE_ID,
       name: SITE_NAME,
       url: SITE_URL,
     },
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "INR",
-      availability: "https://schema.org/InStock",
-      url: `${SITE_URL}/contact`,
+    about: getOrganizationRef(),
+    mainEntity: getOrganizationRef(),
+  };
+}
+
+export function generateContactPageSchema({
+  title = `Contact ${SITE_NAME}`,
+  description = DEFAULT_DESCRIPTION,
+  url = "/contact",
+} = {}) {
+  const canonicalUrl = toAbsoluteUrl(url);
+  return {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": `${canonicalUrl}#contactpage`,
+    name: title,
+    description,
+    url: canonicalUrl,
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": WEBSITE_ID,
+      name: SITE_NAME,
+      url: SITE_URL,
     },
+    about: getOrganizationRef(),
+    mainEntity: getOrganizationRef(),
   };
 }
 
@@ -395,25 +558,45 @@ export function generateArticleSchema(post) {
 }
 
 export function generateJobPostingSchema(job) {
-  return {
+  const isIntern = /intern/i.test(job.jobType || "");
+  const isRemote = /remote/i.test(job.location || "");
+  const city = (job.location || "Bangalore").split(",")[0].trim();
+
+  const schema = {
     "@context": "https://schema.org",
     "@type": "JobPosting",
     title: job.title,
     description: job.description,
-    datePosted: job.postedDate || new Date().toISOString(),
+    employmentType: isIntern ? "INTERN" : "FULL_TIME",
     hiringOrganization: {
       "@type": "Organization",
       name: SITE_NAME,
       sameAs: SITE_URL,
     },
-    jobLocation: {
+    directApply: true,
+  };
+
+  if (job.postedDate) {
+    schema.datePosted = job.postedDate;
+  }
+
+  if (isRemote) {
+    schema.jobLocationType = "TELECOMMUTE";
+    schema.applicantLocationRequirements = {
+      "@type": "Country",
+      name: "IN",
+    };
+  } else {
+    schema.jobLocation = {
       "@type": "Place",
       address: {
         "@type": "PostalAddress",
-        addressLocality: job.location || "Bangalore",
+        addressLocality: city,
+        addressRegion: "Karnataka",
         addressCountry: "IN",
       },
-    },
-    employmentType: job.type || "FULL_TIME",
-  };
+    };
+  }
+
+  return schema;
 }

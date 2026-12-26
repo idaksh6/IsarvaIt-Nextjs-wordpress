@@ -4,7 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle2, Shield, Zap, Target, Users, Sparkles } from "lucide-react";
-import heroImage from "../../../../public/white_label_abstract.png";
+import heroImage from "../../../../public/white_label_abstract.webp";
 
 const WhiteLabelHero = ({ onContact }: { onContact: () => void }) => {
   return (
@@ -98,7 +98,7 @@ const WhiteLabelHero = ({ onContact }: { onContact: () => void }) => {
               style={{ minHeight: "220px" }}
             >
               <img
-                src="/white_label_handshake.png"
+                src="/white_label_handshake.webp"
                 alt="White-Label Agency Partnership"
                 className="w-full h-full object-cover aspect-[4/3]"
               />

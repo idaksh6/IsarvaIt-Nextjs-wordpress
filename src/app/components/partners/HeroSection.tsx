@@ -147,7 +147,7 @@ const HeroSection = ({ onApply }: { onApply: () => void }) => {
               className="relative z-10 w-full max-w-[650px] aspect-square rounded-[48px] overflow-hidden shadow-[0_40px_100px_rgba(0,0,0,0.12)] bg-slate-50 border-4 border-white/30"
             >
               <img
-                src="/partners/sky-coin.png"
+                src="/partners/sky-coin.webp"
                 alt="Partner Ecosystem"
                 className="w-full h-full object-cover"
               />

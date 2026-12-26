@@ -221,7 +221,7 @@ export default function CloudPlcProductClient() {
             <div className="relative w-full min-w-0 flex flex-col h-full">
               <div className="relative w-full h-auto sm:flex-1 overflow-hidden rounded-xl sm:rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-center p-2 sm:p-4 sm:min-h-[340px]">
                 <img
-                  src="/products/cloud-plc/cloud-plc-4-0.png"
+                  src="/products/cloud-plc/cloud-plc-4-0.webp"
                   alt="Cloud PLC 4.0 Unit"
                   className="w-full h-auto object-contain sm:max-h-full sm:max-w-full sm:w-auto"
                   loading="eager"

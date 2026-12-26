@@ -1131,10 +1131,10 @@ export default function CRMLandingClient() {
               <div className="lg:col-span-5 flex justify-center">
                 <div
                   className="relative cursor-zoom-in group max-w-[380px]"
-                  onClick={() => setSelectedImage("/products/crm/mockups/CRM-mobile-mockup.png")}
+                  onClick={() => setSelectedImage("/products/crm/mockups/CRM-mobile-mockup.webp")}
                 >
                   <img
-                    src="/products/crm/mockups/CRM-mobile-mockup.png"
+                    src="/products/crm/mockups/CRM-mobile-mockup.webp"
                     alt="Isarva CRM Mobile App"
                     className="w-full h-auto drop-shadow-xl transition-transform duration-300 group-hover:scale-105 object-contain"
                   />

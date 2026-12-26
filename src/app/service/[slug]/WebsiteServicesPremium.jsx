@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import Link from "../../components/AppLink";
 import ContactFormModal from "../../components/ContactFormModal";
+import { COMPANY, yearsInBusiness, yearsInBusinessLabel } from "../../lib/company";
 
 /* ─── Animated Counter ──────────────────────────────── */
 function AnimatedCounter({ end, suffix = "", duration = 2000 }) {
@@ -136,7 +137,7 @@ export default function WebsiteServicesPremium({ service, servicesData }) {
   const stats = [
     { value: 150, suffix: "+", label: "Websites Delivered" },
     { value: 98, suffix: "%", label: "Client Satisfaction" },
-    { value: 15, suffix: "+", label: "Years of Expertise" },
+    { value: yearsInBusiness(), suffix: "+", label: "Years of Expertise" },
     { value: 24, suffix: "/7", label: "Support Available" },
   ];
 
@@ -554,7 +555,7 @@ export default function WebsiteServicesPremium({ service, servicesData }) {
                           ISO-Quality Delivery
                         </div>
                         <div className="text-emerald-600 text-xs font-semibold">
-                          8+ years of excellence
+                          {yearsInBusinessLabel()} years of excellence
                         </div>
                       </div>
                     </div>
@@ -1021,7 +1022,7 @@ export default function WebsiteServicesPremium({ service, servicesData }) {
                   </span>
                 </h2>
                 <p className="text-xl text-gray-600 leading-relaxed mb-10">
-                  With 8+ years of experience and 150+ successful launches,
+                  With {yearsInBusinessLabel()} years of experience and {COMPANY.stats.projectsLabel} successful launches,
                   Isarva Infotech is your trusted partner for every stage of
                   your website journey.
                 </p>

@@ -6,6 +6,7 @@ import Image from "next/image";
 import Link from "../components/AppLink";
 import ContactSection from "../components/ContactSection";
 import { Star, Quote, PlayCircle, CheckCircle2, Award, Zap, X, Briefcase } from "lucide-react";
+import { COMPANY } from "../lib/company";
 
 const testimonials = [
   {
@@ -209,7 +210,7 @@ export default function TestimonialPage() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-base lg:text-xl text-[#53606b] max-w-3xl mx-auto leading-relaxed font-medium mb-12"
           >
-            Join 500+ global enterprises and startups that trust Isarva Infotech to architect their digital future.
+            Join {COMPANY.stats.clientsLabel} global enterprises and startups that trust Isarva Infotech to architect their digital future.
           </motion.p>
 
           {/* Stat counters */}

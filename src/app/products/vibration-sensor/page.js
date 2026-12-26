@@ -1,10 +1,10 @@
 import VibrationProductClient from "./VibrationProductClient";
 import { generateMetadata as generateSEOMetadata } from "../../lib/utils/seo";
 
-export const metadata = generateSEOMetadata({
-  title: "3-Axis Vibration Sensor | Industrial Condition Monitoring",
+const _vibrationMeta = generateSEOMetadata({
+  title: "3-Axis Vibration Sensor for Maintenance",
   description:
-    "Industrial 3-Axis Vibration & Temperature Sensor for predictive maintenance, bearing monitoring, and machinery health with Modbus RS485 & 4G LTE.",
+    "Measure vibration velocity, acceleration, displacement and temperature for predictive maintenance. View specifications and request a quote.",
   image: "/products/vibration-sensor/vibration-sensor-og.jpg",
   url: "/products/vibration-sensor",
   keywords: [
@@ -16,6 +16,19 @@ export const metadata = generateSEOMetadata({
     "Modbus RS485 Sensor",
   ],
 });
+
+export const metadata = {
+  ..._vibrationMeta,
+  title: { absolute: "3-Axis Vibration Sensor for Maintenance | Isarva" },
+  openGraph: {
+    ..._vibrationMeta.openGraph,
+    title: "3-Axis Vibration Sensor for Maintenance | Isarva",
+  },
+  twitter: {
+    ..._vibrationMeta.twitter,
+    title: "3-Axis Vibration Sensor for Maintenance | Isarva",
+  },
+};
 
 export default function VibrationPage() {
   return (

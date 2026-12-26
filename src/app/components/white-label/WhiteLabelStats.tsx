@@ -2,13 +2,14 @@
 
 import React from "react";
 import { motion } from "framer-motion";
+import { COMPANY, yearsInBusinessLabel } from "../../lib/company";
 
 const stats = [
-  { value: "15+", label: "Years of Experience" },
-  { value: "500+", label: "World Wide Clients" },
-  { value: "1000+", label: "Successful Projects" },
+  { value: yearsInBusinessLabel(), label: "Years of Experience" },
+  { value: COMPANY.stats.clientsLabel, label: "World Wide Clients" },
+  { value: COMPANY.stats.projectsLabel, label: "Successful Projects" },
   { value: "100+", label: "Industries Served" },
-  { value: "80+", label: "Skilled Professionals" },
+  { value: COMPANY.stats.employeesLabel, label: "Skilled Professionals" },
 ];
 
 const features = [

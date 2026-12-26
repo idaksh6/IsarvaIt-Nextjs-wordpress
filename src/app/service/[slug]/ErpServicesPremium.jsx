@@ -558,7 +558,7 @@ export default function ErpServicesPremium({ service, servicesData }) {
                       </div>
                       <div className="p-[1.1rem] bg-white rounded-b-[18px] relative overflow-hidden">
                         <img
-                          src="/products/erp-software/hero.png"
+                          src="/products/erp-software/hero.webp"
                           alt="ERP Services dashboard with CRM, HRMS, inventory, finance, and projects"
                           className="w-full h-auto rounded-[10px] shadow-[0_12px_32px_rgba(15,23,42,0.1)] block"
                           width="580"
@@ -1111,7 +1111,7 @@ export default function ErpServicesPremium({ service, servicesData }) {
                         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
                           <div className="bg-white rounded-xl border border-slate-900/[0.08] flex justify-center">
                             <img
-                              src="/Services/ERP-services/finance.png"
+                              src="/Services/ERP-services/finance.webp"
                               alt="Finance dashboard preview"
                               className="w-full h-auto max-h-[420px] object-contain block rounded-xl"
                               loading="lazy"
@@ -1146,7 +1146,7 @@ export default function ErpServicesPremium({ service, servicesData }) {
                         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
                           <div className="bg-white rounded-xl border border-slate-900/[0.08] flex justify-center">
                             <img
-                              src="/Services/ERP-services/accounts.png"
+                              src="/Services/ERP-services/accounts.webp"
                               alt="Accounting dashboard preview"
                               className="w-full h-auto max-h-[420px] object-contain block rounded-xl"
                               loading="lazy"

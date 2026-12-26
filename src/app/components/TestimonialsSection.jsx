@@ -138,7 +138,7 @@ function TestimonialsSection() {
 
         {/* Client Header Info */}
         <div className="customer-header">
-          <h3 className="customer-name">{item.name}</h3>
+          <p className="customer-name">{item.name}</p>
           {item.company && (
             <div className="customer-company">{item.company}</div>
           )}
@@ -289,9 +289,9 @@ function TestimonialsSection() {
               <div className="flex items-center gap-3">
                 <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
                 <div>
-                  <h4 className="text-white font-bold text-sm sm:text-base leading-tight">
+                  <h3 className="text-white font-bold text-sm sm:text-base leading-tight">
                     {activeVideoItem.name}
-                  </h4>
+                  </h3>
                   {activeVideoItem.company && (
                     <p className="text-[11px] sm:text-xs text-white/70 font-semibold uppercase tracking-wider">
                       {activeVideoItem.company}
