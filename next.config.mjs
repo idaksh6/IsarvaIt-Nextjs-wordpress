@@ -60,6 +60,17 @@ const nextConfig = {
 
   async redirects() {
     return [
+      // Hardware products live under /products/, not /product/
+      {
+        source: "/product/:slug(rfid-reader|r-lifi|vibration-sensor|hmi-display-board)",
+        destination: "/products/:slug",
+        permanent: true,
+      },
+      {
+        source: "/product/hmi-:amp(&|%26)-display-board",
+        destination: "/products/hmi-display-board",
+        permanent: true,
+      },
       {
         source: "/products/hmi-&-display-board",
         destination: "/products/hmi-display-board",

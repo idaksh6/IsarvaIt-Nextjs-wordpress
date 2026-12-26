@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { getAllJobSlugs, getJobBySlug } from "../../lib/data/jobsData";
-import { generateJobPostingSchema } from "../../lib/utils/seo";
+import { generateBreadcrumbListSchema, generateJobPostingSchema } from "../../lib/utils/seo";
+import JsonLd from "../../components/JsonLd";
 import JobDetailClient from "./JobDetailClient";
 
 export const dynamic = "force-static";
@@ -26,6 +27,13 @@ export default async function JobDetailPage({ params }) {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(jobPostingSchema).replace(/</g, "\\u003c"),
         }}
+      />
+      <JsonLd
+        data={generateBreadcrumbListSchema([
+          { name: "Home", url: "/" },
+          { name: "Careers", url: "/careers" },
+          { name: job.title, url: `/career/${slug}` },
+        ])}
       />
       <JobDetailClient job={job} slug={slug} />
     </>

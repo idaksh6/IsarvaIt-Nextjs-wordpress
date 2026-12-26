@@ -7,6 +7,9 @@ import { jobsData } from './lib/data/jobsData';
 const PLURAL_PRODUCT_SLUGS = new Set([
   'hmi-display-board',
   'data-logger-iiot-4-0-1',
+  'rfid-reader',
+  'r-lifi',
+  'vibration-sensor',
 ]);
 
 export default function sitemap() {
@@ -37,6 +40,13 @@ export default function sitemap() {
     '/product/hrms-software/hrms-pricing',
     '/products/data-logger-iiot-4-0-1',
     '/products/hmi-display-board',
+    '/products/rfid-reader',
+    '/products/r-lifi',
+    '/products/vibration-sensor',
+    '/products/cloud-plc-4-0-1',
+    '/products/das-datalogger',
+    '/products/data-acquisition-system',
+    '/products/biometric-authentication',
   ].map((route) => ({
     // Next does not XML-escape sitemap URLs, so keep "&" safe
     url: `${baseUrl}${route}`.replace(/&/g, '&amp;'),
