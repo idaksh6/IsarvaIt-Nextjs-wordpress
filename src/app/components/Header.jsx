@@ -89,7 +89,7 @@ const iotProductsData = [
   { label: "Data Acquisition System", href: "/products/data-acquisition-system", icon: "⚡" },
   { label: "Biometric Authentication", href: "/products/biometric-authentication", icon: "🔒" },
   { label: "R-LiFi", href: "/products/r-lifi", icon: "📡" },
-  { label: "HMI & Display Board", href: "/products/hmi-&-display-board", icon: "🖥️" },
+  { label: "HMI & Display Board", href: "/products/hmi-display-board", icon: "🖥️" },
   { label: "RFID Reader", href: "/products/rfid-reader", icon: "🏷️" },
   { label: "Vibration Sensor", href: "/products/vibration-sensor", icon: "📈" },
 ];
@@ -104,7 +104,7 @@ export default function Header() {
       pathname.includes("/products/das-datalogger") ||
       pathname.includes("/products/data-acquisition-system") ||
       pathname.includes("/products/biometric-authentication") ||
-      pathname.includes("/products/hmi-&-display-board") ||
+      pathname.includes("/products/hmi-display-board") ||
       pathname.includes("/products/rfid-reader") ||
       pathname.includes("/products/r-lifi") ||
       pathname.includes("/products/vibration-sensor"));

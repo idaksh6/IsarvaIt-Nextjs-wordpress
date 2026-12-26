@@ -94,7 +94,7 @@ export default function ProductsListClient({ productsData }) {
   const filteredProducts = useMemo(() => {
     // First, exclude any items that are meant for staging only
     const IOT_SLUGS = [
-      "hmi-&-display-board",
+      "hmi-display-board",
       "rfid-reader",
       "r-lifi",
       "vibration-sensor",

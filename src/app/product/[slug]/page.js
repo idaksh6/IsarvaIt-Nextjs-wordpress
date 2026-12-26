@@ -1,6 +1,8 @@
 import { notFound } from "next/navigation";
 import { getProductBySlug, getAllProductSlugs, productsData } from "../../lib/data/products-data";
 import ProductDetailClient from "./ProductDetailClient";
+import JsonLd from "../../components/JsonLd";
+import LocalSupportSection from "../../components/LocalSupportSection";
 import MobileAppDevelopment from "./MobileAppDevelopment";
 import WhatsAppCRMSoftware from "./WhatsAppCRMSoftware";
 import IsarvaFaceAttendance from "./IsarvaFaceAttendance";
@@ -42,16 +44,40 @@ export default async function ProductDetailPage({ params }) {
     notFound();
   }
 
+  const productSchema = generateProductSchema(product);
+  const breadcrumbSchema = generateBreadcrumbSchema(product);
+  const jsonLd = (
+    <>
+      <JsonLd data={productSchema} />
+      <JsonLd data={breadcrumbSchema} />
+    </>
+  );
+
   if (slug === "mobile-app-development") {
-    return <MobileAppDevelopment />;
+    return (
+      <>
+        {jsonLd}
+        <MobileAppDevelopment />
+      </>
+    );
   }
 
   if (slug === "whatsapp-crm-software") {
-    return <WhatsAppCRMSoftware />;
+    return (
+      <>
+        {jsonLd}
+        <WhatsAppCRMSoftware />
+      </>
+    );
   }
 
   if (slug === "isarva-face-attendance") {
-    return <IsarvaFaceAttendance product={product} allProducts={productsData} />;
+    return (
+      <>
+        {jsonLd}
+        <IsarvaFaceAttendance product={product} allProducts={productsData} />
+      </>
+    );
   }
 
   // Get related products (3 random products excluding current, prioritizing same category)
@@ -63,25 +89,16 @@ export default async function ProductDetailPage({ params }) {
     .sort(() => 0.5 - Math.random())
     .slice(0, 3);
 
-  const productSchema = generateProductSchema(product);
-  const breadcrumbSchema = generateBreadcrumbSchema(product);
 
   return (
     <>
-      {/* JSON-LD Schema for SEO */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
+      {jsonLd}
       <ProductDetailClient 
         product={product} 
         relatedProducts={relatedProducts}
         allProducts={productsData}
       />
+      <LocalSupportSection slug={slug} />
     </>
   );
 }

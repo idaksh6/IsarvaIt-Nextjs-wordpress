@@ -5,7 +5,7 @@ import { jobsData } from './lib/data/jobsData';
 
 // Product slugs that live under /products/<slug> instead of /product/<slug>
 const PLURAL_PRODUCT_SLUGS = new Set([
-  'hmi-&-display-board',
+  'hmi-display-board',
   'data-logger-iiot-4-0-1',
 ]);
 
@@ -36,9 +36,10 @@ export default function sitemap() {
     '/service/cybersecurity-solutions',
     '/product/hrms-software/hrms-pricing',
     '/products/data-logger-iiot-4-0-1',
-    '/products/hmi-&-display-board',
+    '/products/hmi-display-board',
   ].map((route) => ({
-    url: `${baseUrl}${route}`,
+    // Next does not XML-escape sitemap URLs, so keep "&" safe
+    url: `${baseUrl}${route}`.replace(/&/g, '&amp;'),
   }));
 
   // Dynamic product pages (/product/<slug>)

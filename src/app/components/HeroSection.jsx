@@ -44,7 +44,7 @@ function HeroSection() {
       <div
         className="absolute inset-0 z-0 hidden sm:block"
         style={{
-          backgroundImage: 'url("/images/hero-tech-office-skyline.png")',
+          backgroundImage: 'url("/images/hero-tech-office-skyline.webp")',
           backgroundSize: "cover",
           backgroundPosition: "right center",
           backgroundRepeat: "no-repeat",
@@ -62,7 +62,7 @@ function HeroSection() {
               rgba(248, 252, 250, 0.65) 50%,
               rgba(248, 252, 250, 0.85) 100%
             ),
-            url("/images/hero-tech-office-skyline.png")
+            url("/images/hero-tech-office-skyline.webp")
           `,
           backgroundSize: "cover",
           backgroundPosition: "center center",

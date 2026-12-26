@@ -53,7 +53,6 @@ const getOrganizationRef = () => ({
 export function generateMetadata({
   title,
   description = DEFAULT_DESCRIPTION,
-  keywords = [],
   image = `${SITE_URL}/isarva-og.jpg`,
   url = SITE_URL,
   type = "website",
@@ -76,35 +75,9 @@ export function generateMetadata({
   const rawImageUrl = image.startsWith('http') ? image : `${SITE_URL}${image.startsWith('/') ? image : `/${image}`}`;
   const safeImageUrl = encodeURI(decodeURI(rawImageUrl));
 
-  const defaultKeywords = [
-    "web design",
-    "web development",
-    "software development",
-    "Next.js",
-    "React",
-    "WordPress",
-    "ERP",
-    "CRM",
-    "HRMS",
-    "custom software",
-    "digital transformation",
-  ];
-
-  const allKeywords = [
-    ...new Set([
-      ...(Array.isArray(keywords)
-        ? keywords
-        : typeof keywords === "string"
-        ? keywords.split(",").map((s) => s.trim())
-        : []),
-      ...defaultKeywords,
-    ]),
-  ].join(", ");
-
   return {
     title: isAbsoluteTitleObj ? { absolute: rawTitle } : fullTitle,
     description,
-    keywords: allKeywords,
     authors: [{ name: SITE_NAME }],
     creator: SITE_NAME,
     publisher: SITE_NAME,
@@ -269,10 +242,30 @@ export function generateBlogMetadata(post) {
   });
 }
 
+// Shorten on a word boundary so search results do not cut text mid-word
+const truncate = (text, max) => {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[\s,.;:&–-]+$/, "")}…`;
+};
+
+// Search titles should stay within 60 characters
+const jobTitle = (title) => {
+  const short = title.replace(/\s*\([^)]*\)/g, "").trim();
+  const options = [
+    `${title} - Careers | ${SITE_NAME}`,
+    `${title} | ${SITE_NAME}`,
+    `${title} | Isarva`,
+    `${short} | Isarva`,
+  ];
+  return options.find((option) => option.length <= 60) || truncate(short, 60);
+};
+
 export function generateJobMetadata(job) {
   return generateMetadata({
-    title: `${job.title} - Careers`,
-    description: `Join our team as ${job.title}. ${job.description?.substring(0, 150)}`,
+    title: { absolute: jobTitle(job.title) },
+    description: truncate(`Join our team as ${job.title}. ${job.description || ""}`, 158),
     keywords: [job.title, job.category, "careers", "job opening", "hiring"],
     url: `/career/${job.slug}`,
     image: "https://www.isarvait.com/Services/Training/training_mentors_team_indian.png",
