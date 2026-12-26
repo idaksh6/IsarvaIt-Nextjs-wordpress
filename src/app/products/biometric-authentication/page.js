@@ -2,7 +2,7 @@ import BiometricProductClient from "./BiometricProductClient";
 import { generateMetadata as generateSEOMetadata } from "../../lib/utils/seo";
 
 export const metadata = generateSEOMetadata({
-  title: "Biometric Authentication | PLC & HMI Access Control",
+  title: "Biometric Authentication for PLC & HMI | Isarva",
   description:
     "Industrial Biometric Authentication System with fingerprint scanning for PLC, SCADA, and HMI. Supports Modbus RTU/TCP & encrypted logs.",
   image: "/products/biometric-authentication/biometric-authentication-og.jpg",

@@ -5,6 +5,16 @@ import { useState, useMemo, useRef } from "react";
 
 const IOT_HARDWARE_PRODUCTS = [
   {
+    slug: "hmi-display-board",
+    href: "/products/hmi-display-board",
+    title: "HMI & Display Board",
+    category: "Industrial IoT",
+    icon: "🖥️",
+    tagline: "Human Machine Interface & Display Systems",
+    shortDescription:
+      "Industrial HMI & Display Board systems for real-time plant floor monitoring, PLC/SCADA control, and paperless checklists.",
+  },
+  {
     slug: "r-lifi",
     href: "/products/r-lifi",
     title: "R-LiFi",

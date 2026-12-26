@@ -20,8 +20,19 @@ const PAGES = {
   "/partners": [["/partners", "Partners"]],
   "/white-label-agency-partnerships": [["/white-label-agency-partnerships", "White Label Agency Partnerships"]],
   "/privacy-policy": [["/privacy-policy", "Privacy Policy"]],
-  "/products/data-logger-iiot-4-0-1": [PRODUCTS, ["/products/data-logger-iiot-4-0-1", "IIoT 4.0 Data Logger"]],
-  "/products/hmi-display-board": [PRODUCTS, ["/products/hmi-display-board", "HMI & Display Board"]],
+  ...Object.fromEntries(
+    [
+      ["data-logger-iiot-4-0-1", "IIoT 4.0 Data Logger"],
+      ["hmi-display-board", "HMI & Display Board"],
+      ["rfid-reader", "RFID Reader"],
+      ["r-lifi", "R-LiFi"],
+      ["vibration-sensor", "Vibration Sensor"],
+      ["cloud-plc-4-0-1", "Cloud PLC 4.0"],
+      ["das-datalogger", "DAS Datalogger"],
+      ["data-acquisition-system", "Data Acquisition System"],
+      ["biometric-authentication", "Biometric Authentication"],
+    ].map(([slug, name]) => [`/products/${slug}`, [PRODUCTS, [`/products/${slug}`, name]]])
+  ),
   ...Object.fromEntries(
     [
       ["hrms-software", "HRMS Software", "hrms-pricing"],
