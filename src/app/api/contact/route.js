@@ -94,7 +94,8 @@ export async function POST(request) {
     const crmData = {
       title: formData.subject || 'Contact Form Submission',
       description: `[FORM SOURCE: ${formData.subject || formData.pageType || 'General Inquiry'}]\n\n${formData.message || ''}`,
-      organization_name: formData.company || '',
+      // The CRM requires this field, but the forms treat company as optional
+      organization_name: formData.company?.trim() || 'Not provided',
       address: '',
       website: '',
       full_name: formData.name || '',
@@ -186,7 +187,8 @@ export async function POST(request) {
     }
 
     console.log('=== CRM API Request Successful ===');
-    return NextResponse.json({ success: true, data });
+    // Temporary: confirms the env key is set before the fallback key is removed
+    return NextResponse.json({ success: true, data, keyConfigured: Boolean(process.env.CRM_API_KEY) });
   } catch (error) {
     console.error('=== CRM API Request Failed ===');
     console.error('Error details:', {
