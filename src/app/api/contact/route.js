@@ -90,6 +90,15 @@ export async function POST(request) {
       }
     }
 
+    const crmApiKey = process.env.CRM_API_KEY;
+    if (!crmApiKey) {
+      console.error('CRM_API_KEY is not set; the enquiry was not sent.');
+      return NextResponse.json(
+        { success: false, error: 'We could not send your enquiry. Please call or email us.' },
+        { status: 500 }
+      );
+    }
+
     // Map form data to CRM API format
     const crmData = {
       title: formData.subject || 'Contact Form Submission',
@@ -118,7 +127,7 @@ export async function POST(request) {
         headers: {
           'Content-Type': 'application/json',
           'Accept': 'application/json',
-          'X-Api-Key': process.env.CRM_API_KEY || '82a5b93bbb3e774daedb1267eeeeb9aae9272d2e7f43fa5a',
+          'X-Api-Key': crmApiKey,
         },
         body: JSON.stringify(crmData),
         signal: controller.signal,
