@@ -3,6 +3,7 @@ import "./globals.css";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ClientProviders from "./components/ClientProviders";
+import RouteBreadcrumbs from "./components/RouteBreadcrumbs";
 import Script from "next/script";
 import { GoogleTagManager } from '@next/third-parties/google';
 
@@ -31,7 +32,6 @@ export const metadata = {
   title: "Isarva Infotech — Premium Web Design & Development Agency",
   description:
     "We build stunning, high-performance websites, web apps, and eCommerce platforms that drive real business results. Next.js, React, WordPress specialists.",
-  keywords: "web design agency, web development, Next.js, eCommerce, WordPress, React",
   icons: {
     icon: "/Favicon.png",
     shortcut: "/Favicon.png",
@@ -63,12 +63,6 @@ export default function RootLayout({ children }) {
             gtag('config', 'G-F3Y6QWCT7N');
           `}
         </Script>
-        {process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY && (
-          <Script
-            src={`https://www.google.com/recaptcha/api.js?render=${process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY}`}
-            strategy="afterInteractive"
-          />
-        )}
         {/* Meta Pixel Code */}
         <Script id="meta-pixel" strategy="afterInteractive">
           {`!function(f,b,e,v,n,t,s)
@@ -94,6 +88,7 @@ export default function RootLayout({ children }) {
         <Header />
         <main>{children}</main>
         <ClientProviders />
+        <RouteBreadcrumbs />
         <Footer />
       </body>
     </html>

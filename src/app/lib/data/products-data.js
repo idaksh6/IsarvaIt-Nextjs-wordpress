@@ -271,7 +271,7 @@ export const productsData = [
   {
     slug: "petro-care",
     title: "Petro Care",
-    seoTitle: "Petrol Pump Management Software | Petro Care",
+    seoTitle: "Petrol Pump Management Software | Petro Care | Isarva",
     metaDescription: "Petro Care helps fuel stations manage stock, sales and pump readings in one system. See the features and request a demo from Isarva Infotech.",
     ogImage: "/products/petro care/Petro-Dashboard.jpg",
     category: "Petroleum & Gas",
@@ -670,7 +670,7 @@ export const productsData = [
   {
     slug: "restaurant-pos",
     title: "Restaurant POS Software",
-    seoTitle: "Restaurant POS Software for Saudi Arabia | ZATCA",
+    seoTitle: "Restaurant POS Software for Saudi Arabia | ZATCA | Isarva",
     metaDescription:
       "Manage tables, kitchen tickets, inventory, online orders and ZATCA-ready VAT billing with Isarva restaurant POS. Book a demo today.",
     ogImage: "/products/restaurant-pos/hero-clean.png",
@@ -997,7 +997,7 @@ export const productsData = [
     bgGradient: "from-emerald-50 via-teal-50 to-white",
   },
   {
-    slug: "hmi-&-display-board",
+    slug: "hmi-display-board",
     title: "HMI & Display Board",
     ogImage: "/products/hmi-display-board/hmi-scada-runtime.png",
     category: "Industrial IoT",

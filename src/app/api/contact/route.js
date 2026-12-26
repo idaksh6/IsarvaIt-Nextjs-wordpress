@@ -103,7 +103,8 @@ export async function POST(request) {
     const crmData = {
       title: formData.subject || 'Contact Form Submission',
       description: `[FORM SOURCE: ${formData.subject || formData.pageType || 'General Inquiry'}]\n\n${formData.message || ''}`,
-      organization_name: formData.company || '',
+      // The CRM requires this field, but the forms treat company as optional
+      organization_name: formData.company?.trim() || 'Not provided',
       address: '',
       website: '',
       full_name: formData.name || '',

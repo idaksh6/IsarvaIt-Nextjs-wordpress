@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import dynamic from "next/dynamic";
 import WhatsAppWidget from "./WhatsAppWidget";
+import { loadRecaptcha } from "../lib/utils/recaptcha";
 
 // Lazy load chatbot components - they're heavy and not needed immediately
 const Chatbot = dynamic(() => import("./Chatbot/Chatbot"), {
@@ -22,8 +23,15 @@ export default function ClientProviders() {
 
     const originalFetch = window.fetch;
 
+    // Start loading as soon as a visitor focuses a form field
+    const preload = (event) => {
+      if (event.target?.closest?.("form")) loadRecaptcha(siteKey);
+    };
+    document.addEventListener("focusin", preload);
+
     // Helper to get token
-    const getRecaptchaToken = (action = "submit") => {
+    const getRecaptchaToken = async (action = "submit") => {
+      await loadRecaptcha(siteKey);
       return new Promise((resolve) => {
         if (!window.grecaptcha) {
           resolve(null);
@@ -77,6 +85,7 @@ export default function ClientProviders() {
 
     return () => {
       window.fetch = originalFetch;
+      document.removeEventListener("focusin", preload);
     };
   }, []);
 

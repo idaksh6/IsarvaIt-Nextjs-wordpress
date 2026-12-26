@@ -28,7 +28,7 @@ const iotProductsData = [
   { label: "Data Acquisition System", href: "/products/data-acquisition-system", icon: "⚡" },
   { label: "Biometric Authentication", href: "/products/biometric-authentication", icon: "🔒" },
   { label: "R-LiFi", href: "/products/r-lifi", icon: "📡" },
-  { label: "HMI & Display Board", href: "/products/hmi-&-display-board", icon: "🖥️" },
+  { label: "HMI & Display Board", href: "/products/hmi-display-board", icon: "🖥️" },
   { label: "RFID Reader", href: "/products/rfid-reader", icon: "🏷️" },
   { label: "Vibration Sensor", href: "/products/vibration-sensor", icon: "📈" },
 ];
