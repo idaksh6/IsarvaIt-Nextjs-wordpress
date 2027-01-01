@@ -4,7 +4,10 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "../AppLink";
 import ContactFormModal from "../ContactFormModal";
+import { ASSETFLOW_FAQS as FAQS } from "../../lib/data/assetflow-faqs";
 
+/** Shared vertical rhythm for every page section */
+const SECTION_Y = "py-12 lg:py-16";
 const GREEN = "#10b981";
 
 const METRICS = [
@@ -47,19 +50,12 @@ const MODULE_INSIGHTS = [
   { key: "Procurement", desc: "Vendors · Open purchase orders" },
 ];
 
-const FAQS = [
-  { question: "What types of assets can AssetFlow manage?", answer: "AssetFlow manages IT equipment (laptops, servers, peripherals), furniture, vehicles, machinery, tools, and software licenses — all from a single unified register with custom categories.", icon: "🏷️" },
-  { question: "How does the check-out and check-in workflow work?", answer: "An asset manager checks out an asset to a custodian with an optional due date. When returned, condition notes (Good, Fair, Damaged) are recorded. The asset can also be sent directly to maintenance from the return screen.", icon: "🔄" },
-  { question: "Can employees request assets themselves?", answer: "Yes. Employees submit New asset, Replacement, or Return requests through the self-service portal. Requests flow into the Approval queue where managers approve or reject — fulfilled and tracked end-to-end.", icon: "✅" },
-  { question: "How does depreciation work in the Finance module?", answer: "AssetFlow uses straight-line depreciation. You set the purchase cost, useful life, and residual value — the platform calculates monthly depreciation and current book value automatically. Export GL-ready data anytime.", icon: "💰" },
-  { question: "Can I run physical audits across multiple locations?", answer: "Yes. Create audit sessions per location, scan barcodes or search assets, and mark each as Found, Not Found, or Misplaced. AssetFlow generates a full audit reconciliation report at the end.", icon: "🗂️" },
-  { question: "What roles are available and how is access controlled?", answer: "Six roles are built in: Administrator, Asset Manager, Manager, Technician, Employee, and Finance/Auditor. Each role sees only the screens and data relevant to their responsibilities — configured from the admin panel.", icon: "🔐" },
-];
+
 
 const CAPABILITIES = [
-  { img: "/products/assetflow/track.webp", title: "Track every asset", desc: "One register for IT, equipment, and facilities with categories, locations, serial numbers, and custodians." },
-  { img: "/products/assetflow/operations.webp", title: "Audit-ready operations", desc: "Full custody trail of assignments, returns, transfers, and physical audits for compliance and reviews." },
-  { img: "/products/assetflow/insights.webp", title: "Smart insights", desc: "Live dashboards and CSV reports by register, location, and assignee — export when you need them." },
+  { img: "/products/assetflow/track-ui.png", alt: "Asset register showing asset tags, locations, custodians and status", title: "Track every asset", desc: "One register for IT, equipment, and facilities with categories, locations, serial numbers, and custodians." },
+  { img: "/products/assetflow/operations-ui.png", alt: "Physical audit screen with scan results and asset custody trail", title: "Audit-ready operations", desc: "Full custody trail of assignments, returns, transfers, and physical audits for compliance and reviews." },
+  { img: "/products/assetflow/insights-ui.png", alt: "Asset management dashboard with asset counts by location, category split and expiring warranties", title: "Smart insights", desc: "Live dashboards and CSV reports by register, location, and assignee — export when you need them." },
 ];
 
 const REPORT_ITEMS = [
@@ -116,89 +112,155 @@ function FaqAccordion() {
   );
 }
 
-function AssetTagCard() {
-  const STATUSES = [
-    { label: "Available", color: "#10b981" },
-    { label: "Assigned", color: "#0ea5e9" },
-    { label: "In Maintenance", color: "#f59e0b" },
-  ];
-  const [statusIdx, setStatusIdx] = useState(0);
-
-  useEffect(() => {
-    const t = setInterval(() => setStatusIdx((i) => (i + 1) % STATUSES.length), 2600);
-    return () => clearInterval(t);
-  }, []);
-
-  const status = STATUSES[statusIdx];
-
+function QrMark({ size = 84 }) {
+  const N = 15;
+  const finder = (r, c) => (r < 5 && c < 5) || (r < 5 && c >= N - 5) || (r >= N - 5 && c < 5);
+  const cells = [];
+  for (let r = 0; r < N; r++) {
+    for (let c = 0; c < N; c++) {
+      if (finder(r, c)) continue;
+      if ((r * 7 + c * 13 + r * c) % 3 !== 0) cells.push(<rect key={`${r}-${c}`} x={c} y={r} width="1" height="1" />);
+    }
+  }
+  const eye = (x, y) => (
+    <g key={`${x}-${y}`}>
+      <rect x={x + 0.5} y={y + 0.5} width="4" height="4" fill="none" stroke="#0a0a0a" strokeWidth="1" />
+      <rect x={x + 1.8} y={y + 1.8} width="1.4" height="1.4" />
+    </g>
+  );
   return (
-    <div className="relative w-full max-w-[360px] mx-auto lg:mx-0">
-      <div
-        className="absolute -inset-6 rounded-[28px] -z-10"
-        style={{
-          background: "#f0fdf4",
-          backgroundImage: "radial-gradient(#c9ecdb 1.5px, transparent 1.5px)",
-          backgroundSize: "18px 18px",
-        }}
-      />
-      <div className="absolute -right-4 top-8 -z-10 w-full h-full bg-white rounded-2xl border border-emerald-50 rotate-[4deg] shadow-sm" />
+    <svg width={size} height={size} viewBox={`0 0 ${N} ${N}`} fill="#0a0a0a" shapeRendering="crispEdges" aria-hidden="true">
+      {cells}
+      {eye(0, 0)}
+      {eye(N - 5, 0)}
+      {eye(0, N - 5)}
+    </svg>
+  );
+}
 
+function AssetTagCard() {
+  const BARS = [38, 52, 44, 66, 58, 78, 92];
+  const DAYS = ["M", "T", "W", "T", "F", "S", "S"];
+  const KPIS = [
+    { label: "Total", value: "12,480", tone: "#0a0a0a" },
+    { label: "Assigned", value: "8,214", tone: "#0284c7" },
+    { label: "Service", value: "146", tone: "#d97706" },
+  ];
+  
+  return (
+    <div className="relative w-full max-w-[540px] mx-auto lg:ml-auto lg:mr-0 pt-10 pb-40">
+      <div className="absolute inset-x-0 top-6 bottom-6 -z-10 rounded-[36px] blur-2xl opacity-70" style={{ background: "linear-gradient(135deg,#a7f3d0 0%,#bae6fd 55%,#ddd6fe 100%)" }} />
+
+      {/* Dashboard window */}
       <motion.div
-        initial={{ opacity: 0, y: 24, rotate: -2 }}
-        animate={{ opacity: 1, y: 0, rotate: -2 }}
-        transition={{ duration: 0.7, delay: 0.2 }}
-        className="relative bg-white rounded-2xl border border-emerald-100 shadow-[0_30px_70px_rgba(16,185,129,0.22)] p-6 overflow-hidden"
+        initial={{ opacity: 0, y: 28 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.7, delay: 0.15 }}
+        className="relative bg-white rounded-2xl overflow-hidden ring-1 ring-slate-200 shadow-[0_40px_80px_-20px_rgba(15,23,42,0.35)] mr-0 sm:mr-8"
       >
-        <div className="absolute left-4 top-4 w-3 h-3 rounded-full bg-[#f4fdf9] ring-1 ring-emerald-100" />
-        <div className="absolute left-4 bottom-4 w-3 h-3 rounded-full bg-[#f4fdf9] ring-1 ring-emerald-100" />
+        <div className="flex items-center gap-1.5 px-4 py-2.5 bg-slate-100 border-b border-slate-200">
+          <span className="w-2.5 h-2.5 rounded-full bg-red-400" />
+          <span className="w-2.5 h-2.5 rounded-full bg-amber-400" />
+          <span className="w-2.5 h-2.5 rounded-full bg-emerald-400" />
+          <span className="ml-3 text-[10px] text-slate-400 bg-white rounded-md px-3 py-1 border border-slate-200">assets.company.com/dashboard</span>
+        </div>
 
-        <div className="pl-6">
-          <div className="flex items-center justify-between mb-4">
-            <span className="text-[10px] font-black tracking-[0.2em] text-emerald-600 capitalize">Asset Tag</span>
-            <span className="flex items-center gap-1.5 text-[10px] font-bold text-slate-400">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" /> LIVE
-            </span>
-          </div>
-
-          <div className="text-2xl font-black text-[#0a0a0a] tracking-tight tabular-nums mb-1">AF-2026-04821</div>
-          <div className="text-xs text-slate-400 mb-4">MacBook Pro 16&quot; · IT Equipment</div>
-
-          <div className="flex items-end gap-[2px] h-10 mb-4 overflow-hidden">
-            {[...Array(40)].map((_, i) => (
-              <span
-                key={i}
-                className="bg-[#0a0a0a]"
-                style={{ width: i % 5 === 0 ? "3px" : "1.5px", height: `${30 + ((i * 37) % 60)}%` }}
-              />
+        <div className="flex">
+          <div className="hidden sm:flex flex-col items-center gap-3 w-12 py-4 flex-shrink-0" style={{ background: "#064e3b" }}>
+            <span className="w-6 h-6 rounded-md bg-emerald-400" />
+            {[0, 1, 2, 3].map((i) => (
+              <span key={i} className={`w-5 h-5 rounded-md ${i === 0 ? "bg-white/90" : "bg-white/20"}`} />
             ))}
           </div>
 
-          <div className="flex items-center justify-between border-t border-dashed border-emerald-100 pt-4">
-            <div>
-              <div className="text-[10px] text-slate-400 mb-1">Custodian</div>
-              <div className="text-sm font-bold text-[#0a0a0a]">R. Menon</div>
+          <div className="flex-1 min-w-0 p-4 sm:p-5 bg-slate-50">
+            <div className="flex items-center justify-between mb-3">
+              <div>
+                <div className="text-sm font-black text-[#0a0a0a]">Dashboard</div>
+                <div className="text-[10px] text-slate-400">All locations</div>
+              </div>
+              <span className="text-[10px] font-bold text-emerald-700 bg-emerald-100 rounded-full px-2.5 py-1">● Live</span>
             </div>
-            <AnimatePresence mode="wait">
-              <motion.span
-                key={status.label}
-                initial={{ opacity: 0, y: 6 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -6 }}
-                transition={{ duration: 0.3 }}
-                className="text-[11px] font-bold px-3 py-1.5 rounded-full"
-                style={{ background: status.color + "18", color: status.color }}
-              >
-                {status.label}
-              </motion.span>
-            </AnimatePresence>
+
+            <div className="grid grid-cols-3 gap-2.5 mb-3">
+              {KPIS.map((k) => (
+                <div key={k.label} className="bg-white rounded-xl border border-slate-200 px-3 py-2.5">
+                  <div className="text-[9px] uppercase tracking-wider text-slate-400 mb-0.5">{k.label}</div>
+                  <div className="text-base sm:text-lg font-black tabular-nums" style={{ color: k.tone }}>{k.value}</div>
+                </div>
+              ))}
+            </div>
+
+            <div className="grid grid-cols-[1.3fr_1fr] gap-2.5">
+              <div className="bg-white rounded-xl border border-slate-200 p-3">
+                <div className="text-[10px] font-bold text-slate-600 mb-2">Check-outs this week</div>
+                <div className="flex items-end justify-between gap-1.5 h-24">
+                  {BARS.map((h, i) => (
+                    <div key={i} className="flex-1 flex flex-col items-center justify-end gap-1 h-full">
+                      <motion.div
+                        initial={{ height: 0 }}
+                        animate={{ height: `${h}%` }}
+                        transition={{ duration: 0.8, delay: 0.5 + i * 0.07, ease: "easeOut" }}
+                        className="w-full rounded-t-md"
+                        style={{ background: i === BARS.length - 1 ? "linear-gradient(180deg,#10b981,#059669)" : "#a7f3d0" }}
+                      />
+                      <span className="text-[8px] text-slate-400">{DAYS[i]}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div className="bg-white rounded-xl border border-slate-200 p-3 flex flex-col items-center">
+                <div className="text-[10px] font-bold text-slate-600 mb-1.5 self-start">By category</div>
+                <svg width="62" height="62" viewBox="0 0 42 42" className="-rotate-90" aria-hidden="true">
+                  <circle cx="21" cy="21" r="15.9" fill="none" stroke="#f1f5f9" strokeWidth="6" />
+                  <motion.circle cx="21" cy="21" r="15.9" fill="none" stroke="#10b981" strokeWidth="6" strokeDasharray="42 58" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.7 }} />
+                  <circle cx="21" cy="21" r="15.9" fill="none" stroke="#0ea5e9" strokeWidth="6" strokeDasharray="24 76" strokeDashoffset="-42" />
+                  <circle cx="21" cy="21" r="15.9" fill="none" stroke="#f59e0b" strokeWidth="6" strokeDasharray="18 82" strokeDashoffset="-66" />
+                </svg>
+                <div className="mt-1.5 text-[9px] text-slate-500 text-center"><b className="text-emerald-600">42%</b> IT equipment</div>
+              </div>
+            </div>
           </div>
         </div>
+      </motion.div>
 
-        <motion.div
-          className="absolute left-0 right-0 h-[2px] bg-emerald-400/70 shadow-[0_0_12px_rgba(16,185,129,0.6)]"
-          animate={{ top: ["8%", "92%", "8%"] }}
-          transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-        />
+      {/* Phone: scan result */}
+      <motion.div
+        initial={{ opacity: 0, y: 40 }}
+        animate={{ opacity: 1, y: [0, -8, 0] }}
+        transition={{ opacity: { delay: 0.6, duration: 0.6 }, y: { delay: 1.2, duration: 5, repeat: Infinity, ease: "easeInOut" } }}
+        className="absolute right-0 sm:right-1 -bottom-1 w-[138px] sm:w-[152px] rounded-[26px] bg-[#0f172a] p-[5px] shadow-[0_30px_60px_-10px_rgba(15,23,42,0.5)]"
+      >
+        <div className="rounded-[22px] bg-white overflow-hidden">
+          <div className="relative flex items-center justify-center py-3.5" style={{ background: "linear-gradient(135deg,#059669,#0d9488)" }}>
+            <span className="absolute top-1.5 w-10 h-1 rounded-full bg-black/30" />
+            <div className="bg-white rounded-lg p-1.5 mt-1.5 relative overflow-hidden">
+              <QrMark size={58} />
+              <motion.span className="absolute left-0 right-0 h-[2px] bg-emerald-400 shadow-[0_0_8px_rgba(16,185,129,0.9)]" animate={{ top: ["6%", "92%", "6%"] }} transition={{ duration: 2.6, repeat: Infinity, ease: "easeInOut" }} />
+            </div>
+          </div>
+          <div className="px-3 pt-2.5 pb-3 text-center">
+            <div className="inline-flex items-center gap-1 text-[9px] font-bold text-emerald-700 bg-emerald-100 rounded-full px-2 py-0.5 mb-1.5">✓ Scan successful</div>
+            <div className="text-[10px] font-black text-[#0a0a0a] tabular-nums">AF-2026-04821</div>
+            <div className="text-[9px] text-slate-400 mb-2">MacBook Pro 16&quot;</div>
+            <div className="text-[9px] font-bold text-white bg-emerald-500 rounded-lg py-1.5">Check out</div>
+          </div>
+        </div>
+      </motion.div>
+
+      {/* Floating chip */}
+      <motion.div
+        initial={{ opacity: 0, x: -16 }}
+        animate={{ opacity: 1, x: 0, y: [0, 6, 0] }}
+        transition={{ opacity: { delay: 0.9, duration: 0.5 }, x: { delay: 0.9, duration: 0.5 }, y: { delay: 1.4, duration: 6, repeat: Infinity, ease: "easeInOut" } }}
+        className="absolute left-0 sm:-left-4 bottom-6 sm:bottom-10 flex items-center gap-2.5 bg-white rounded-xl border border-emerald-100 shadow-[0_16px_40px_rgba(15,23,42,0.16)] pl-3 pr-4 py-2.5"
+      >
+        <span className="w-8 h-8 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-sm font-black">↗</span>
+        <div className="leading-tight">
+          <div className="text-xs font-bold text-[#0a0a0a]">+212 assets</div>
+          <div className="text-[10px] text-slate-400">added this month</div>
+        </div>
       </motion.div>
     </div>
   );
@@ -268,7 +330,7 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
             <svg className="w-3 h-3 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M9 5l7 7-7 7" /></svg>
             <Link href="/products" className="hover:text-indigo-500 transition-colors">Products</Link>
             <svg className="w-3 h-3 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M9 5l7 7-7 7" /></svg>
-            <span className="text-indigo-500 font-semibold">AssetFlow</span>
+            <span className="text-indigo-500 font-semibold">Asset Management Software</span>
           </div>
  
           <div className="grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-14 lg:gap-10 items-center">
@@ -287,9 +349,9 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
               </motion.div>
  
               <h1 className="mb-6 text-slate-900">
-                Manage Assets with
+                Asset Management Software
                 <br />
-                <span className="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 bg-clip-text text-transparent">Confidence &amp; Clarity.</span>
+                <span className="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 bg-clip-text text-transparent">Built for Confidence &amp; Clarity.</span>
               </h1>
               <p className="text-base lg:text-xl text-slate-500 leading-relaxed font-medium mb-8 max-w-xl">
                 Track, assign, maintain, and report on every asset your organization owns — ITAM, SAM, EAM, Finance, and Procurement in one professional platform.
@@ -337,7 +399,7 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
       </section>
  
       {/* ── METRICS ───────────────────────────────────── */}
-      <section className="pt-12 pb-12 lg:py-16 relative" style={{ background: "linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 50%, #f0fdfa 100%)" }}>
+      <section className={`${SECTION_Y} relative`} style={{ background: "linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 50%, #f0fdfa 100%)" }}>
         <div className="absolute inset-0 pointer-events-none opacity-30" style={{ backgroundImage: "radial-gradient(#6ee7b7 1px, transparent 1px)", backgroundSize: "24px 24px" }} />
         <div className="max-w-7xl mx-auto px-6 relative z-10">
           <div className="text-center mb-10">
@@ -378,7 +440,7 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
       </section>
 
       {/* ── CAPABILITIES ──────────────────────────────── */}
-      <section className="py-12 lg:py-16 relative" style={{ background: "linear-gradient(135deg, #eef2ff 0%, #fdf4ff 50%, #ecfdf5 100%)" }}>
+      <section className={`${SECTION_Y} relative`} style={{ background: "linear-gradient(135deg, #eef2ff 0%, #fdf4ff 50%, #ecfdf5 100%)" }}>
         <div className="absolute inset-0 pointer-events-none opacity-25" style={{ backgroundImage: "radial-gradient(#c4b5fd 1px, transparent 1px)", backgroundSize: "26px 26px" }} />
         <div className="max-w-7xl mx-auto px-6 relative z-10">
           <div className="text-center mb-10">
@@ -399,7 +461,7 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
                 className="bg-white rounded-2xl overflow-hidden border border-emerald-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500 group"
               >
                 <div className="relative aspect-[4/3] overflow-hidden bg-emerald-50">
-                  <img src={cap.img} alt={cap.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" width={1200} height={800} />
+                  <img src={cap.img} alt={cap.alt || cap.title} loading="lazy" width={1600} height={1200} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                   <div className="absolute top-3 left-3 flex items-end gap-[1.5px] h-5 bg-white/90 backdrop-blur px-2 py-1 rounded-md">
                     {[...Array(14)].map((_, j) => (
                       <span key={j} className="bg-[#0a0a0a]" style={{ width: j % 4 === 0 ? "2px" : "1px", height: `${40 + ((j * 53) % 60)}%` }} />
@@ -417,7 +479,7 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
       </section>
 
       {/* ── MODULES ───────────────────────────────────── */}
-      <section id="modules-section" className="py-12 lg:py-16 overflow-hidden relative" style={{ background: "linear-gradient(135deg, #eef2ff 0%, #f5f3ff 50%, #e0f2fe 100%)" }}>
+      <section id="modules-section" className={`${SECTION_Y} overflow-hidden relative`} style={{ background: "linear-gradient(135deg, #eef2ff 0%, #f5f3ff 50%, #e0f2fe 100%)" }}>
         <div
           className="absolute inset-0 opacity-30 pointer-events-none"
           style={{ backgroundImage: "radial-gradient(#a5b4fc 1px, transparent 1px)", backgroundSize: "22px 22px" }}
@@ -514,7 +576,7 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
       </section>
 
       {/* ── WORKFLOW ──────────────────────────────────── */}
-      <section className="py-12 lg:py-16 relative" style={{ background: "linear-gradient(135deg, #f0fdf4 0%, #dcfce7 40%, #d1fae5 100%)" }}>
+      <section className={`${SECTION_Y} relative`} style={{ background: "linear-gradient(135deg, #f0fdf4 0%, #dcfce7 40%, #d1fae5 100%)" }}>
         <div className="absolute inset-0 pointer-events-none opacity-30" style={{ backgroundImage: "radial-gradient(#86efac 1px, transparent 1px)", backgroundSize: "22px 22px" }} />
         <div className="max-w-7xl mx-auto px-6 relative z-10">
           <div className="text-center mb-10">
@@ -522,7 +584,7 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
               ✅ Clear Workflows
             </div>
             <h2 className="mb-6 capitalize text-center">Clear workflows, end to end</h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">AssetFlow mirrors how your teams already work — register, assign, request, audit, maintain, and retire.</p>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">Our platform mirrors how your teams already work — register, assign, request, audit, maintain, and retire.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 w-full">
             {WORKFLOWS.map((wf, i) => (
@@ -549,7 +611,7 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
       </section>
 
       {/* ── REPORTS ───────────────────────────────────── */}
-      <section className="py-12 lg:py-16 relative" style={{ background: "linear-gradient(135deg, #eff6ff 0%, #dbeafe 50%, #e0f2fe 100%)" }}>
+      <section className={`${SECTION_Y} relative`} style={{ background: "linear-gradient(135deg, #eff6ff 0%, #dbeafe 50%, #e0f2fe 100%)" }}>
         <div className="absolute inset-0 pointer-events-none opacity-25" style={{ backgroundImage: "radial-gradient(#93c5fd 1px, transparent 1px)", backgroundSize: "24px 24px" }} />
         <div className="max-w-7xl mx-auto px-6 relative z-10">
           <div className="text-center mb-10">
@@ -613,7 +675,7 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
       </section>
 
       {/* ── FAQ ───────────────────────────────────────── */}
-      <section className="py-12 lg:py-16 relative" style={{ background: "linear-gradient(135deg, #fdf4ff 0%, #f5f3ff 50%, #ede9fe 100%)" }}>
+      <section className={`${SECTION_Y} relative`} style={{ background: "linear-gradient(135deg, #fdf4ff 0%, #f5f3ff 50%, #ede9fe 100%)" }}>
         <div className="absolute inset-0 pointer-events-none opacity-20" style={{ backgroundImage: "radial-gradient(#d8b4fe 1px, transparent 1px)", backgroundSize: "26px 26px" }} />
         <div className="max-w-7xl mx-auto px-6 relative z-10">
           <div className="text-center mb-10">
@@ -622,17 +684,17 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
               FAQ
             </div>
             <h2 className="mb-6 capitalize text-center">Frequently asked questions</h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">Everything you need to know about AssetFlow.</p>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">Everything you need to know about our asset management software.</p>
           </div>
           <div className="w-full"><FaqAccordion /></div>
         </div>
       </section>
 
       {/* ── CTA ───────────────────────────────────────── */}
-      <section className="py-14 lg:py-24 px-6" style={{ background: "linear-gradient(135deg, #fafafa 0%, #f0f4ff 50%, #f0fdf4 100%)" }}>
+      <section className={`${SECTION_Y} px-6`} style={{ background: "linear-gradient(135deg, #fafafa 0%, #f0f4ff 50%, #f0fdf4 100%)" }}>
         <div className="max-w-7xl mx-auto">
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}
-            className="max-w-6xl mx-auto rounded-3xl overflow-hidden relative text-center py-16 lg:py-24 px-6 border border-slate-200"
+            className="max-w-6xl mx-auto rounded-3xl overflow-hidden relative text-center py-10 lg:py-14 px-6 border border-slate-200"
             style={{ background: "linear-gradient(135deg, #ffffff 0%, #f5f3ff 50%, #e0f2fe 100%)", boxShadow: "0 25px 60px -15px rgba(99, 102, 241, 0.25), 0 15px 30px -10px rgba(99, 102, 241, 0.15)" }}>
             <motion.div
               className="absolute -top-20 -right-20 w-64 h-64 rounded-full pointer-events-none"
@@ -647,7 +709,7 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
               transition={{ duration: 9, repeat: Infinity, ease: "easeInOut", delay: 3 }}
             />
             <span className="inline-block text-[10px] font-black text-indigo-700 tracking-[0.28em] capitalize mb-6 bg-indigo-50 px-4 py-2 rounded-full ring-1 ring-indigo-200">Get started today</span>
-            <h2 className="text-[clamp(2rem,4vw,3rem)] font-extrabold text-slate-900 mb-4">Ready to run assets on <span className="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">AssetFlow?</span></h2>
+            <h2 className="text-[clamp(2rem,4vw,3rem)] font-extrabold text-slate-900 mb-4">Ready to run your assets with <span className="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">better control?</span></h2>
             <p className="text-slate-500 max-w-md mx-auto mb-10 text-base leading-relaxed">Book a walkthrough with Isarva Infotech. We will map your register, roles, and modules to a clear go-live plan.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <button onClick={() => setIsModalOpen(true)} className="press-illusion-btn-orange text-white font-bold px-10 py-4 text-base items-center space-x-2 flex cursor-pointer">
@@ -668,7 +730,7 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
 
       {/* ── RELATED ───────────────────────────────────── */}
       {relatedProducts && relatedProducts.length > 0 && (
-        <section className="py-12 lg:py-16 px-6 border-t border-slate-100 relative" style={{ background: "linear-gradient(135deg, #fff1f2 0%, #fdf4ff 50%, #f0fdf4 100%)" }}>
+        <section className={`${SECTION_Y} px-6 border-t border-slate-100 relative`} style={{ background: "linear-gradient(135deg, #fff1f2 0%, #fdf4ff 50%, #f0fdf4 100%)" }}>
           <div className="absolute inset-0 pointer-events-none opacity-20" style={{ backgroundImage: "radial-gradient(#fda4af 1px, transparent 1px)", backgroundSize: "24px 24px" }} />
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-10">
@@ -701,7 +763,7 @@ export default function ProductDetailPremiumAssetFlow({ product, relatedProducts
         </section>
       )}
 
-      {isModalOpen && <ContactFormModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} productName="AssetFlow - Asset Management" />}
+      {isModalOpen && <ContactFormModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} productName="Asset Management Software" />}
     </div>
   );
 }

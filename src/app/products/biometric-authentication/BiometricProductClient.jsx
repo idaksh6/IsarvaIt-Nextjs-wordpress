@@ -231,7 +231,7 @@ export default function BiometricProductClient() {
                 <div className="inline-flex items-center gap-4 sm:gap-5">
                   <div className="relative h-12 sm:h-14 w-[150px] sm:w-[190px] shrink-0">
                     <Image
-                      src="/isarva New Logo.png"
+                      src="/isarva New Logo.png" unoptimized
                       alt="Isarva Infotech"
                       fill
                       sizes="190px"

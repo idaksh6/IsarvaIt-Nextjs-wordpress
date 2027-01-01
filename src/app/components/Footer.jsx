@@ -365,7 +365,7 @@ export default function Footer() {
         <Link href="/" prefetch={false} className="inline-flex items-center justify-center mb-3 group">
           <div className="relative h-[44px] w-[150px] sm:h-[48px] sm:w-[165px]">
             <Image
-              src="/isarva New Logo.png"
+              src="/isarva New Logo.png" unoptimized
               alt="ISARVA Infotech"
               fill
               sizes="165px"

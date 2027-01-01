@@ -35,7 +35,7 @@ export const metadata = {
   icons: {
     icon: "/Favicon.png",
     shortcut: "/Favicon.png",
-    apple: "/Favicon.png",
+    apple: "/apple-touch-icon.png",
   },
   openGraph: {
     title: "Isarva Infotech — Premium Web Design & Development Agency",

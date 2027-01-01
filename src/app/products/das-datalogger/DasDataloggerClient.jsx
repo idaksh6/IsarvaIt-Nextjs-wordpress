@@ -126,7 +126,7 @@ export default function DasDataloggerClient() {
                 <div className="inline-flex items-center justify-center gap-4">
                   <div className="relative h-10 w-[140px] shrink-0">
                     <Image
-                      src="/isarva New Logo.png"
+                      src="/isarva New Logo.png" unoptimized
                       alt="Isarva Infotech"
                       fill
                       sizes="140px"
