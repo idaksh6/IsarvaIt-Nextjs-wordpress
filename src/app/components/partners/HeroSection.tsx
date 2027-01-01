@@ -149,8 +149,7 @@ const HeroSection = ({ onApply }: { onApply: () => void }) => {
               <img
                 src="/partners/sky-coin.webp"
                 alt="Partner Ecosystem"
-                className="w-full h-full object-cover"
-              />
+                className="w-full h-full object-cover" width={1024} height={1024} />
               <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/10 to-transparent" />
             </motion.div>
 

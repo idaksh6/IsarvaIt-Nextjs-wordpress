@@ -51,6 +51,7 @@ export function generateEnhancedOrganizationSchema() {
     url: COMPANY_URL,
     logo: `${COMPANY_URL}/isarva-og.jpg`,
     image: `${COMPANY_URL}/isarva-og.jpg`,
+    foundingDate: String(COMPANY.foundedYear),
     description: `Leading web design and software development company in Mangalore, Karnataka. We specialize in custom website design, mobile app development, ERP solutions, CRM systems, HRMS software, e-commerce development, and digital transformation services. Expert team with ${yearsInBusinessLabel()} years of experience serving clients across India, UAE, UK, and USA.`,
     
     // Service areas for geo-targeting
@@ -195,9 +196,10 @@ export function generateEnhancedOrganizationSchema() {
     
     // Social media
     sameAs: [
-      // Add your social media URLs here
       "https://www.linkedin.com/company/isarvait",
-      "https://www.facebook.com/IsarvaInfotech"
+      "https://www.facebook.com/IsarvaInfotech",
+      "https://www.instagram.com/isarvait",
+      "https://www.youtube.com/@isarvainfotech"
     ]
   };
 }

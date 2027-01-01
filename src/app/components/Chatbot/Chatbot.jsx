@@ -307,8 +307,7 @@ const Chatbot = () => {
                       onError={(e) => {
                         e.target.style.display = "none";
                         e.target.nextSibling.style.display = "flex";
-                      }}
-                    />
+                      }} width={64} height={64} />
                     <div
                       style={{ display: "none" }}
                       className="w-full h-full flex items-center justify-center bg-emerald-500"
@@ -461,8 +460,7 @@ const Chatbot = () => {
                 onError={(e) => {
                   e.target.style.display = "none";
                   e.target.nextSibling.style.display = "flex";
-                }}
-              />
+                }} width={64} height={64} />
               <div
                 style={{ display: "none" }}
                 className="w-full h-full flex items-center justify-center bg-emerald-500"

@@ -563,8 +563,7 @@ export default function ProductDetailPremiumHRMS({
                     <img
                       src="/products/hrms/hrms-banner-main.png"
                       alt="All-in-One HRMS Dashboard"
-                      className="w-full h-full object-contain relative z-10"
-                    />
+                      className="w-full h-full object-contain relative z-10" width={990} height={610} />
                   </div>
                 </div>
               </div>
@@ -750,8 +749,7 @@ export default function ProductDetailPremiumHRMS({
                                   src={imgSrc}
                                   alt={`${activeContent.title} ${imgIdx + 1}`}
                                   loading="lazy"
-                                  className="object-contain group-hover:scale-[1.03] transition-transform duration-700 h-[18rem] sm:h-[26rem] lg:h-[32rem] w-auto max-w-full"
-                                />
+                                  className="object-contain group-hover:scale-[1.03] transition-transform duration-700 h-[18rem] sm:h-[26rem] lg:h-[32rem] w-auto max-w-full" width={1200} height={800} />
                                 <div className="absolute inset-0 z-20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/5 rounded-2xl">
                                   <div className={`bg-white/90 backdrop-blur-sm ${TAB_THEMES[activeTab].text} p-3 rounded-full shadow-2xl`}>
                                     <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" /></svg>
@@ -784,8 +782,7 @@ export default function ProductDetailPremiumHRMS({
                                     isVerticalGallery
                                       ? "h-[18rem] sm:h-[24rem] lg:h-[28rem] w-auto max-w-full"
                                       : "w-full h-auto"
-                                  }`}
-                                />
+                                  }`} width={1200} height={800} />
                               </div>
                               <div className="absolute inset-0 z-20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/5 backdrop-blur-[2px]">
                                 <div className={`bg-white/90 backdrop-blur-sm ${TAB_THEMES[activeTab].text} p-3 rounded-full shadow-2xl`}>
@@ -957,8 +954,7 @@ export default function ProductDetailPremiumHRMS({
                     isVerticalGallery
                       ? "max-h-[78vh] w-auto max-w-full"
                       : "w-full h-auto max-h-[85vh]"
-                  }`}
-                />
+                  }`} width={1200} height={800} />
               </div>
 
               <div className="mt-4 md:mt-6 text-white text-center px-2">
@@ -1073,8 +1069,7 @@ function FeaturePlaceholder({ feature }) {
         style={{
           maxWidth: "100%",
           maxHeight: "100%",
-        }}
-      />
+        }} width={1200} height={800} />
     </div>
   );
 }
@@ -1151,8 +1146,7 @@ function HrmsFeatureSection() {
                   <img
                     src={activeFeature.image}
                     alt={activeFeature.label}
-                    className="w-full h-full object-contain bg-white"
-                  />
+                    className="w-full h-full object-contain bg-white" width={1200} height={800} />
                 </motion.div>
               </AnimatePresence>
             </div>
@@ -1230,8 +1224,7 @@ function HrmsFeatureSection() {
                 <img
                   src={activeFeature.image}
                   alt={activeFeature.label}
-                  className="w-full h-auto object-contain"
-                />
+                  className="w-full h-auto object-contain" width={1200} height={800} />
               </motion.div>
             </AnimatePresence>
           </div>
@@ -1307,8 +1300,7 @@ function HrmsFeatureSection() {
                           <img
                             src={feature.image}
                             alt={feature.label}
-                            className="w-full h-auto object-contain bg-white"
-                          />
+                            className="w-full h-auto object-contain bg-white" width={1200} height={800} />
                         </div>
                         <p className="text-[#6b7280] text-[14px] leading-relaxed m-0">
                           {feature.desc}

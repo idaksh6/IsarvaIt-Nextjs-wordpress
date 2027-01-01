@@ -381,8 +381,7 @@ export default function ProductDetailPremiumAssociation({ product, relatedProduc
                 <img
                   src="/products/membership-management/front-dashboard.jpg"
                   alt="Membership Management Dashboard"
-                  className="w-full object-contain lg:h-[668px] h-full shadow-2xl"
-                />
+                  className="w-full object-contain lg:h-[668px] h-full shadow-2xl" width={1600} height={1049} />
               </div>
             </div>
           </motion.div>
@@ -402,8 +401,7 @@ export default function ProductDetailPremiumAssociation({ product, relatedProduc
                 <img
                   src="/products/membership-management/membership_dashboard.webp"
                   alt="Onboarding and Management Panel"
-                  className="w-full h-auto object-cover rounded-2xl block"
-                />
+                  className="w-full h-auto object-cover rounded-2xl block" width={1024} height={1024} />
               </div>
               {/* Decorative elements */}
               <div className="absolute -top-6 -left-6 w-32 h-32 bg-[#D946EF] opacity-10 rounded-full blur-3xl"></div>
@@ -592,7 +590,7 @@ export default function ProductDetailPremiumAssociation({ product, relatedProduc
                   </div>
                   <div className="flex gap-4 items-center">
                     <div className="w-16 h-16 bg-slate-100 border-2 border-slate-900 rounded-lg flex items-center justify-center font-bold text-slate-400">
-                      {idPhoto ? <img src={idPhoto} className="w-full h-full object-cover rounded-lg" /> : "PHOTO"}
+                      {idPhoto ? <img src={idPhoto} alt="Member ID photo" width={120} height={150} className="w-full h-full object-cover rounded-lg" /> : "PHOTO"}
                     </div>
                     <div>
                       <h5 className="font-black text-sm capitalize">{idName}</h5>

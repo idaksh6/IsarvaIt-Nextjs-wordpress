@@ -122,8 +122,7 @@ export default function ProductDetailPremiumDealer({
               <img
                 src="/products/dealer management software/Dealer-Dashboard.jpg"
                 alt="Dealer Management Dashboard"
-                className="w-full object-contain lg:h-[668px] h-full shadow-2xl"
-              />
+                className="w-full object-contain lg:h-[668px] h-full shadow-2xl" width={1654} height={1084} />
             </div>
           </div>
         </motion.div>
@@ -139,8 +138,7 @@ export default function ProductDetailPremiumDealer({
                 <img
                   src="/products/dealer management software/Onboarding-dealers.jpg"
                   alt="Dealer Onboarding"
-                  className="w-full h-auto object-cover"
-                />
+                  className="w-full h-auto object-cover" width={1600} height={1049} />
               </div>
               {/* Decorative elements */}
               <div className="absolute -top-6 -left-6 w-32 h-32 bg-[#D946EF] opacity-10 rounded-full blur-3xl"></div>
@@ -633,8 +631,7 @@ function DealerFeatureSection() {
                   <img
                     src={activeFeature.image}
                     alt={activeFeature.label}
-                    className="w-full h-full object-contain bg-white"
-                  />
+                    className="w-full h-full object-contain bg-white" width={1200} height={800} />
                 </motion.div>
               </AnimatePresence>
             </div>
@@ -712,8 +709,7 @@ function DealerFeatureSection() {
                 <img
                   src={activeFeature.image}
                   alt={activeFeature.label}
-                  className="w-full h-auto object-contain"
-                />
+                  className="w-full h-auto object-contain" width={1200} height={800} />
               </motion.div>
             </AnimatePresence>
           </div>
@@ -789,8 +785,7 @@ function DealerFeatureSection() {
                           <img
                             src={feature.image}
                             alt={feature.label}
-                            className="w-full h-auto object-contain"
-                          />
+                            className="w-full h-auto object-contain" width={1200} height={800} />
                         </div>
                         <p className="text-sm text-gray-600 leading-relaxed">
                           {feature.desc}

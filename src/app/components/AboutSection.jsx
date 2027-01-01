@@ -218,8 +218,7 @@ function AboutSection() {
                 <img
                   src="/images/about-office-laptop-hd.jpg"
                   alt="ISARVA Infotech - Building Technology for a Brighter Tomorrow"
-                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
-                />
+                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" width={1376} height={768} />
                 {/* Subtle soft gradient sheen on image */}
                 <div className="absolute inset-0 bg-gradient-to-tr from-emerald-950/10 via-transparent to-transparent pointer-events-none" />
               </div>

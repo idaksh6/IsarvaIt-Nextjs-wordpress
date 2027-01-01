@@ -122,8 +122,7 @@ export default function ProductDetailPremiumPetroCare({
               <img
                 src="/products/petro care/Petro-Dashboard.jpg"
                 alt="Petro Care Dashboard Preview"
-                className="w-full object-contain lg:h-[668px] h-full shadow-2xl"
-              />
+                className="w-full object-contain lg:h-[668px] h-full shadow-2xl" width={1600} height={1049} />
             </div>
           </div>
         </motion.div>
@@ -139,8 +138,7 @@ export default function ProductDetailPremiumPetroCare({
                 <img
                   src="/products/petro care/Sales-Analytics.jpg"
                   alt="Petro Care Dashboard"
-                  className="w-full h-auto object-cover"
-                />
+                  className="w-full h-auto object-cover" width={1600} height={1049} />
               </div>
               {/* Decorative elements */}
               <div className="absolute -top-6 -left-6 w-32 h-32 bg-[#F59E0B] opacity-10 rounded-full blur-3xl"></div>
@@ -515,8 +513,7 @@ function FeaturePlaceholder({ feature }) {
         style={{
           maxWidth: "100%",
           maxHeight: "100%",
-        }}
-      />
+        }} width={1200} height={800} />
     </div>
   );
 }
@@ -591,8 +588,7 @@ function PetroCareFeatureSection() {
                   <img
                     src={activeFeature.image}
                     alt={activeFeature.label}
-                    className="w-full h-full object-contain bg-white"
-                  />
+                    className="w-full h-full object-contain bg-white" width={1200} height={800} />
                 </motion.div>
               </AnimatePresence>
             </div>
@@ -671,8 +667,7 @@ function PetroCareFeatureSection() {
                 <img
                   src={activeFeature.image}
                   alt={activeFeature.label}
-                  className="w-full h-auto object-contain"
-                />
+                  className="w-full h-auto object-contain" width={1200} height={800} />
               </motion.div>
             </AnimatePresence>
           </div>
@@ -748,8 +743,7 @@ function PetroCareFeatureSection() {
                           <img
                             src={feature.image}
                             alt={feature.label}
-                            className="w-full h-auto object-contain"
-                          />
+                            className="w-full h-auto object-contain" width={1200} height={800} />
                         </div>
                         <p className="text-sm text-gray-600 leading-relaxed">
                           {feature.desc}

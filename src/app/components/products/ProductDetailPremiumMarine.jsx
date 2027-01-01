@@ -121,8 +121,7 @@ export default function ProductDetailPremiumMarine({
               <img
                 src="/products/marnine%20service%20center/Dashboard.png"
                 alt="Marine Service Software Dashboard"
-                className="w-full h-auto block shadow-2xl scale-[1.02]"
-              />
+                className="w-full h-auto block shadow-2xl scale-[1.02]" width={1600} height={711} />
             </div>
           </div>
         </motion.div>
@@ -138,8 +137,7 @@ export default function ProductDetailPremiumMarine({
                 <img
                   src="/products/marnine%20service%20center/Monitor-enquiry.jpg"
                   alt="Marine Service Monitor Enquiry"
-                  className="w-full h-auto object-cover"
-                />
+                  className="w-full h-auto object-cover" width={1200} height={800} />
               </div>
               {/* Decorative elements */}
               <div className="absolute -top-6 -left-6 w-32 h-32 bg-[#2563EB] opacity-10 rounded-full blur-3xl"></div>
@@ -523,8 +521,7 @@ function FeaturePlaceholder({ feature }) {
         style={{
           maxWidth: "100%",
           maxHeight: "100%",
-        }}
-      />
+        }} width={1200} height={800} />
     </div>
   );
 }
@@ -636,8 +633,7 @@ function MarineFeatureSection() {
                   <img
                     src={activeFeature.image}
                     alt={activeFeature.label}
-                    className="w-full h-auto block"
-                  />
+                    className="w-full h-auto block" width={1200} height={800} />
                 </motion.div>
               </AnimatePresence>
             </div>
@@ -715,8 +711,7 @@ function MarineFeatureSection() {
                 <img
                   src={activeFeature.image}
                   alt={activeFeature.label}
-                  className="w-full h-auto object-contain"
-                />
+                  className="w-full h-auto object-contain" width={1200} height={800} />
               </motion.div>
             </AnimatePresence>
           </div>
@@ -792,8 +787,7 @@ function MarineFeatureSection() {
                           <img
                             src={feature.image}
                             alt={feature.label}
-                            className="w-full h-auto object-contain"
-                          />
+                            className="w-full h-auto object-contain" width={1200} height={800} />
                         </div>
                         <p className="text-sm text-gray-600 leading-relaxed">
                           {feature.desc}

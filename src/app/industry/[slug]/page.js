@@ -320,8 +320,7 @@ export default async function IndustryDetailPage({ params }) {
                     <img
                       src={industry.heroImage}
                       alt={industry.title}
-                      className="w-full h-full object-cover"
-                    />
+                      className="w-full h-full object-cover" width={1200} height={800} />
                     <div className={`absolute inset-0 bg-gradient-to-t ${industry.color} opacity-10`}></div>
                   </div>
                 </div>

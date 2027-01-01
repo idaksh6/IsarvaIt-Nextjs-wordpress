@@ -70,8 +70,7 @@ export default function PostGrid({ posts, title = "Latest Articles" }) {
                   <img 
                     src={post.featuredImage} 
                     alt={post.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" width={800} height={500} />
                   <div className="absolute top-4 left-4">
                     <span className="px-3 py-1.5 bg-white/90 backdrop-blur-md rounded-full text-[10px] font-black text-emerald-700 capitalize tracking-[0.15em] shadow-sm">
                       {post.categoryName}

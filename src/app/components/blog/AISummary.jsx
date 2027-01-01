@@ -49,8 +49,7 @@ const AISummary = ({ postTitle, date, readTime }) => {
               <img 
                 src={platform.iconPath} 
                 alt={platform.name} 
-                className="w-6 h-6 object-contain"
-              />
+                className="w-6 h-6 object-contain" width={24} height={24} />
             </a>
           ))}
         </div>

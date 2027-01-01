@@ -175,8 +175,7 @@ export default function HmiProductClient() {
                   alt="HMI & Display Board System Unit"
                   className="absolute inset-0 w-full h-full object-cover"
                   loading="eager"
-                  decoding="async"
-                />
+                  decoding="async" width={1200} height={800} />
               </div>
 
               <div className="mt-auto pt-5 sm:pt-6 w-full flex flex-col items-center gap-3">
@@ -236,8 +235,7 @@ export default function HmiProductClient() {
                       src={item.image}
                       alt={item.title}
                       className="max-h-full max-w-full w-auto h-auto object-contain mx-auto rounded-xl"
-                      loading="lazy"
-                    />
+                      loading="lazy" width={1200} height={800} />
                   </div>
                 </div>
 
@@ -305,8 +303,7 @@ export default function HmiProductClient() {
                     src={board.image}
                     alt={board.title}
                     className="max-h-full max-w-full object-contain rounded"
-                    loading="lazy"
-                  />
+                    loading="lazy" width={1200} height={800} />
                 </div>
                 <div className="p-6 flex flex-col flex-1">
                   <h3 className="text-lg font-bold text-slate-900 mb-2">{board.title}</h3>
@@ -351,8 +348,7 @@ export default function HmiProductClient() {
                   <img
                     src={info.image}
                     alt={info.title}
-                    className="max-h-full max-w-full object-contain"
-                  />
+                    className="max-h-full max-w-full object-contain" width={1200} height={800} />
                 </div>
                 <h3 className="text-lg font-bold text-slate-900 mb-2">{info.title}</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">{info.description}</p>

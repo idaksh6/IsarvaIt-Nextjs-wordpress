@@ -999,8 +999,7 @@ export default function ErpServicesPremium({ service, servicesData }) {
                               src="/products/hrms/hrms-banner-main.png"
                               alt="HRMS dashboard preview"
                               className="w-full h-auto max-h-[420px] object-contain block rounded-xl"
-                              loading="lazy"
-                            />
+                              loading="lazy" width={990} height={610} />
                           </div>
                           <div className="bg-white rounded-xl border border-slate-900/[0.08] p-4 sm:p-6 shadow-sm ">
                             <div className="flex flex-col sm:flex-row items-center sm:justify-between gap-2 mb-5 text-center sm:text-left">
@@ -1039,8 +1038,7 @@ export default function ErpServicesPremium({ service, servicesData }) {
                               src="/products/crm/CRM-dashboard-v3.png"
                               alt="CRM dashboard preview"
                               className="w-full h-auto max-h-[420px] object-contain block rounded-xl"
-                              loading="lazy"
-                            />
+                              loading="lazy" width={1007} height={562} />
                           </div>
                           <div className="bg-white rounded-xl border border-slate-900/[0.08] p-4 sm:p-6 shadow-sm">
                             <h3 className="mb-1">📈 Real-time Lead Funnel Dashboard</h3>
@@ -1088,8 +1086,7 @@ export default function ErpServicesPremium({ service, servicesData }) {
                               src="/Services/ERP-services/Products.png"
                               alt="Inventory dashboard preview"
                               className="w-full h-auto max-h-[420px] object-contain block rounded-xl"
-                              loading="lazy"
-                            />
+                              loading="lazy" width={1600} height={802} />
                           </div>
                           <div className="bg-white rounded-xl border border-slate-900/[0.08] p-4 sm:p-6 shadow-sm">
                             <h3 className="mb-1">⚙️ Automated Stock Ledger &amp; Purchase Order</h3>
@@ -1114,8 +1111,7 @@ export default function ErpServicesPremium({ service, servicesData }) {
                               src="/Services/ERP-services/finance.webp"
                               alt="Finance dashboard preview"
                               className="w-full h-auto max-h-[420px] object-contain block rounded-xl"
-                              loading="lazy"
-                            />
+                              loading="lazy" width={1536} height={1024} />
                           </div>
                           <div className="bg-white rounded-xl border border-slate-900/[0.08] p-4 sm:p-6 shadow-sm">
                             <h3 className="mb-1">📊 Treasury &amp; Budget Allocations</h3>
@@ -1149,8 +1145,7 @@ export default function ErpServicesPremium({ service, servicesData }) {
                               src="/Services/ERP-services/accounts.webp"
                               alt="Accounting dashboard preview"
                               className="w-full h-auto max-h-[420px] object-contain block rounded-xl"
-                              loading="lazy"
-                            />
+                              loading="lazy" width={1536} height={1024} />
                           </div>
                           <div className="bg-white rounded-xl border border-slate-900/[0.08] p-6 shadow-sm">
                             <h3 className="mb-1">🏛️ Live Financial Balance Auditor</h3>
@@ -1189,8 +1184,7 @@ export default function ErpServicesPremium({ service, servicesData }) {
                               src="/products/support/project_task_management.jpg"
                               alt="Project management dashboard preview"
                               className="w-full h-auto max-h-[420px] object-contain block rounded-xl"
-                              loading="lazy"
-                            />
+                              loading="lazy" width={1600} height={1049} />
                           </div>
                           <div className="bg-white rounded-xl border border-slate-900/[0.08] p-4 sm:p-6 shadow-sm">
                             <h3 className="mb-1">📊 Project Sprint Progress &amp; Billable Hooks</h3>

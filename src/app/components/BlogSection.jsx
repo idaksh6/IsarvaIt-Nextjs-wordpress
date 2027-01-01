@@ -77,8 +77,7 @@ function BlogSection({ posts }) {
                       src={post.featuredImage}
                       alt={post.title}
                       loading="lazy"
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" width={800} height={500} />
                     <div className="absolute top-3 left-3">
                       <span className="px-2.5 py-1 bg-white/95 backdrop-blur-md rounded-md text-[11px] font-bold text-[#102A43] shadow-xs">
                         {post.categoryName}

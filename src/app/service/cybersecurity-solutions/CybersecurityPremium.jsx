@@ -610,8 +610,7 @@ export default function CybersecurityPremium() {
                   <img
                     src="/cybersecurity_hero_shield.jpg"
                     alt="Isarva Infotech Cybersecurity Defense Shield & Penetration Testing"
-                    className="w-full h-[420px] sm:h-[480px] lg:h-[500px] object-cover hover:scale-105 transition-transform duration-700"
-                  />
+                    className="w-full h-[420px] sm:h-[480px] lg:h-[500px] object-cover hover:scale-105 transition-transform duration-700" width={1200} height={896} />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent pointer-events-none" />
 
                   {/* Bottom Image Overlay Strip */}
@@ -664,8 +663,7 @@ export default function CybersecurityPremium() {
                   <img
                     src="/cybersecurity_vapt_audit.jpg"
                     alt="Cybersecurity Security Operations Center & Vulnerability Testing"
-                    className="w-full h-[380px] sm:h-[450px] object-cover hover:scale-102 transition-transform duration-500"
-                  />
+                    className="w-full h-[380px] sm:h-[450px] object-cover hover:scale-102 transition-transform duration-500" width={1200} height={896} />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent" />
 
                   <div className="absolute bottom-6 left-6 right-6 cy-glass-badge rounded-2xl p-5 border border-white/60">
@@ -858,8 +856,7 @@ export default function CybersecurityPremium() {
                   <img
                     src="/cybersecurity_data_privacy.jpg"
                     alt="India DPDP Act 2023 Compliance & Data Privacy Encryption Vault"
-                    className="w-full h-[400px] sm:h-[480px] object-cover hover:scale-102 transition-transform duration-500"
-                  />
+                    className="w-full h-[400px] sm:h-[480px] object-cover hover:scale-102 transition-transform duration-500" width={1200} height={896} />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
 
                   <div className="absolute bottom-6 left-6 right-6 cy-glass-badge rounded-2xl p-5 border border-emerald-200 shadow-xl">

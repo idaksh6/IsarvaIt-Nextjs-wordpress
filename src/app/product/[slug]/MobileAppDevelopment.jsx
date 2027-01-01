@@ -83,7 +83,7 @@ function PhoneStack({ phones, large = false }) {
           <div key={ph.alt} className={`mad-showcase-phone ${cls} flex-shrink-0 relative rounded-[28px] p-2 bg-gradient-to-br from-[#2d3748] to-[#1a202c] shadow-[0_20px_50px_rgba(15,23,42,0.25)] transition-transform duration-300 hover:z-10`}
             style={{ width: w, marginLeft: ml, zIndex: i === 1 ? 3 : i === 0 ? 1 : 2 }}>
             <div className="rounded-[22px] overflow-hidden bg-white">
-              <img src={ph.src} alt={ph.alt} className="w-full h-auto block" />
+              <img src={ph.src} alt={ph.alt} className="w-full h-auto block" width={1200} height={800} />
             </div>
           </div>
         );
@@ -280,13 +280,13 @@ export default function MobileAppDevelopment() {
                   .mad-phones-wrapper::-webkit-scrollbar { display: none; }
                 `}</style>
                 <div className="mad-phone-1 relative flex-shrink-0 w-[190px] lg:w-[150px] xl:w-[210px] z-10" style={{ borderRadius: 36, padding: 10, background: 'linear-gradient(145deg,#2d3748,#1a202c)' }}>
-                  <div style={{ borderRadius: 28, overflow: 'hidden' }}><img src="/mobile-app-development/hrms-login.jpeg" alt="HRMS Login" className="w-full h-auto block" /></div>
+                  <div style={{ borderRadius: 28, overflow: 'hidden' }}><img src="/mobile-app-development/hrms-login.jpeg" alt="HRMS Login" className="w-full h-auto block" width={1320} height={2868} /></div>
                 </div>
                 <div className="mad-phone-2 relative flex-shrink-0 w-[210px] lg:w-[170px] xl:w-[230px] z-30 -mx-9" style={{ borderRadius: 36, padding: 10, background: 'linear-gradient(145deg,#2d3748,#1a202c)' }}>
-                  <div style={{ borderRadius: 28, overflow: 'hidden' }}><img src="/mobile-app-development/hrms-dashboard.jpeg" alt="HRMS Dashboard" className="w-full h-auto block" /></div>
+                  <div style={{ borderRadius: 28, overflow: 'hidden' }}><img src="/mobile-app-development/hrms-dashboard.jpeg" alt="HRMS Dashboard" className="w-full h-auto block" width={1320} height={2868} /></div>
                 </div>
                 <div className="mad-phone-3 relative flex-shrink-0 w-[190px] lg:w-[150px] xl:w-[210px] z-20" style={{ borderRadius: 36, padding: 10, background: 'linear-gradient(145deg,#2d3748,#1a202c)' }}>
-                  <div style={{ borderRadius: 28, overflow: 'hidden' }}><img src="/mobile-app-development/crm-dashboard.jpeg" alt="CRM Dashboard" className="w-full h-auto block" /></div>
+                  <div style={{ borderRadius: 28, overflow: 'hidden' }}><img src="/mobile-app-development/crm-dashboard.jpeg" alt="CRM Dashboard" className="w-full h-auto block" width={1320} height={2868} /></div>
                 </div>
                 {/* floating badges – z-40 brings them in front of the z-30 center phone */}
                 <div className="mad-badge-1 absolute z-40 hidden lg:flex items-center gap-2.5 bg-white rounded-2xl shadow-xl px-5 py-3 text-[13px] font-semibold text-slate-900 lg:right-0 xl:-right-6 2xl:-right-20" style={{ top: '10%' }}>

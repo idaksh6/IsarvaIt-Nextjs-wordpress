@@ -442,6 +442,49 @@ export function generateProductSchema(product) {
   return schema;
 }
 
+export function generateWebSiteSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": WEBSITE_ID,
+    name: SITE_NAME,
+    url: SITE_URL,
+    inLanguage: "en",
+    publisher: getOrganizationRef(),
+  };
+}
+
+export function generateHardwareProductSchema({
+  name,
+  description,
+  url,
+  image,
+  category = "Industrial IoT Hardware",
+  keywords,
+} = {}) {
+  const canonicalUrl = toAbsoluteUrl(url);
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "@id": `${canonicalUrl}#product`,
+    name,
+    url: canonicalUrl,
+    category,
+    brand: {
+      "@type": "Brand",
+      name: SITE_NAME,
+    },
+    manufacturer: getOrganizationRef(),
+  };
+
+  if (description) schema.description = description;
+  if (image) schema.image = encodeURI(decodeURI(toAbsoluteUrl(image)));
+  const normalizedKeywords = normalizeKeywords(keywords);
+  if (normalizedKeywords) schema.keywords = normalizedKeywords;
+
+  return schema;
+}
+
 export function generateCaseStudySchema({
   title,
   description,

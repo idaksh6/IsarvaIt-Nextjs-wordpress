@@ -32,6 +32,8 @@ export default function HrmsCaseStudyPage() {
     description: "How Isarva HRMS replaced manual Excel work with automated HR and payroll for a construction company. See the problem, solution and results.",
     url: "/case-studies/hrms-case-study",
     image: "/isarva-og.jpg",
+    datePublished: "2026-05-13",
+    dateModified: "2026-12-24",
   });
   const breadcrumbSchema = generateBreadcrumbListSchema([
     { name: "Home", url: "/" },

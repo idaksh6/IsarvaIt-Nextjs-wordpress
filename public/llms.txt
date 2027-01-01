@@ -1,0 +1,131 @@
+# Isarva Infotech
+
+> Isarva Infotech Private Limited is a web design, custom software development, enterprise SaaS, and industrial IoT (IIoT) company founded in 2009 with offices in Mangalore and Bangalore, India, plus presence in Dubai (UAE) and the United Kingdom. The company builds websites, mobile apps, ERP/CRM/HRMS platforms, AI/ML solutions, and industrial hardware systems for businesses across India, UAE, UK, USA, and worldwide.
+
+## Company Facts
+
+- **Legal Name:** Isarva Infotech Private Limited
+- **Founded:** 2009 (17+ years in operation)
+- **Projects Delivered:** 1,000+
+- **Clients Served:** 500+
+- **Team Size:** 200+
+- **Locations:** Mangalore (Bajpe, Karnataka, India), Bangalore (Karnataka, India), Dubai (UAE), United Kingdom
+- **Service Areas:** Mangalore, Bangalore, India, United Arab Emirates, United Kingdom, United States, Worldwide
+- **Working Hours:** Monday–Friday, 9:30 AM–6:30 PM (IST)
+- **Sitemap:** https://www.isarvait.com/sitemap.xml
+
+## Core Pages
+
+- [Home](https://www.isarvait.com/): Overview of Isarva Infotech's software products, engineering services, and client work.
+- [About](https://www.isarvait.com/about): Company mission, vision, culture, and delivery track record.
+- [Products](https://www.isarvait.com/products): Full catalog of ready-to-deploy business software products.
+- [Services](https://www.isarvait.com/services): End-to-end IT, web, cloud, ERP, AI/ML, and digital marketing services.
+- [Industries](https://www.isarvait.com/industries): Vertical software solutions across banking, healthcare, education, manufacturing, and more.
+- [Case Studies](https://www.isarvait.com/case-studies): Documented client outcomes and technical implementation stories.
+- [Testimonials](https://www.isarvait.com/testimonial): Client reviews and feedback.
+- [Contact](https://www.isarvait.com/contact): Project enquiries, phone, email, and office locations.
+- [Careers](https://www.isarvait.com/careers): Open engineering, design, and marketing positions.
+- [Internships](https://www.isarvait.com/internships): Internship programs for students and early-career professionals.
+- [Partners](https://www.isarvait.com/partners): Technology and channel partnership programs.
+- [White Label Agency Partnerships](https://www.isarvait.com/white-label-agency-partnerships): Dedicated white-label engineering partnerships for digital agencies.
+
+## Software Products
+
+- [HRMS Software](https://www.isarvait.com/product/hrms-software): Employee management, attendance, leave tracking, payroll processing, compliance reports, and self-service portal.
+- [Support Software](https://www.isarvait.com/product/support-software): Unified workspace for project lifecycles, team tasks, SLAs, and customer support tickets.
+- [CRM Software](https://www.isarvait.com/product/crm-software): Cloud CRM for leads, contacts, deals, quotations, sales pipelines, and customer insights.
+- [Billing Software (BillSoft)](https://www.isarvait.com/product/bill-soft): Complete billing, inventory, multi-branch, and financial operations software.
+- [Retail Billing Software](https://www.isarvait.com/product/retail-billing-software): Multi-branch, multi-warehouse retail POS and billing management.
+- [WooCommerce Development](https://www.isarvait.com/product/woocommerce-development): Custom scalable WooCommerce e-commerce stores and plugins.
+- [Petro Care](https://www.isarvait.com/product/petro-care): Fuel station management covering inventory, sales, and pump monitoring.
+- [Document Management System](https://www.isarvait.com/product/document-management-system): Secure document storage, version control, and enterprise collaboration.
+- [Lodge Booking Software](https://www.isarvait.com/product/lodge-booking-software): Booking and property management for hotels, lodges, and guest houses.
+- [Mobile Service Center](https://www.isarvait.com/product/mobile-service-center): Job-sheet and workshop management for mobile repair and service centers.
+- [Marine Service Software](https://www.isarvait.com/product/marine-service-software): Software for marine services, vessel maintenance, and port operations.
+- [Dispatcher Panel](https://www.isarvait.com/product/dispatcher-panel): Real-time dispatch management for delivery and field service operations.
+- [Dealer Management Software](https://www.isarvait.com/product/dealer-management-and-dealer-article-software): Inventory, orders, dealer articles, and commission tracking.
+- [Expense Tracker](https://www.isarvait.com/product/expense-tracker): Business expense tracking, budgets, and financial reporting.
+- [Website Analytics](https://www.isarvait.com/product/website-analytics): Google Analytics 4 dashboard for live visitors, traffic sources, countries, and trends.
+- [Smart Godown and Inventory Management](https://www.isarvait.com/product/godown-management-software): Warehouse, stock, events, rentals, and payments management.
+- [Restaurant POS Software](https://www.isarvait.com/product/restaurant-pos): Live floor plans, kitchen tickets (KDS), inventory, delivery orders, and VAT-ready receipts.
+- [Lawyer Legal Association Software](https://www.isarvait.com/product/lawyer-legal-association-software): Bar council and association membership management, renewals, ID cards, directory, and digital library.
+- [POSH Compliance Software](https://www.isarvait.com/product/posh-compliance-software): POSH Act 2013 compliance platform with IC setup, confidential intake, inquiry workflow, and annual reporting.
+- [Mobile App Development](https://www.isarvait.com/product/mobile-app-development): iOS and Android apps built with React Native and Expo.
+- [LMS Software](https://www.isarvait.com/product/lms-software): Learning management system for schools and colleges covering courses, assignments, grades, and announcements.
+- [Asset Management Software](https://www.isarvait.com/product/asset-management-software): Track, assign, maintain, and report on every asset — ITAM, SAM, EAM, Finance, and Procurement in one platform.
+- [WhatsApp CRM Software](https://www.isarvait.com/product/whatsapp-crm-software): Self-hosted WhatsApp CRM with shared inbox, visual automations, broadcasts, and real-time analytics.
+
+## Industrial IoT & Hardware Products
+
+- [IIoT 4.0 Data Logger & Gateway](https://www.isarvait.com/products/data-logger-iiot-4-0-1): Industrial data logger with isolated I/O, Modbus RTU/TCP, MQTT, 4G LTE, IP65 enclosures, and custom OEM builds.
+- [Cloud PLC 4.0](https://www.isarvait.com/products/cloud-plc-4-0-1): Programmable industrial edge controller with isolated I/O, Modbus RTU/TCP, MQTT, Wi-Fi/4G, and OPC support.
+- [DAS Datalogger](https://www.isarvait.com/products/das-datalogger): 64-channel data acquisition data logger for real-time monitoring and IoT integration.
+- [Data Acquisition System (DAS) with Display](https://www.isarvait.com/products/data-acquisition-system): Industrial DAS with Samsung display, 64-channel logging, built-in Windows 11 PC, and Modbus support.
+- [HMI & Display Board](https://www.isarvait.com/products/hmi-display-board): Industrial touchscreen HMI and plant-floor display boards supporting SCADA, .NET, QT, and web apps.
+- [UHF RFID Reader](https://www.isarvait.com/products/rfid-reader): Industrial EPC Gen2 UHF RFID readers with IP65 housing, TCP/IP, MQTT, Wi-Fi, and 4G.
+- [R-LiFi Optical Wireless Data System](https://www.isarvait.com/products/r-lifi): RF-free visible light communication for secure, high-speed, EMI-immune data transmission.
+- [3-Axis Vibration Sensor](https://www.isarvait.com/products/vibration-sensor): Predictive maintenance sensor measuring velocity, acceleration, displacement, and temperature over Modbus RS485.
+- [Biometric Authentication System](https://www.isarvait.com/products/biometric-authentication): Industrial fingerprint authentication for PLC, SCADA, and HMI access control with Modbus RTU/TCP.
+
+## Services
+
+- [Website Services](https://www.isarvait.com/service/website-services): Custom website design, development, maintenance, and SEO-friendly architecture.
+- [Website Design](https://www.isarvait.com/service/website-design): Visual, UI/UX, and responsive web design.
+- [Website Maintenance – AMC](https://www.isarvait.com/service/website-maintenance-amc): Annual maintenance contracts covering updates, security monitoring, backups, and support.
+- [WordPress Development](https://www.isarvait.com/service/wordpress-development): Custom WordPress themes, plugins, optimization, and maintenance.
+- [Migrate to WordPress](https://www.isarvait.com/service/migrate-to-wordpress): Zero-downtime website migration to WordPress with SEO preservation.
+- [Statamic Development](https://www.isarvait.com/service/statamic-development): Flat-file CMS development using Statamic.
+- [Custom Laravel Application Development](https://www.isarvait.com/service/custom-laravel-application-development): Custom web applications, APIs, and enterprise platforms built with Laravel.
+- [Cloud Services](https://www.isarvait.com/service/cloud): Cloud strategy, migration, modernization, and monitoring on AWS, Azure, and Google Cloud.
+- [Cybersecurity Solutions](https://www.isarvait.com/service/cybersecurity-solutions): Security assessments, VAPT, and data protection services.
+- [ERP Services](https://www.isarvait.com/service/erp-services): ERP implementation, customization, and enterprise integration.
+- [Odoo Apps Support and Maintenance](https://www.isarvait.com/service/odoo-apps-support-and-maintenance): Odoo ERP customization, upgrades, and ongoing support.
+- [AI & ML Consulting](https://www.isarvait.com/service/ai-ml-consulting): AI strategy, machine learning engineering, custom chatbots, and intelligent automation.
+- [AI-Assisted Development](https://www.isarvait.com/service/ai-assisted-development): Accelerated engineering turning approved designs into production websites with engineer oversight.
+- [Consulting Services](https://www.isarvait.com/service/consulting-services): Strategic IT consulting for digital transformation.
+- [Staffing Services](https://www.isarvait.com/service/staffing): IT staffing, contract-to-hire, and dedicated resource augmentation.
+- [Offshore Development](https://www.isarvait.com/service/offshore-development): Dedicated offshore engineering teams.
+- [Digital Marketing](https://www.isarvait.com/service/digital-marketing): End-to-end digital marketing strategies.
+- [Search Engine Optimization](https://www.isarvait.com/service/seo): Technical, on-page, and growth SEO services.
+- [Social Media Marketing](https://www.isarvait.com/service/social-media-marketing): Social media strategy, content, and campaign execution.
+- [Google Ads](https://www.isarvait.com/service/google-ads): Targeted PPC and Google Ads campaign management.
+- [GPS Tracking](https://www.isarvait.com/service/gps-tracking): GPS tracking and fleet management software solutions.
+- [News and Magazine Portal](https://www.isarvait.com/service/news-and-magazine-portal): Custom news portal and digital publishing platforms.
+- [Training](https://www.isarvait.com/service/training): Corporate IT training and skill development.
+- [WordPress Training](https://www.isarvait.com/service/wordpress-training): Hands-on WordPress training and certification.
+
+## Industries Served
+
+- [Banking & Financial Services](https://www.isarvait.com/industry/banking-and-financial-services): Digital banking, legacy modernization, analytics, and fintech applications.
+- [Education](https://www.isarvait.com/industry/education): LMS platforms, virtual classrooms, online exams, and institute management software.
+- [Insurance](https://www.isarvait.com/industry/insurance): Policy administration, claims automation, underwriting, and customer portals.
+- [Healthcare & Life Sciences](https://www.isarvait.com/industry/health-care-life-sciences): EHR, telemedicine, patient management, and healthcare analytics software.
+- [Manufacturing](https://www.isarvait.com/industry/manufacturing): Industrial IoT, automation, and ERP systems for production and supply chains.
+- [Media & Entertainment](https://www.isarvait.com/industry/media-entertainment): Digital media platforms, CMS, and streaming solutions.
+- [BPO Services – ITES](https://www.isarvait.com/industry/bpo-services-ites): CRM, workforce management, and automation platforms for ITES teams.
+- [Restaurant](https://www.isarvait.com/industry/restaurant): Cloud POS, table management, KDS, and VAT/ZATCA-ready receipts for restaurants and cafes.
+
+## Case Studies
+
+- [Beth Living UI/UX Redesign](https://www.isarvait.com/case-studies/beth-living-case-study): 49% increase in leads via UI/UX redesign and performance optimization.
+- [Gokarnanath Bank Domain Migration](https://www.isarvait.com/case-studies/gokarnanath-bank-domain-migration): Migration from `.com` to `.bank.in` aligned with RBI and IDRBT guidelines.
+- [HRMS Case Study: Construction Payroll](https://www.isarvait.com/case-studies/hrms-case-study): Replacing manual Excel HR/payroll workflows with Isarva HRMS.
+- [Support System Case Study: Web Agency](https://www.isarvait.com/case-studies/support-system-case-study): Structured project, task, and ticket workflows using Isarva Support System.
+
+## Contact & Official Profiles
+
+- **Email:** marketing@isarvait.com
+- **Phone:** +91 9902863697
+- **Support Portal:** https://support.isarva.in/form
+- **Blog:** https://blog.isarvait.com/
+- **LinkedIn:** https://www.linkedin.com/company/isarvait
+- **Facebook:** https://www.facebook.com/IsarvaInfotech
+- **Instagram:** https://www.instagram.com/isarvait
+- **YouTube:** https://www.youtube.com/@isarvainfotech
+
+## Optional
+
+- [HRMS Pricing](https://www.isarvait.com/product/hrms-software/hrms-pricing): Pricing plans for Isarva HRMS Software.
+- [Quality Policy](https://www.isarvait.com/quality-policy): Quality assurance and compliance standards.
+- [Privacy Policy](https://www.isarvait.com/privacy-policy): Privacy, data security, cookie, and GDPR policies.
+- [Referral Program](https://www.isarvait.com/referral-program): Client and partner referral program details.

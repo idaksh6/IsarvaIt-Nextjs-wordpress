@@ -712,8 +712,7 @@ export default function CRMLandingClient() {
                   <img
                     src="/products/crm/CRM-dashboard-v3.png"
                     alt="Isarva CRM Live Sales Dashboard"
-                    className="w-full h-auto object-contain drop-shadow-[0_24px_60px_rgba(0,140,219,0.22)] transition-transform duration-500 group-hover:scale-[1.02]"
-                  />
+                    className="w-full h-auto object-contain drop-shadow-[0_24px_60px_rgba(0,140,219,0.22)] transition-transform duration-500 group-hover:scale-[1.02]" width={1007} height={562} />
                   <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
                     <span className="px-4 py-2 rounded-xl bg-white/95 text-[#008CDB] text-xs font-bold shadow-lg border border-sky-100">
                       🔍 Click to Enlarge
@@ -882,8 +881,7 @@ export default function CRMLandingClient() {
                         <img
                           src={item.image}
                           alt={item.title}
-                          className="w-full h-auto max-h-[440px] object-contain rounded-xl sm:rounded-2xl transition-transform duration-300 group-hover:scale-[1.01]"
-                        />
+                          className="w-full h-auto max-h-[440px] object-contain rounded-xl sm:rounded-2xl transition-transform duration-300 group-hover:scale-[1.01]" width={1200} height={800} />
                         
                         {/* Hover Overlay Badge */}
                         <div className="absolute inset-0 bg-slate-900/10 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center pointer-events-none">
@@ -1105,8 +1103,7 @@ export default function CRMLandingClient() {
                     <img
                       src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg"
                       alt="Google Play"
-                      className="w-6 h-6"
-                    />
+                      className="w-6 h-6" width={24} height={24} />
                     <div className="flex flex-col items-start leading-none">
                       <span className="text-[10px] font-bold text-gray-500 uppercase tracking-wider">GET IT ON</span>
                       <span className="text-sm sm:text-base font-extrabold text-gray-900">Google Play</span>
@@ -1118,8 +1115,7 @@ export default function CRMLandingClient() {
                     <img
                       src="https://www.vectorlogo.zone/logos/apple/apple-icon.svg"
                       alt="App Store"
-                      className="w-6 h-6 object-contain"
-                    />
+                      className="w-6 h-6 object-contain" width={24} height={24} />
                     <div className="flex flex-col items-start leading-none">
                       <span className="text-[10px] font-bold text-gray-500 uppercase tracking-wider">Download on the</span>
                       <span className="text-sm sm:text-base font-extrabold text-gray-900">App Store</span>
@@ -1136,8 +1132,7 @@ export default function CRMLandingClient() {
                   <img
                     src="/products/crm/mockups/CRM-mobile-mockup.webp"
                     alt="Isarva CRM Mobile App"
-                    className="w-full h-auto drop-shadow-xl transition-transform duration-300 group-hover:scale-105 object-contain"
-                  />
+                    className="w-full h-auto drop-shadow-xl transition-transform duration-300 group-hover:scale-105 object-contain" width={1038} height={1336} />
                 </div>
               </div>
             </div>
@@ -1287,8 +1282,7 @@ export default function CRMLandingClient() {
             <img
               src={selectedImage}
               alt="Enlarged Preview"
-              className="w-full h-auto max-h-[85vh] object-contain rounded-2xl shadow-2xl"
-            />
+              className="w-full h-auto max-h-[85vh] object-contain rounded-2xl shadow-2xl" width={1200} height={800} />
             <button
               type="button"
               onClick={() => setSelectedImage(null)}

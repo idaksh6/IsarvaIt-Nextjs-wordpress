@@ -35,8 +35,7 @@ export default function TestimonialGrid({ testimonials }) {
                   <img
                     src={t.image}
                     alt={t.name}
-                    className="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105"
-                  />
+                    className="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" width={1200} height={800} />
                 )}
 
                 <div
@@ -96,8 +95,7 @@ export default function TestimonialGrid({ testimonials }) {
               <img
                 src={activeTestimonial.image}
                 className="w-full h-full object-cover"
-                alt={activeTestimonial.name}
-              />
+                alt={activeTestimonial.name} width={1200} height={800} />
               <div
                 className={`absolute inset-0 bg-gradient-to-t ${activeTestimonial.gradientColor} via-transparent opacity-60 pointer-events-none`}
               />
@@ -122,8 +120,7 @@ export default function TestimonialGrid({ testimonials }) {
                   <img
                     src={activeTestimonial.image}
                     className="w-full h-full object-cover"
-                    alt=""
-                  />
+                    alt="" width={1200} height={800} />
                 </div>
                 <div>
                   <h3 className="text-slate-900">

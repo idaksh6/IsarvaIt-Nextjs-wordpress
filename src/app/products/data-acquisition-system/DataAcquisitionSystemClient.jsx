@@ -125,8 +125,7 @@ export default function DataAcquisitionSystemClient() {
                   alt="Data Acquisition System with Display"
                   className="w-full h-full object-cover"
                   loading="eager"
-                  decoding="async"
-                />
+                  decoding="async" width={1600} height={893} />
               </div>
 
               <div className="mt-auto pt-5 sm:pt-6 w-full flex flex-col items-center gap-3">

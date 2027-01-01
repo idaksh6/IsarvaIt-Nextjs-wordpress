@@ -171,8 +171,7 @@ export default function RfidProductClient() {
                   alt="UHF RFID Reader System Unit Banner"
                   className="w-full h-[200px] sm:h-auto object-contain max-h-[200px] sm:max-h-[360px] lg:max-h-[400px] mx-auto rounded-xl"
                   loading="eager"
-                  decoding="async"
-                />
+                  decoding="async" width={1200} height={800} />
               </div>
 
               <div className="mt-auto pt-5 sm:pt-6 w-full flex flex-col items-center gap-3">
@@ -232,8 +231,7 @@ export default function RfidProductClient() {
                       src={item.image}
                       alt={item.title}
                       className="max-h-full max-w-full w-auto h-auto object-contain mx-auto rounded-xl"
-                      loading="lazy"
-                    />
+                      loading="lazy" width={1200} height={800} />
                   </div>
                 </div>
 
@@ -274,8 +272,7 @@ export default function RfidProductClient() {
               src={systemArchitecture.image}
               alt="RFID System Architecture Network Topology Diagram"
               className="w-full h-auto object-contain max-h-[550px] mx-auto rounded-xl"
-              loading="lazy"
-            />
+              loading="lazy" width={1200} height={800} />
             <p className="mt-6 text-center text-xs sm:text-sm text-slate-500 font-medium max-w-3xl mx-auto">
               {systemArchitecture.description}
             </p>
@@ -314,8 +311,7 @@ export default function RfidProductClient() {
                   src={benefitsData.image}
                   alt="UHF RFID Reader Robotic Arm Conveyor Integration"
                   className="w-full h-auto object-contain max-h-[420px] mx-auto rounded-xl"
-                  loading="lazy"
-                />
+                  loading="lazy" width={1200} height={800} />
               </div>
             </div>
           </div>
@@ -356,8 +352,7 @@ export default function RfidProductClient() {
                   src={rfidTagsData.image}
                   alt="Industrial RFID Tags Assortment Collection"
                   className="w-full h-full object-contain max-h-[480px] mx-auto rounded-xl"
-                  loading="lazy"
-                />
+                  loading="lazy" width={1200} height={800} />
               </div>
             </div>
           </div>
@@ -382,8 +377,7 @@ export default function RfidProductClient() {
                     src={sdk.logo}
                     alt={`${sdk.name} SDK Integration`}
                     className="max-h-full max-w-full object-contain grayscale group-hover:grayscale-0 transition-all duration-300"
-                    loading="lazy"
-                  />
+                    loading="lazy" width={160} height={60} />
                 </div>
                 <span className="text-xs font-bold text-slate-600 group-hover:text-blue-600 transition-colors">
                   {sdk.name}
@@ -444,8 +438,7 @@ export default function RfidProductClient() {
                   <img
                     src={info.image}
                     alt={info.title}
-                    className="max-h-full max-w-full object-contain"
-                  />
+                    className="max-h-full max-w-full object-contain" width={1200} height={800} />
                 </div>
                 <h3 className="text-lg font-bold text-slate-900 mb-2">{info.title}</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">{info.description}</p>

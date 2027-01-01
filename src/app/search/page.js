@@ -631,8 +631,7 @@ function SearchResults() {
                         <img
                           src={blog.featuredImage}
                           alt={blog.title}
-                          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
-                        />
+                          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" width={800} height={500} />
                         <div className="absolute top-4 left-4">
                           <span className="px-3 py-1 bg-orange-600 text-white text-xs font-bold capitalize rounded-full">
                             {blog.categoryName}

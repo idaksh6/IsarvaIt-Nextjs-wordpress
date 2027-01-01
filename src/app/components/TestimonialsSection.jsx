@@ -130,8 +130,7 @@ function TestimonialsSection() {
           src={item.photo}
           className="customer-card-bg"
           alt={item.name}
-          loading="lazy"
-        />
+          loading="lazy" width={400} height={500} />
 
         {/* Gradient Overlay */}
         <div className="customer-card-gradient" />
@@ -182,8 +181,7 @@ function TestimonialsSection() {
             <img
               src={item.logoImg}
               alt={item.company || item.name}
-              loading="lazy"
-            />
+              loading="lazy" width={120} height={40} />
           )}
         </div>
       </div>

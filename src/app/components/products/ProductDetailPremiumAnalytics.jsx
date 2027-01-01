@@ -342,8 +342,7 @@ export default function ProductDetailPremiumAnalytics({ product, relatedProducts
                         className={`absolute inset-0 w-full h-full object-contain object-center p-1.5 transition-opacity duration-1000 cursor-zoom-in ${idx === heroIdx ? "opacity-100 z-10" : "opacity-0 z-0"}`}
                         src={slide.src}
                         alt={slide.label}
-                        onClick={() => setLightboxImg(slide.src)}
-                      />
+                        onClick={() => setLightboxImg(slide.src)} width={1200} height={800} />
                     ))}
                   </div>
                   {/* Viewport Bar */}
@@ -502,8 +501,7 @@ export default function ProductDetailPremiumAnalytics({ product, relatedProducts
                 <img
                   src={MODULES[activeMod].image}
                   alt={MODULES[activeMod].name}
-                  className={`w-full h-auto block rounded-lg transition-all duration-300 ${isSwitching ? "opacity-0 scale-[0.99]" : "opacity-100 scale-100"}`}
-                />
+                  className={`w-full h-auto block rounded-lg transition-all duration-300 ${isSwitching ? "opacity-0 scale-[0.99]" : "opacity-100 scale-100"}`} width={1200} height={800} />
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors flex items-center justify-center pointer-events-none">
                   <span className="opacity-0 group-hover:opacity-100 bg-white/95 backdrop-blur shadow-md text-slate-800 font-bold px-4 py-2 rounded-xl text-xs flex items-center gap-1.5 transition-all duration-300">
                     🔍 Click to zoom
@@ -796,7 +794,7 @@ export default function ProductDetailPremiumAnalytics({ product, relatedProducts
                             "radial-gradient(circle, #334155 0%, transparent 70%)"
                 }}
               ></div>
-              <img src="/products/isarva-analytics/dashboard-live.png" alt="Dashboard with selected accent colour" className="w-full h-auto block relative z-10" />
+              <img src="/products/isarva-analytics/dashboard-live.png" alt="Dashboard with selected accent colour" className="w-full h-auto block relative z-10" width={1600} height={914} />
             </div>
 
             <p className="text-[14.7px] font-semibold text-[#64748b] mt-4 max-w-xl text-center leading-relaxed transition-all duration-300">{ACCENT_CAPTIONS[activeAccent]}</p>
@@ -1087,8 +1085,7 @@ export default function ProductDetailPremiumAnalytics({ product, relatedProducts
           <img
             src={lightboxImg}
             alt="Enlarged screenshot"
-            className="max-w-full max-h-[85vh] object-contain rounded-xl shadow-2xl border border-white/10 animate-[zoomIn_0.3s_ease]"
-          />
+            className="max-w-full max-h-[85vh] object-contain rounded-xl shadow-2xl border border-white/10 animate-[zoomIn_0.3s_ease]" width={1200} height={800} />
         </div>
       )}
 

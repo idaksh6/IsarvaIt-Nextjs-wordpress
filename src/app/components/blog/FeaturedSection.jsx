@@ -17,8 +17,7 @@ export default function FeaturedSection({ posts }) {
               <img 
                 src={mainPost.featuredImage} 
                 alt={mainPost.title}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-              />
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" width={800} height={500} />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
               <div className="absolute bottom-8 left-8 right-8">
                 <span className="px-4 py-1.5 bg-emerald-500 text-white rounded-full text-xs font-bold capitalize tracking-widest mb-4 flex w-fit lg:mx-0 mx-auto lg:justify-start justify-center items-center gap-2">
@@ -48,8 +47,7 @@ export default function FeaturedSection({ posts }) {
                 <img 
                   src={post.featuredImage} 
                   alt={post.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                />
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" width={800} height={500} />
               </div>
               <div className="col-span-8">
                 <span className="text-emerald-600 text-xs font-black capitalize tracking-widest mb-2 block">

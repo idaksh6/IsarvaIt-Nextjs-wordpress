@@ -55,8 +55,7 @@ const WhiteLabelTechStack = () => {
                   onError={(e) => {
                     // Fallback for Next.js icon if SVG not found
                     if (tech.name === "Next.js") (e.target as any).src = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg";
-                  }}
-                />
+                  }} width={48} height={48} />
               </div>
               <span className="text-[10px] font-black text-slate-400 capitalize tracking-widest group-hover:text-blue-600 transition-colors">
                 {tech.name}

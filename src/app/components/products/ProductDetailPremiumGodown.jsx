@@ -490,14 +490,12 @@ export default function ProductDetailPremiumGodown({ product, relatedProducts, a
               <img
                 src="/products/godown/godown_infographic_desktop.webp"
                 alt="Godown Management System Desktop Infographics"
-                className="hidden md:block w-full h-auto rounded-[1.4rem]"
-              />
+                className="hidden md:block w-full h-auto rounded-[1.4rem]" width={1536} height={1024} />
               {/* Mobile Infographic */}
               <img
                 src="/products/godown/godown_infographic_mobile.webp"
                 alt="Godown Management System Mobile Infographics"
-                className="block md:hidden w-full h-auto rounded-[1.4rem]"
-              />
+                className="block md:hidden w-full h-auto rounded-[1.4rem]" width={1024} height={1536} />
             </div>
           </div>
         </section>
@@ -530,8 +528,7 @@ export default function ProductDetailPremiumGodown({ product, relatedProducts, a
                   <img
                     src="/products/godown/Dashboard.jpg"
                     alt="Warehouse Analytics Dashboard Screen"
-                    className="w-full h-auto rounded-2xl"
-                  />
+                    className="w-full h-auto rounded-2xl" width={1600} height={1049} />
                   <div className="absolute top-4 right-4 bg-slate-900/70 backdrop-blur-md text-white p-2.5 rounded-full shadow-md transition-opacity duration-300 pointer-events-none z-20 flex items-center justify-center opacity-85 md:opacity-0 group-hover:opacity-100">
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2.5">
                       <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
@@ -678,8 +675,7 @@ export default function ProductDetailPremiumGodown({ product, relatedProducts, a
                   <img
                     src="/products/godown/User-Management.jpg"
                     alt="User Roles and Client Management Screen"
-                    className="w-full h-auto rounded-2xl"
-                  />
+                    className="w-full h-auto rounded-2xl" width={1600} height={1049} />
                   <div className="absolute top-4 right-4 bg-slate-900/70 backdrop-blur-md text-white p-2.5 rounded-full shadow-md transition-opacity duration-300 pointer-events-none z-20 flex items-center justify-center opacity-85 md:opacity-0 group-hover:opacity-100">
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2.5">
                       <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
@@ -704,8 +700,7 @@ export default function ProductDetailPremiumGodown({ product, relatedProducts, a
                   <img
                     src="/products/godown/Manage-products-units.jpg"
                     alt="Product and Unit Setup Screen"
-                    className="w-full h-auto rounded-2xl"
-                  />
+                    className="w-full h-auto rounded-2xl" width={1600} height={1049} />
                   <div className="absolute top-4 right-4 bg-slate-900/70 backdrop-blur-md text-white p-2.5 rounded-full shadow-md transition-opacity duration-300 pointer-events-none z-20 flex items-center justify-center opacity-85 md:opacity-0 group-hover:opacity-100">
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2.5">
                       <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
@@ -1681,8 +1676,7 @@ export default function ProductDetailPremiumGodown({ product, relatedProducts, a
                   <img
                     src={lightboxData.images[lightboxData.currentIndex]}
                     alt="Enlarged Godown System Screenshot"
-                    className="w-full h-auto max-h-[82vh] object-contain rounded-2xl"
-                  />
+                    className="w-full h-auto max-h-[82vh] object-contain rounded-2xl" width={1200} height={800} />
                   <button
                     onClick={() => setLightboxData(null)}
                     className="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-900/80 hover:bg-slate-900 text-white flex items-center justify-center font-bold text-sm shadow-md transition-colors"

@@ -150,8 +150,7 @@ export default function WordPressDevelopmentPremium({ service, servicesData }) {
                   <img
                     src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80"
                     alt="WordPress Interface flex laptop"
-                    className="w-full h-full object-cover"
-                  />
+                    className="w-full h-full object-cover" width={96} height={96} />
                   <div className="absolute inset-0 bg-gradient-to-t from-blue-900/30 to-transparent mix-blend-overlay" />
                 </div>
                 {/* Secondary Image Overlapping */}
@@ -159,8 +158,7 @@ export default function WordPressDevelopmentPremium({ service, servicesData }) {
                   <img
                     src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80"
                     alt="WordPress Code and Design"
-                    className="w-full h-full object-cover"
-                  />
+                    className="w-full h-full object-cover" width={96} height={96} />
                 </div>
                 {/* Floating Badge */}
                 <div className="absolute top-[20%] lg:top-32 -left-2 lg:-left-10 glass-panel px-4 lg:px-6 py-3 lg:py-4 rounded-2xl z-30 shadow-xl flex items-center gap-3 lg:gap-4 scale-90 lg:scale-100 origin-left">
@@ -207,8 +205,7 @@ export default function WordPressDevelopmentPremium({ service, servicesData }) {
                 <img
                   src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=1000&q=80"
                   alt="Custom WordPress Theme Design"
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" width={96} height={96} />
                 <div className="absolute inset-0 bg-gradient-to-r from-blue-900/60 to-transparent" />
                 <div className="absolute bottom-8 left-8 text-white">
                   <div className="bg-sky-500/90 backdrop-blur-sm px-3 py-1 rounded text-xs font-bold capitalize tracking-wider mb-2 inline-block">
@@ -294,8 +291,7 @@ export default function WordPressDevelopmentPremium({ service, servicesData }) {
                 <img
                   src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1000&q=80"
                   alt="WooCommerce Development"
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" width={96} height={96} />
                 <div className="absolute inset-0 bg-gradient-to-t from-gray-900/60 to-transparent" />
                 <div className="absolute bottom-8 right-8 bg-white text-gray-900 font-bold px-6 py-3 rounded-full shadow-lg flex items-center gap-2 transform group-hover:-translate-y-2 transition-transform">
                   Secure Checkout <span className="text-green-500">🔒</span>
@@ -309,8 +305,7 @@ export default function WordPressDevelopmentPremium({ service, servicesData }) {
                 <img
                   src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=80"
                   alt="WordPress Speed Optimization"
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" width={96} height={96} />
                 <div className="absolute inset-0 bg-sky-900/20 mix-blend-multiply" />
               </div>
               <div className="order-1 lg:order-2 text-center lg:text-left">
@@ -436,8 +431,7 @@ export default function WordPressDevelopmentPremium({ service, servicesData }) {
               <img
                 src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=80"
                 alt="WordPress Development Team"
-                className="w-full h-full object-cover"
-              />
+                className="w-full h-full object-cover" width={96} height={96} />
               <div className="absolute inset-0 bg-gradient-to-r from-blue-900/90 via-blue-900/70 to-blue-900/30 flex items-center text-center lg:text-left">
                 <div className="px-10 lg:px-20 max-w-2xl w-full mx-auto lg:mx-0">
                   <span className="text-sky-300 font-bold capitalize tracking-widest text-sm mb-4 block">

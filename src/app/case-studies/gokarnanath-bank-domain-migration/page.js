@@ -32,6 +32,8 @@ export default function GokarnanathBankCaseStudyPage() {
     description: "How Isarva moved Gokarnanath Bank from a .com domain to .bank.in in line with RBI and IDRBT guidelines. Read the steps and the outcome.",
     url: "/case-studies/gokarnanath-bank-domain-migration",
     image: "/isarva-og.jpg",
+    datePublished: "2026-08-11",
+    dateModified: "2026-12-24",
   });
   const breadcrumbSchema = generateBreadcrumbListSchema([
     { name: "Home", url: "/" },
