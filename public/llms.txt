@@ -52,6 +52,7 @@
 - [POSH Compliance Software](https://www.isarvait.com/product/posh-compliance-software): POSH Act 2013 compliance platform with IC setup, confidential intake, inquiry workflow, and annual reporting.
 - [Mobile App Development](https://www.isarvait.com/product/mobile-app-development): iOS and Android apps built with React Native and Expo.
 - [LMS Software](https://www.isarvait.com/product/lms-software): Learning management system for schools and colleges covering courses, assignments, grades, and announcements.
+- [Asset Management Software](https://www.isarvait.com/product/asset-management-software): Track, assign, maintain, and report on every asset — ITAM, SAM, EAM, Finance, and Procurement in one platform.
 - [WhatsApp CRM Software](https://www.isarvait.com/product/whatsapp-crm-software): Self-hosted WhatsApp CRM with shared inbox, visual automations, broadcasts, and real-time analytics.
 
 ## Industrial IoT & Hardware Products
