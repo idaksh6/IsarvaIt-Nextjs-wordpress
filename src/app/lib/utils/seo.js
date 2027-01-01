@@ -123,7 +123,7 @@ export function generateMetadata({
     icons: {
       icon: "/Favicon.png",
       shortcut: "/Favicon.png",
-      apple: "/Favicon.png",
+      apple: "/apple-touch-icon.png",
     },
   };
 }
