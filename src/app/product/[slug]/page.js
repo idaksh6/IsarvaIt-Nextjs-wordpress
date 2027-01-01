@@ -3,6 +3,7 @@ import { getProductBySlug, getAllProductSlugs, productsData } from "../../lib/da
 import ProductDetailClient from "./ProductDetailClient";
 import JsonLd from "../../components/JsonLd";
 import LocalSupportSection from "../../components/LocalSupportSection";
+import { ASSETFLOW_FAQS } from "../../lib/data/assetflow-faqs";
 import MobileAppDevelopment from "./MobileAppDevelopment";
 import WhatsAppCRMSoftware from "./WhatsAppCRMSoftware";
 import IsarvaFaceAttendance from "./IsarvaFaceAttendance";
@@ -91,10 +92,23 @@ export default async function ProductDetailPage({ params }) {
     .sort(() => 0.5 - Math.random())
     .slice(0, 3);
 
+  const faqSchema =
+    slug === "asset-management-software"
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: ASSETFLOW_FAQS.map((f) => ({
+            "@type": "Question",
+            name: f.question,
+            acceptedAnswer: { "@type": "Answer", text: f.answer },
+          })),
+        }
+      : null;
 
   return (
     <>
       {jsonLd}
+      <JsonLd data={faqSchema} />
       <ProductDetailClient 
         product={product} 
         relatedProducts={relatedProducts}

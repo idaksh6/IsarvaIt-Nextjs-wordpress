@@ -82,6 +82,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: "/product/asset-management-staging",
+        destination: "/product/asset-management-software",
+        permanent: true,
+      },
+      {
         source: "/blog",
         destination: "https://blog.isarvait.com/",
         permanent: true,

@@ -931,8 +931,11 @@ export const productsData = [
     bgGradient: "from-emerald-50 via-teal-50 to-white",
   },
   {
-    slug: "asset-management-staging",
-    title: "AssetFlow",
+    slug: "asset-management-software",
+    title: "Asset Management Software",
+    seoTitle: "Asset Management Software for IT & Equipment",
+    metaDescription: "Track, audit and maintain IT, equipment and facility assets: asset register, barcode labels, check-out/in, audits and depreciation. Book a demo.",
+    keywords: ["asset management software", "IT asset management", "ITAM software", "software license management", "fixed asset register", "asset tracking software", "barcode asset tracking", "asset audit software"],
     ogImage: "/products/assetflow/hero-assetflow.jpg",
     category: "Asset Management",
     icon: "🏷️",
@@ -940,7 +943,7 @@ export const productsData = [
     shortDescription:
       "Track, assign, maintain, and report on every asset — ITAM, SAM, EAM, Finance, and Procurement in one platform.",
     description:
-      "AssetFlow by Isarva Infotech is a unified asset management platform that gives your organization complete visibility and control over every physical and digital asset. From the first register entry to disposal and audit — clear tools your teams already understand.",
+      "Isarva Infotech’s asset management software is a unified platform that gives your organization complete visibility and control over every physical and digital asset. From the first register entry to disposal and audit — clear tools your teams already understand.",
     features: [
       "Asset Register & Barcode Labels",
       "Check-out & Check-in Workflows",

@@ -1,0 +1,9 @@
+// FAQs for the asset management product page. Shared by the page UI and the FAQPage JSON-LD schema.
+export const ASSETFLOW_FAQS = [
+  { question: "What types of assets can the platform manage?", answer: "The platform manages IT equipment (laptops, servers, peripherals), furniture, vehicles, machinery, tools, and software licenses — all from a single unified register with custom categories.", icon: "🏷️" },
+  { question: "How does the check-out and check-in workflow work?", answer: "An asset manager checks out an asset to a custodian with an optional due date. When returned, condition notes (Good, Fair, Damaged) are recorded. The asset can also be sent directly to maintenance from the return screen.", icon: "🔄" },
+  { question: "Can employees request assets themselves?", answer: "Yes. Employees submit New asset, Replacement, or Return requests through the self-service portal. Requests flow into the Approval queue where managers approve or reject — fulfilled and tracked end-to-end.", icon: "✅" },
+  { question: "How does depreciation work in the Finance module?", answer: "The platform uses straight-line depreciation. You set the purchase cost, useful life, and residual value — the platform calculates monthly depreciation and current book value automatically. Export GL-ready data anytime.", icon: "💰" },
+  { question: "Can I run physical audits across multiple locations?", answer: "Yes. Create audit sessions per location, scan barcodes or search assets, and mark each as Found, Not Found, or Misplaced. The platform generates a full audit reconciliation report at the end.", icon: "🗂️" },
+  { question: "What roles are available and how is access controlled?", answer: "Six roles are built in: Administrator, Asset Manager, Manager, Technician, Employee, and Finance/Auditor. Each role sees only the screens and data relevant to their responsibilities — configured from the admin panel.", icon: "🔐" },
+];

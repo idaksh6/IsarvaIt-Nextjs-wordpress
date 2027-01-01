@@ -89,7 +89,7 @@ export default function ProductDetailClient({ product, relatedProducts, allProdu
   }
 
   // Use Premium View for AssetFlow (Asset Management Staging)
-  if (product.slug === 'asset-management-staging') {
+  if (product.slug === 'asset-management-software') {
     return (
       <ProductDetailPremiumAssetFlow
         product={product}
