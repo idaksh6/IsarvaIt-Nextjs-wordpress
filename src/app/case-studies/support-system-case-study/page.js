@@ -32,6 +32,8 @@ export default function SupportSystemCaseStudyPage() {
     description: "How Isarva Support System helped a web design company replace manual tracking with a structured, data-driven project and ticket workflow.",
     url: "/case-studies/support-system-case-study",
     image: "/isarva-og.jpg",
+    datePublished: "2026-05-13",
+    dateModified: "2026-12-24",
   });
   const breadcrumbSchema = generateBreadcrumbListSchema([
     { name: "Home", url: "/" },

@@ -32,6 +32,8 @@ export default function BethLivingCaseStudyPage() {
     description: "How a UI/UX redesign and performance work by Isarva helped Beth Living achieve a 49% increase in leads. Read the challenge and approach.",
     url: "/case-studies/beth-living-case-study",
     image: "/isarva-og.jpg",
+    datePublished: "2026-05-13",
+    dateModified: "2026-12-24",
   });
   const breadcrumbSchema = generateBreadcrumbListSchema([
     { name: "Home", url: "/" },

@@ -12,10 +12,11 @@ import CtaSection from "./components/CtaSection";
 import { getHomePageData, getAllHomePageSections } from "./lib/services/home-page-service";
 import { getBlogPosts } from "./lib/services/blog-service";
 import { fetchPosts } from "./lib/api/wordpress-api";
-import { generateMetadata as generateSEOMetadata, generateOrganizationSchema } from "./lib/utils/seo";
+import { generateMetadata as generateSEOMetadata, generateWebSiteSchema } from "./lib/utils/seo";
 import {
   generateEnhancedOrganizationSchema,
 } from "./lib/utils/ai-seo-schema";
+import JsonLd from "./components/JsonLd";
 
 const _homeMeta = generateSEOMetadata({
   title: "Web & Software Development Company in Mangalore",
@@ -142,16 +143,15 @@ export default async function HomePage() {
   const servicesData = sections.services;
   const techStackData = sections.techStack;
 
-  // Generate clean, policy-compliant Organization schema
+  // Generate clean, policy-compliant Organization & WebSite schema
   const enhancedOrgSchema = generateEnhancedOrganizationSchema();
+  const webSiteSchema = generateWebSiteSchema();
 
   return (
     <div className="relative min-h-screen">
       {/* JSON-LD Schema */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(enhancedOrgSchema) }}
-      />
+      <JsonLd data={enhancedOrgSchema} />
+      <JsonLd data={webSiteSchema} />
       <div className="relative">
         <HeroSection data={heroData} />
         <ProductsSection />
