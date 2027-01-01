@@ -49,7 +49,6 @@ export default function RootLayout({ children }) {
     <html lang="en" suppressHydrationWarning>
       <head>
         <meta name="hmw-verify" content="d5d1f00de924e93d10edbe3c011c18d5" />
-        <meta name="business-profile-verification" content="YyC18myvSRaWKXyECRsXo4G7t8ycWhCylJQ-T-4iu6A" />
         {/* Google tag (gtag.js) */}
         <Script
           async
