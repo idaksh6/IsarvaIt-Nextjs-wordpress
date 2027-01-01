@@ -183,7 +183,7 @@ export default function Header() {
         {/* Logo */}
         <Link href="/" className="flex items-center">
           <div className="relative h-[64px] w-[165px]"> {/* Added sizes for Next.js Image optimization */}
-            <Image src="/isarva New Logo.png" alt="Isarva Logo" fill sizes="165px" className="object-contain drop-shadow-sm" priority />
+            <Image src="/isarva New Logo.png" unoptimized alt="Isarva Logo" fill sizes="165px" className="object-contain drop-shadow-sm" priority />
           </div>
         </Link>
 

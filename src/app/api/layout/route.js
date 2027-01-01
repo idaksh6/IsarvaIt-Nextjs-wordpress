@@ -129,8 +129,7 @@ function buildHeader() {
       <div class="relative h-[64px] w-[165px]">
         <img alt="Isarva Logo" decoding="async" class="object-contain drop-shadow-sm"
              style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:contain"
-             src="${SITE_URL}/_next/image?url=%2Fisarva%20New%20Logo.png&w=384&q=75"
-             srcset="${SITE_URL}/_next/image?url=%2Fisarva%20New%20Logo.png&w=128&q=75 128w, ${SITE_URL}/_next/image?url=%2Fisarva%20New%20Logo.png&w=256&q=75 256w, ${SITE_URL}/_next/image?url=%2Fisarva%20New%20Logo.png&w=384&q=75 384w"
+             src="${SITE_URL}/isarva%20New%20Logo.png"
              width="165" height="64">
       </div>
     </a>
