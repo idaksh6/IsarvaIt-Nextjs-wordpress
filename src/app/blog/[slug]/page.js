@@ -99,8 +99,7 @@ export default async function BlogPostPage({ params }) {
           <img
             src={post.featuredImage}
             alt={post.title}
-            className="w-full h-auto"
-          />
+            className="w-full h-auto" width={800} height={500} />
         </div>
 
         {/* Post Content */}
@@ -135,8 +134,7 @@ export default async function BlogPostPage({ params }) {
                     <img
                       src={relatedPost.featuredImage}
                       alt={relatedPost.title}
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
-                    />
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" width={800} height={500} />
                     <div className="absolute top-4 left-4">
                       <span className="px-3 py-1 bg-emerald-600 text-white text-xs font-bold capitalize tracking-wider rounded-full">
                         {relatedPost.categoryName}

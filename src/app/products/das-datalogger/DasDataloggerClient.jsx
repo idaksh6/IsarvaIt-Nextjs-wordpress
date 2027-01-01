@@ -116,8 +116,7 @@ export default function DasDataloggerClient() {
                   alt="DAS Datalogger Device"
                   className="w-full h-auto max-h-[260px] sm:max-h-[300px] object-contain rounded-2xl"
                   loading="eager"
-                  decoding="async"
-                />
+                  decoding="async" width={680} height={663} />
               </div>
 
               <div className="w-full flex flex-col items-center gap-2 mt-6 sm:mt-8">

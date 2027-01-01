@@ -220,8 +220,7 @@ function ModuleExplorer({ onDemo }) {
                 alt={activeModule.title}
                 className="w-full h-auto block animate-[fadeIn_0.5s_ease-out]"
                 style={{ maxHeight: 220, objectFit: "cover", objectPosition: "top left" }}
-                loading="lazy"
-              />
+                loading="lazy" width={1200} height={800} />
               {/* Prev / Next arrows */}
               <button
                 onClick={() => { setActiveIdx(p => (p === 0 ? LMS_MODULES.length - 1 : p - 1)); resetTimer(); }}
@@ -340,8 +339,7 @@ function ModuleExplorer({ onDemo }) {
                 alt={activeModule.title}
                 className="w-full h-auto block animate-[fadeIn_0.5s_ease-out]"
                 style={{ maxHeight: 380, objectFit: "cover", objectPosition: "top left" }}
-                loading="lazy"
-              />
+                loading="lazy" width={1200} height={800} />
             </div>
 
             {/* Meta */}
@@ -442,7 +440,7 @@ function CloudSection() {
                   lms.isarvait.com — Submissions
                 </span>
               </div>
-              <img src={`${SS}Submissions.png`} alt="Cloud and file submissions" className="w-full h-auto block" loading="lazy" />
+              <img src={`${SS}Submissions.png`} alt="Cloud and file submissions" className="w-full h-auto block" loading="lazy" width={1200} height={800} />
             </div>
           </div>
         </div>
@@ -515,7 +513,7 @@ function RolesSection() {
             </div>
             <div className="bg-slate-50 border-t lg:border-t-0 lg:border-l border-slate-200 p-6">
               <img src={`${SS}${role.screenshot}`} alt={role.title} className="w-full h-auto rounded-2xl block shadow-md"
-                style={{ maxHeight: 400, objectFit: "cover", objectPosition: "top left" }} loading="lazy" />
+                style={{ maxHeight: 400, objectFit: "cover", objectPosition: "top left" }} loading="lazy" width={1200} height={800} />
             </div>
           </div>
         </div>
@@ -567,7 +565,7 @@ function GallerySection({ activeModalIdx, setActiveModalIdx }) {
                 className="flex-shrink-0 w-[280px] mr-5 rounded-[18px] overflow-hidden bg-white border border-white/10 shadow-xl transition-all duration-350 hover:scale-[1.04] hover:-translate-y-1.5 hover:border-green-400/50 hover:shadow-green-500/10 cursor-pointer"
               >
                 <img src={`${SS}${g.file}`} alt={g.label} loading="lazy"
-                  className="w-full aspect-video object-cover object-top border-b border-slate-100" />
+                  className="w-full aspect-video object-cover object-top border-b border-slate-100" width={1200} height={800} />
                 <figcaption className="px-3.5 py-3 text-[13px] font-semibold bg-white text-slate-800 flex items-center justify-between">
                   <span>{g.label}</span>
                   <span className="text-[10px] text-slate-400 font-bold">🔍 Zoom</span>
@@ -626,8 +624,7 @@ function GallerySection({ activeModalIdx, setActiveModalIdx }) {
                 <img 
                   src={`${SS}${LMS_GALLERY[activeModalIdx].file}`} 
                   alt={LMS_GALLERY[activeModalIdx].label}
-                  className="max-h-[60vh] md:max-h-[70vh] w-auto max-w-full rounded-lg object-contain shadow-md"
-                />
+                  className="max-h-[60vh] md:max-h-[70vh] w-auto max-w-full rounded-lg object-contain shadow-md" width={1200} height={800} />
               </div>
 
               {/* Next Button */}
@@ -697,7 +694,7 @@ function ThemesSection() {
                 lms.isarvait.com/settings
               </span>
             </div>
-            <img src={`${SS}Settings.png`} alt="Theme settings" className="w-full h-auto block" loading="lazy" />
+            <img src={`${SS}Settings.png`} alt="Theme settings" className="w-full h-auto block" loading="lazy" width={1200} height={800} />
           </div>
         </div>
       </div>
@@ -1056,8 +1053,7 @@ export default function ProductDetailPremiumLMS({ product, relatedProducts, allP
                     alt="ISARVA LMS Dashboard"
                     className="w-full h-auto block cursor-zoom-in"
                     loading="eager"
-                    onClick={() => setActiveModalIdx(0)}
-                  />
+                    onClick={() => setActiveModalIdx(0)} width={1200} height={800} />
                 </div>
               </div>
             </div>

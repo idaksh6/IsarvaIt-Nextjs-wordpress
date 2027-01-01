@@ -56,8 +56,7 @@ function CtaSection() {
               <img
                 src="/images/cta-laptop-dashboard.jpg"
                 alt="ISARVA Enterprise Analytics Dashboard"
-                className="h-full w-full object-cover object-right"
-              />
+                className="h-full w-full object-cover object-right" width={1376} height={768} />
             </div>
 
             {/* Center Content Container: Real HTML Text, Headings, Features, Button */}

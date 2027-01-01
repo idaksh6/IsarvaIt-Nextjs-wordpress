@@ -516,8 +516,7 @@ export default function TrainingProgramsPremium() {
                   <img
                     src="/Services/Training/Banner-img.jpg"
                     alt="Training Programs at iSARVA Infotech"
-                    className="w-full h-[480px] lg:h-[520px] object-cover"
-                  />
+                    className="w-full h-[480px] lg:h-[520px] object-cover" width={1000} height={1050} />
                   <div className="absolute inset-0 bg-gradient-to-t from-indigo-900/10 via-transparent to-transparent" />
                   <div className="absolute bottom-6 left-6 tp-float-badge rounded-2xl px-5 py-3">
                     <div className="flex items-center gap-3">
@@ -560,8 +559,7 @@ export default function TrainingProgramsPremium() {
                   <img
                     src="/Services/Training/training_courses_grid.webp"
                     alt="Training Courses at iSARVA"
-                    className="w-full object-cover rounded-3xl"
-                  />
+                    className="w-full object-cover rounded-3xl" width={1024} height={1024} />
                 </div>
               </div>
 
@@ -702,8 +700,7 @@ export default function TrainingProgramsPremium() {
               <img
                 src="/Services/Training/training_mentors_team_indian.png"
                 alt="iSARVA Training Mentors and Experts"
-                className="w-full h-[480px] object-cover"
-              />
+                className="w-full h-[480px] object-cover" width={1024} height={1024} />
               <div className="absolute inset-0 bg-gradient-to-r from-indigo-900/85 via-indigo-800/70 to-indigo-800/50 flex items-center lg:text-left text-center">
                 <div className="px-10 lg:px-16 max-w-xl tp-mobile-px">
                   <p className="text-indigo-300 text-sm font-bold capitalize tracking-widest mb-3">
@@ -753,8 +750,7 @@ export default function TrainingProgramsPremium() {
                 <img
                   src="/Services/Training/training_benefits_banner_indian.webp"
                   alt="Training Benefits at iSARVA"
-                  className="w-full h-72 lg:h-80 object-cover"
-                />
+                  className="w-full h-72 lg:h-80 object-cover" width={1024} height={1024} />
                 <div className="absolute inset-0 bg-gradient-to-r from-indigo-800/70 via-indigo-700/50 to-indigo-600/40 flex items-center">
                   <div className="px-8 w-full text-center lg:text-left">
                     <p className="text-indigo-200 text-xs font-bold uppercase tracking-widest mb-2">Career-First Approach</p>

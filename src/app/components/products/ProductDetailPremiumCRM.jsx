@@ -237,8 +237,7 @@ export default function ProductDetailPremiumCRM({
               <img
                 src="/products/crm/CRM-dashboard-v3.png"
                 alt="CRM Dashboard"
-                className="w-full object-contain lg:h-[570px] h-full shadow-2xl"
-              />
+                className="w-full object-contain lg:h-[570px] h-full shadow-2xl" width={1007} height={562} />
             </div>
           </div>
         </motion.div>
@@ -255,8 +254,7 @@ export default function ProductDetailPremiumCRM({
             <img
               src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg"
               alt="Google Play"
-              className="w-8 h-8"
-            />
+              className="w-8 h-8" width={32} height={32} />
             <div className="flex flex-col items-start leading-none">
               <span className="text-[10px] font-bold text-gray-600 capitalize">GET IT ON</span>
               <span className="text-xl font-bold text-black">Google Play</span>
@@ -268,8 +266,7 @@ export default function ProductDetailPremiumCRM({
             <img
               src="https://www.vectorlogo.zone/logos/apple/apple-icon.svg"
               alt="App Store"
-              className="w-7 h-7 object-contain"
-            />
+              className="w-7 h-7 object-contain" width={28} height={28} />
             <div className="flex flex-col items-start leading-none">
               <span className="text-[10px] font-bold text-gray-600 capitalize">Download on the</span>
               <span className="text-xl font-bold text-black">App Store</span>
@@ -291,8 +288,7 @@ export default function ProductDetailPremiumCRM({
                 <img
                   src="/products/crm/mockups/sync_overview.png"
                   alt="CRM Sync Overview Mockup"
-                  className="w-full h-auto max-h-[350px] lg:max-h-[500px] object-contain drop-shadow-2xl rounded-2xl transition-transform duration-500 group-hover:scale-[1.02]"
-                />
+                  className="w-full h-auto max-h-[350px] lg:max-h-[500px] object-contain drop-shadow-2xl rounded-2xl transition-transform duration-500 group-hover:scale-[1.02]" width={1024} height={774} />
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/5 rounded-2xl">
                   <div className="bg-white/90 p-2 rounded-full shadow-lg">
                     <svg className="w-6 h-6 text-sky-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -503,8 +499,7 @@ export default function ProductDetailPremiumCRM({
                     <img
                       src="/products/crm/mockups/CRM-mobile-mockup.webp"
                       alt="Isarva CRM Mobile App"
-                      className="h-auto w-full scale-105 object-contain drop-shadow-2xl"
-                    />
+                      className="h-auto w-full scale-105 object-contain drop-shadow-2xl" width={1038} height={1336} />
                   </motion.div>
                 </div>
 
@@ -792,8 +787,7 @@ export default function ProductDetailPremiumCRM({
               <img
                 src={selectedImage}
                 alt="Product Preview"
-                className="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl"
-              />
+                className="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl" width={1200} height={800} />
               <button
                 onClick={() => setSelectedImage(null)}
                 className="absolute -top-12 right-0 lg:-right-12 text-white hover:text-sky-400 transition-colors"
@@ -1060,8 +1054,7 @@ function CRMFeatureSection() {
                   <img
                     src={activeFeature.image}
                     alt={activeFeature.label}
-                    className="w-full h-full object-contain bg-white"
-                  />
+                    className="w-full h-full object-contain bg-white" width={1200} height={800} />
                 </motion.div>
               </AnimatePresence>
             </div>
@@ -1147,8 +1140,7 @@ function CRMFeatureSection() {
                 <img
                   src={activeFeature.image}
                   alt={activeFeature.label}
-                  className="w-full h-auto object-contain"
-                />
+                  className="w-full h-auto object-contain" width={1200} height={800} />
               </motion.div>
             </AnimatePresence>
           </div>
@@ -1227,8 +1219,7 @@ function CRMFeatureSection() {
                           <img
                             src={feature.image}
                             alt={feature.label}
-                            className="w-full h-auto object-contain"
-                          />
+                            className="w-full h-auto object-contain" width={1200} height={800} />
                         </div>
                         <p className="text-sm text-gray-600 leading-relaxed">
                           {feature.desc}
@@ -1485,8 +1476,7 @@ function CRMTabSection({ setSelectedImage }) {
                       <img
                         src={currentTab.image}
                         alt={currentTab.title}
-                        className="w-full h-auto max-h-[440px] object-contain drop-shadow-xl rounded-2xl"
-                      />
+                        className="w-full h-auto max-h-[440px] object-contain drop-shadow-xl rounded-2xl" width={1200} height={800} />
                       {currentTab.id === "mobile" && (
                         <>
                           {/* Desktop Floating Features (Left) */}

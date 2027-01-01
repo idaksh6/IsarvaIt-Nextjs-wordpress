@@ -221,8 +221,7 @@ export default function BiometricProductClient() {
                   alt="Biometric Authentication System Unit"
                   className="w-full h-full object-cover"
                   loading="eager"
-                  decoding="async"
-                />
+                  decoding="async" width={512} height={512} />
               </div>
 
               <div className="mt-auto pt-5 sm:pt-6 w-full flex flex-col items-center gap-3">

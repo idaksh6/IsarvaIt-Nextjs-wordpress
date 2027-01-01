@@ -92,8 +92,7 @@ function ClientsSection({ data }) {
                     src={brand.icon}
                     alt={brand.name}
                     loading="eager"
-                    className="w-full h-full object-contain filter group-hover:scale-110 transition-transform duration-300"
-                  />
+                    className="w-full h-full object-contain filter group-hover:scale-110 transition-transform duration-300" width={44} height={44} />
                 </div>
 
                 {/* Brand Name Label - Larger and bolder */}

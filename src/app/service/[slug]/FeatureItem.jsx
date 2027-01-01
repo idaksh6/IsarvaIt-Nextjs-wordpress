@@ -103,7 +103,7 @@ export default function FeatureItem({ feature, index, isEven, centered = false }
         {/* Icon Container */}
         <div className={`w-16 h-16 shrink-0 rounded-xl bg-gradient-to-br from-emerald-50 to-teal-50 border-2 border-emerald-100 flex items-center justify-center mb-6 transition-all duration-300 ${centered ? "mx-auto" : "mx-auto md:mx-0"}`}>
           {typeof feature === 'object' && feature.icon ? (
-            <img src={feature.icon} alt={feature.title || "Feature Icon"} className="w-8 h-8 object-contain" />
+            <img src={feature.icon} alt={feature.title || "Feature Icon"} className="w-8 h-8 object-contain" width={32} height={32} />
           ) : (
             icon
           )}

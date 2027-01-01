@@ -123,8 +123,7 @@ export default function ProductDetailPremiumCRMOld({
               <img
                 src="/products/crm/CRM-dashboard.jpg"
                 alt="CRM Dashboard"
-                className="w-full object-contain lg:h-[668px] h-full shadow-2xl"
-              />
+                className="w-full object-contain lg:h-[668px] h-full shadow-2xl" width={1600} height={1049} />
             </div>
           </div>
         </motion.div>
@@ -140,8 +139,7 @@ export default function ProductDetailPremiumCRMOld({
                 <img
                   src="/products/crm/Leads-management.jpg"
                   alt="CRM Dashboard"
-                  className="w-full h-auto object-cover"
-                />
+                  className="w-full h-auto object-cover" width={1600} height={1049} />
               </div>
               {/* Decorative elements */}
               <div className="absolute -top-6 -left-6 w-32 h-32 bg-[#0EA5E9] opacity-10 rounded-full blur-3xl"></div>
@@ -582,8 +580,7 @@ function CRMFeatureSection() {
                   <img
                     src={activeFeature.image}
                     alt={activeFeature.label}
-                    className="w-full h-full object-contain bg-white"
-                  />
+                    className="w-full h-full object-contain bg-white" width={1200} height={800} />
                 </motion.div>
               </AnimatePresence>
             </div>
@@ -661,8 +658,7 @@ function CRMFeatureSection() {
                 <img
                   src={activeFeature.image}
                   alt={activeFeature.label}
-                  className="w-full h-auto object-contain"
-                />
+                  className="w-full h-auto object-contain" width={1200} height={800} />
               </motion.div>
             </AnimatePresence>
           </div>
@@ -738,8 +734,7 @@ function CRMFeatureSection() {
                           <img
                             src={feature.image}
                             alt={feature.label}
-                            className="w-full h-auto object-contain"
-                          />
+                            className="w-full h-auto object-contain" width={1200} height={800} />
                         </div>
                         <p className="text-sm text-gray-600 leading-relaxed">
                           {feature.desc}

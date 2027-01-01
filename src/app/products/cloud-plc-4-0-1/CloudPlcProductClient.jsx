@@ -225,8 +225,7 @@ export default function CloudPlcProductClient() {
                   alt="Cloud PLC 4.0 Unit"
                   className="w-full h-auto object-contain sm:max-h-full sm:max-w-full sm:w-auto"
                   loading="eager"
-                  decoding="async"
-                />
+                  decoding="async" width={1600} height={1273} />
               </div>
 
               <div className="mt-auto pt-5 sm:pt-6 w-full flex flex-col items-center gap-3">

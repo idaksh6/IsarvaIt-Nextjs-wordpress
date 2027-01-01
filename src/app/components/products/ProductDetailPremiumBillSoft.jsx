@@ -87,8 +87,7 @@ function ThemeSlider({ onImageClick }) {
               src={`/products/billsoft-v2/${themes[currentIndex].img}`}
               alt={themes[currentIndex].name}
               className="w-full h-full object-cover"
-              loading="eager"
-            />
+              loading="eager" width={1200} height={800} />
 
 
 
@@ -640,8 +639,7 @@ export default function ProductDetailPremiumBillSoft({
                         <img
                           src={bannerImages[bannerIdx].desktop}
                           alt="Isarva BillSoft Banner"
-                          className="w-full h-full transition-all duration-500 relative z-10 object-contain"
-                        />
+                          className="w-full h-full transition-all duration-500 relative z-10 object-contain" width={1200} height={800} />
                       </picture>
                       {bannerIdx === 0 && <div className="absolute inset-0 bg-gradient-to-tr from-sky-900/5 to-transparent pointer-events-none" />}
                     </div>
@@ -649,7 +647,7 @@ export default function ProductDetailPremiumBillSoft({
                     {/* Floating Sales Invoice Dashboard */}
                     {bannerIdx === 0 && (
                       <div className="hidden lg:block absolute bottom-2 left-4 lg:-bottom-6 lg:-left-6 w-[55%] lg:w-[280px] h-[50%] lg:h-[280px] image-card wp-float2 shadow-[0_30px_60px_-15px_rgba(0,0,0,0.3)] border-2 sm:border-4 border-white transform -rotate-3 hover:rotate-0 hover:scale-105 transition-all duration-500 bg-white z-20 p-2">
-                        <img src="/products/billsoft-v2/herosection_image_2.png" alt="Sales Invoice Dashboard" className="w-full h-full object-contain" />
+                        <img src="/products/billsoft-v2/herosection_image_2.png" alt="Sales Invoice Dashboard" className="w-full h-full object-contain" width={770} height={707} />
                       </div>
                     )}
 
@@ -834,8 +832,7 @@ export default function ProductDetailPremiumBillSoft({
                                   key={activeContent.images ? activeContent.images[activeInnerTab].src : activeContent.image}
                                   src={activeContent.images ? activeContent.images[activeInnerTab].src : activeContent.image}
                                   alt={activeContent.title}
-                                  className="w-full h-full object-contain transition-opacity duration-300"
-                                />
+                                  className="w-full h-full object-contain transition-opacity duration-300" width={1200} height={800} />
                               </div>
                               <div className="absolute inset-0 z-20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/5 backdrop-blur-[1px]">
                                 <div className={`bg-white/90 backdrop-blur-sm ${TAB_THEMES[activeTab].text} p-4 rounded-full shadow-2xl`}>
@@ -918,8 +915,7 @@ export default function ProductDetailPremiumBillSoft({
                                     key={activeContent.images ? activeContent.images[activeInnerTab].src : activeContent.image}
                                     src={activeContent.images ? activeContent.images[activeInnerTab].src : activeContent.image}
                                     alt={activeContent.title}
-                                    className="w-full h-full object-contain transition-opacity duration-300"
-                                  />
+                                    className="w-full h-full object-contain transition-opacity duration-300" width={1200} height={800} />
                                 </div>
                                 <div className="absolute inset-0 z-20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/5 backdrop-blur-[1px]">
                                   <div className={`bg-white/90 backdrop-blur-sm ${TAB_THEMES[activeTab].text} p-4 rounded-full shadow-2xl`}>
@@ -958,15 +954,13 @@ export default function ProductDetailPremiumBillSoft({
                             <img
                               src="/products/billsoft/what_billsoft_covers.webp"
                               alt="What BillSoft Covers"
-                              className="w-full h-auto object-cover"
-                            />
+                              className="w-full h-auto object-cover" width={1376} height={768} />
                           </div>
                           <div className="lg:hidden relative w-full overflow-hidden rounded-[2rem]">
                             <img
                               src="/products/billsoft/what_billsoft_covers_mobile_view.webp"
                               alt="What BillSoft Covers"
-                              className="w-full h-auto object-cover"
-                            />
+                              className="w-full h-auto object-cover" width={852} height={1846} />
                           </div>
                         </div>
                       </div>
@@ -1227,8 +1221,7 @@ export default function ProductDetailPremiumBillSoft({
                   <img
                     src={selectedImage}
                     alt="Enlarged view"
-                    className="w-full h-auto object-contain max-h-[85vh]"
-                  />
+                    className="w-full h-auto object-contain max-h-[85vh]" width={1200} height={800} />
                 </div>
 
                 <div className="mt-6 text-white text-center">
@@ -1429,8 +1422,7 @@ function ModuleImageSlider({ images, accentColor, badgeText, badgeIcon, onImageC
           key={idx}
           src={images[idx]}
           alt={badgeText}
-          className="w-full h-auto object-contain"
-        />
+          className="w-full h-auto object-contain" width={1200} height={800} />
       </div>
       {/* Badge */}
       <div className={`absolute top-4 left-4 z-20 flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/90 backdrop-blur-md shadow-md border ${accentColor.border}`}>
@@ -1946,8 +1938,7 @@ function BillsoftFeatureSection() {
                   <img
                     src={activeFeature.image}
                     alt={activeFeature.label}
-                    className="w-full h-full object-contain rounded-xl"
-                  />
+                    className="w-full h-full object-contain rounded-xl" width={1200} height={800} />
                 </motion.div>
               </AnimatePresence>
             </div>
@@ -2020,8 +2011,7 @@ function BillsoftFeatureSection() {
                           <img
                             src={feature.image}
                             alt={feature.label}
-                            className="w-full h-auto object-contain"
-                          />
+                            className="w-full h-auto object-contain" width={1200} height={800} />
                         </div>
                          <p className="font-sans font-medium text-gray-500 text-sm leading-relaxed">
                           {feature.desc}

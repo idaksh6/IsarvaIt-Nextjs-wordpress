@@ -178,16 +178,14 @@ const WebsiteMaintenanceCaseStudies = () => {
                   <img
                     src={study.image}
                     alt={`Site maintained: ${study.url}`}
-                    className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
-                  />
+                    className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" width={1200} height={800} />
                   {study.flag && study.country && (
                     <div className="absolute top-4 right-4 bg-black rounded shadow-md overflow-hidden border-2 border-black">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={study.flag}
                         alt={study.country}
-                        className="w-8 h-auto object-cover"
-                      />
+                        className="w-8 h-auto object-cover" width={1200} height={800} />
                     </div>
                   )}
                 </div>

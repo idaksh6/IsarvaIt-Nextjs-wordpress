@@ -285,12 +285,12 @@ export default function WordPressDevelopmentPremiumStaging({ service, servicesDa
 
                 <div className="relative h-[300px] sm:h-[450px] lg:h-[600px] w-full px-4 sm:px-0">
                   <div className="absolute top-0 right-4 lg:right-0 w-[80%] lg:w-[500px] h-[80%] lg:h-[500px] image-card image-3d-card z-10 border-4 sm:border-8 border-white shadow-2xl">
-                    <img src="/wp_hero_aurora.png" alt="WordPress Engineering" className="w-full h-full object-cover" />
+                    <img src="/wp_hero_aurora.png" alt="WordPress Engineering" className="w-full h-full object-cover" width={1024} height={1024} />
                     <div className="absolute inset-0 bg-gradient-to-tr from-blue-900/10 to-transparent" />
                   </div>
 
                   <div className="absolute bottom-2 left-4 lg:-bottom-6 lg:-left-6 w-[55%] lg:w-[250px] h-[50%] lg:h-[280px] image-card wp-float2 z-20 shadow-[0_30px_60px_-15px_rgba(0,0,0,0.3)] border-2 sm:border-4 border-white transform -rotate-3 hover:rotate-0 transition-transform duration-500">
-                    <img src="/wp_hero_floating_new.webp" alt="Code Quality" className="w-full h-full object-cover" />
+                    <img src="/wp_hero_floating_new.webp" alt="Code Quality" className="w-full h-full object-cover" width={1024} height={1024} />
                   </div>
 
                   {/* Floating Tech Tag */}
@@ -741,7 +741,7 @@ export default function WordPressDevelopmentPremiumStaging({ service, servicesDa
                 </p>
 
                 <div className="mb-10 rounded-[48px] overflow-hidden shadow-2xl border-8 border-white float-animation relative group">
-                  <img src="/wp_growth_clear_light_primary.webp" alt="Enterprise Dashboard" className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105" />
+                  <img src="/wp_growth_clear_light_primary.webp" alt="Enterprise Dashboard" className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105" width={1024} height={1024} />
                   <div className="absolute inset-0 bg-white/10 group-hover:bg-transparent transition-colors duration-500" />
                 </div>
 
@@ -766,7 +766,7 @@ export default function WordPressDevelopmentPremiumStaging({ service, servicesDa
               <div className="relative">
                 <div className="absolute -inset-4 bg-emerald-100/50 blur-3xl rounded-full" />
                 <div className="relative rounded-[56px] overflow-hidden shadow-3xl border-8 border-white">
-                  <img src="/wp_growth_secondary_light.webp" alt="Enterprise Scalability" className="w-full h-full object-cover" />
+                  <img src="/wp_growth_secondary_light.webp" alt="Enterprise Scalability" className="w-full h-full object-cover" width={1024} height={1024} />
                   <div className="absolute inset-0 bg-white/10 group-hover:bg-transparent transition-colors duration-500" />
                   <div className="absolute bottom-8 left-8 right-8 text-gray-900">
                     <p className="text-2xl font-black mb-2 leading-tight">Scale Without Limits</p>
@@ -856,7 +856,7 @@ export default function WordPressDevelopmentPremiumStaging({ service, servicesDa
               <div className="relative order-1 lg:order-2">
                 <div className="absolute -inset-4 bg-sky-100/50 blur-3xl rounded-full animate-pulse" />
                 <div className="relative rounded-[56px] overflow-hidden shadow-3xl aspect-square border-8 border-white group bg-slate-50">
-                  <img src="/wp_process_launch_new.png" alt="Supercharged AI" className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-95" />
+                  <img src="/wp_process_launch_new.png" alt="Supercharged AI" className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-95" width={1024} height={1024} />
                   <div className="absolute inset-0 bg-white/20 group-hover:bg-transparent transition-colors duration-500" />
                 </div>
               </div>
@@ -880,7 +880,7 @@ export default function WordPressDevelopmentPremiumStaging({ service, servicesDa
         <section className="py-12 lg:py-16 bg-white">
           <div className="max-w-7xl mx-auto px-6 sm:px-12">
             <div className="relative rounded-[56px] overflow-hidden shadow-3xl h-[500px] lg:h-[600px]">
-              <img src="/wp_process_team_new.png" alt="Team" className="w-full h-full object-cover" />
+              <img src="/wp_process_team_new.png" alt="Team" className="w-full h-full object-cover" width={1024} height={1024} />
               <div className="absolute inset-0 bg-gradient-to-r from-blue-950/95 via-blue-900/70 to-transparent transition-all duration-700 flex items-center">
                 <div className="px-10 lg:px-24 max-w-2xl text-left">
                   <h2 className="text-white mb-6 capitalize">Your Trusted Development Partner</h2>

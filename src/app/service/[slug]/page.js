@@ -370,8 +370,7 @@ export default async function ServiceDetailPage({ params }) {
                     <img
                       src={service.heroImage || "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=1200&fit=crop&q=80"}
                       alt={service.title}
-                      className="w-full h-full object-cover"
-                    />
+                      className="w-full h-full object-cover" width={96} height={96} />
                     {/* Overlay gradient */}
                     <div className={`absolute inset-0 ${isAmc ? "bg-gradient-to-t from-emerald-900/10 via-transparent to-transparent" : "bg-gradient-to-t from-emerald-900/20 via-transparent to-transparent"}`}></div>
                     {isAmc && (

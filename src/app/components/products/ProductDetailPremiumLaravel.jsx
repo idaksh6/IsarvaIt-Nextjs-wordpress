@@ -285,8 +285,7 @@ export default function ProductDetailPremiumLaravel({
               <img
                 src="/products/laravel/laravel_dashboard.png"
                 alt="Custom Laravel application development dashboard by Isarva Infotech India"
-                className="lv-main-graphic"
-              />
+                className="lv-main-graphic" width={1024} height={1024} />
               <div className="lv-visual-badge lv-badge-speed">
                 <div className="lv-badge-icon">
                   <Bolt className="w-5 h-5" />
@@ -383,8 +382,7 @@ export default function ProductDetailPremiumLaravel({
               <img
                 src="/products/laravel/figma_to_laravel.webp"
                 alt="Custom requirements to custom Laravel software"
-                className="lv-figma-main-img"
-              />
+                className="lv-figma-main-img" width={1024} height={1024} />
             </div>
           </div>
           <div className="lv-figma-features">

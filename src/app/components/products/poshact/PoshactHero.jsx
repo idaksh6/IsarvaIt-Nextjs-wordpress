@@ -181,8 +181,7 @@ export default function PoshactHero({ onJumpToModule, onRequestDemo }) {
                         alt={`${s.label} preview`}
                         className={`hero-slide${i === current ? " is-active" : ""}`}
                         loading={i === 0 ? "eager" : "lazy"}
-                        decoding="async"
-                      />
+                        decoding="async" width={1200} height={800} />
                     ))}
                   </div>
                 </div>

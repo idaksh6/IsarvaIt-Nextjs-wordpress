@@ -20,7 +20,7 @@ import JsonLd from "./components/JsonLd";
 
 const _homeMeta = generateSEOMetadata({
   title: "Web & Software Development Company in Mangalore",
-  description: "Isarva Infotech builds websites, mobile apps, ERP, CRM and HRMS software for businesses in Mangalore, across India and overseas. Talk to our experts.",
+  description: "Web, mobile, ERP, CRM & HRMS software built in Mangalore by Isarva Infotech. Serving India and worldwide — request a free quote.",
   keywords: [
     "project management software",
     "project management application",

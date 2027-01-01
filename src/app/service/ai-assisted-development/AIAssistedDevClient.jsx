@@ -418,16 +418,14 @@ export default function AIAssistedDevClient() {
                   <img
                     src="/Services/ai-assisted-development/trinaya-desktop-hero.webp"
                     alt="Homepage of a website delivered with AI-assisted development"
-                    className="w-full h-auto block"
-                  />
+                    className="w-full h-auto block" width={1440} height={900} />
                 </div>
 
                 <div className="hidden md:block aid-float absolute -bottom-8 -left-6 w-[110px] lg:w-[130px] rounded-2xl overflow-hidden border-[5px] border-gray-900 bg-white shadow-2xl">
                   <img
                     src="/Services/ai-assisted-development/trinaya-mobile.png"
                     alt="The same website on a mobile phone"
-                    className="w-full h-auto block"
-                  />
+                    className="w-full h-auto block" width={390} height={844} />
                 </div>
 
                 <div className="hidden sm:flex absolute -top-5 -right-3 items-center gap-2.5 bg-white rounded-xl px-4 py-2.5 shadow-xl">
@@ -480,8 +478,7 @@ export default function AIAssistedDevClient() {
                     <img
                       src="/ui_design_screen_hero_1773850368381.png"
                       alt="Approved website designs on a studio display"
-                      className="w-full h-[320px] sm:h-[420px] lg:h-[520px] object-cover block"
-                    />
+                      className="w-full h-[320px] sm:h-[420px] lg:h-[520px] object-cover block" width={1200} height={800} />
                     <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6 bg-gradient-to-t from-emerald-950/90 to-transparent">
                       <div className="text-xs font-bold uppercase tracking-[.18em] text-emerald-300">What we build</div>
                       <div className="text-white font-display font-semibold text-lg mt-1">Designs that become dependable websites</div>
@@ -584,8 +581,7 @@ export default function AIAssistedDevClient() {
                   <img
                     src="/Services/ai-assisted-development/trinaya-desktop-services.webp"
                     alt="Services and blog sections of the Trinaya Group website"
-                    className="w-full h-auto block lg:flex-1 lg:min-h-0 lg:object-cover lg:object-top"
-                  />
+                    className="w-full h-auto block lg:flex-1 lg:min-h-0 lg:object-cover lg:object-top" width={1440} height={900} />
                 </div>
               </Reveal>
 
@@ -595,8 +591,7 @@ export default function AIAssistedDevClient() {
                     <img
                       src="/Services/ai-assisted-development/trinaya-mobile.png"
                       alt="Trinaya Group website on a mobile phone"
-                      className="w-full h-auto block"
-                    />
+                      className="w-full h-auto block" width={390} height={844} />
                   </div>
                   <div className="aid-card p-6">
                     <div className="text-xs font-bold uppercase tracking-[.18em] text-emerald-700 mb-4">The outcome</div>

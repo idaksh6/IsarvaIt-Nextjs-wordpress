@@ -115,8 +115,7 @@ export default function ProductDetailPremiumSupport({
               <img
                 src="/products/support/Support-dashboard-img-1.jpg"
                 alt="Support Dashboard Preview"
-                className="w-full object-contain lg:h-[668px] h-full shadow-2xl"
-              />
+                className="w-full object-contain lg:h-[668px] h-full shadow-2xl" width={1600} height={1049} />
             </div>
           </div>
         </motion.div>
@@ -132,8 +131,7 @@ export default function ProductDetailPremiumSupport({
                 <img
                   src="/products/support/Ticket-management.jpg"
                   alt="Support Application Dashboard"
-                  className="w-full h-auto object-cover"
-                />
+                  className="w-full h-auto object-cover" width={1600} height={1049} />
               </div>
               {/* Decorative elements */}
               <div className="absolute -top-6 -left-6 w-32 h-32 bg-[#9333EA] opacity-10 rounded-full blur-3xl"></div>
@@ -783,8 +781,7 @@ function SupportFeatureSection() {
                   <img
                     src={activeFeature.image}
                     alt={activeFeature.label}
-                    className="w-full h-full object-contain bg-white"
-                  />
+                    className="w-full h-full object-contain bg-white" width={1200} height={800} />
                 </motion.div>
               </AnimatePresence>
             </div>
@@ -863,8 +860,7 @@ function SupportFeatureSection() {
                 <img
                   src={activeFeature.image}
                   alt={activeFeature.label}
-                  className="w-full h-auto object-contain"
-                />
+                  className="w-full h-auto object-contain" width={1200} height={800} />
               </motion.div>
             </AnimatePresence>
           </div>
@@ -940,8 +936,7 @@ function SupportFeatureSection() {
                           <img
                             src={feature.image}
                             alt={feature.label}
-                            className="w-full h-auto object-contain bg-white"
-                          />
+                            className="w-full h-auto object-contain bg-white" width={1200} height={800} />
                         </div>
                         <p className="text-[#6b7280] text-[13px] leading-relaxed m-0">
                           {feature.desc}

@@ -81,8 +81,7 @@ const WebsiteMaintenanceServices = () => {
                   <img 
                     src={service.icon} 
                     alt={service.title} 
-                    className="w-[80px] h-auto object-contain"
-                  />
+                    className="w-[80px] h-auto object-contain" width={48} height={48} />
                 </div>
                 
                 <h3 className="mb-4">

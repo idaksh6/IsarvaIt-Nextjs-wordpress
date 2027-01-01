@@ -60,7 +60,7 @@ export default function BenefitItem({ benefit, index, centered = false }) {
             <div className="absolute inset-0 bg-gradient-to-tr from-white/0 to-white/30"></div>
             <div className="relative z-10">
               {typeof benefit === 'object' && benefit.icon ? (
-                <img src={benefit.icon} alt={benefit.title || "Benefit Icon"} className="w-8 h-8 object-contain" />
+                <img src={benefit.icon} alt={benefit.title || "Benefit Icon"} className="w-8 h-8 object-contain" width={32} height={32} />
               ) : (
                 icon
               )}

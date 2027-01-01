@@ -8,8 +8,7 @@ export default function AuthorCard({ author }) {
       <img 
         src={author.avatar} 
         alt={author.name}
-        className="w-24 h-24 rounded-full border-4 border-white shadow-xl"
-      />
+        className="w-24 h-24 rounded-full border-4 border-white shadow-xl" width={96} height={96} />
       <div className="flex-1 text-center md:text-left">
         <h3 className="mb-2 capitalize">
           About {author.name}

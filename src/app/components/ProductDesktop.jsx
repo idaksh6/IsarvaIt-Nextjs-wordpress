@@ -996,8 +996,7 @@ const ProductDesktopCard = ({ product }) => {
           alt={product.name}
           loading="lazy"
           decoding="async"
-          className="w-full h-full object-cover opacity-80"
-        />
+          className="w-full h-full object-cover opacity-80" width={1200} height={800} />
 
         {/* Badges */}
         <div className="absolute top-2 left-2 flex gap-2">
@@ -1066,8 +1065,7 @@ const ProductDetailModal = ({ product, onClose }) => {
             alt={product.name}
             loading="lazy"
             decoding="async"
-            className="w-full h-64 object-cover rounded-lg"
-          />
+            className="w-full h-64 object-cover rounded-lg" width={640} height={256} />
         </div>
         <div>
           <p className="text-gray-700 mb-6 leading-relaxed">{product.short}</p>
@@ -1118,8 +1116,7 @@ const MobileProductCard = ({ product, isLast }) => {
             alt={product.name}
             loading="lazy"
             decoding="async"
-            className="w-full h-full object-cover"
-          />
+            className="w-full h-full object-cover" width={1200} height={800} />
 
           {/* Badge */}
           {isHighlighted && (
@@ -1232,8 +1229,7 @@ const MobileProductModal = ({ product, onClose }) => {
                 alt={product.name}
                 loading="lazy"
                 decoding="async"
-                className="w-full h-full object-cover"
-              />
+                className="w-full h-full object-cover" width={1200} height={800} />
 
               {/* Gradient overlay for better text readability */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
@@ -1309,8 +1305,7 @@ function ProductCard({ product }) {
           alt={product.name}
           loading="lazy"
           decoding="async"
-          className="w-full h-full object-cover opacity-90"
-        />
+          className="w-full h-full object-cover opacity-90" width={1200} height={800} />
 
         {/* Subtle gradient overlay to make image blend into white card */}
         <div className="absolute inset-0 bg-gradient-to-t from-white via-white/5 to-transparent opacity-100" />

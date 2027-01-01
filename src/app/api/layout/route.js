@@ -149,7 +149,7 @@ function buildHeader() {
             <div class="bg-white/95 backdrop-blur-xl rounded-[2.5rem] shadow-2xl border border-gray-100 p-8 flex gap-8">
               <a href="${SITE_URL}/about" class="group/featured w-[280px] bg-gradient-to-br from-emerald-50 to-lime-50 rounded-3xl p-6 relative overflow-hidden hover:shadow-lg transition-all duration-300 flex flex-col">
                 <div class="absolute inset-0 opacity-10 group-hover/featured:scale-110 transition-transform duration-700">
-                  <img src="${SITE_URL}/agency_office_studio_premium_1773850105446.png" class="w-full h-full object-cover" alt="Isarva team collaboration workspace" loading="lazy" />
+                  <img src="${SITE_URL}/agency_office_studio_premium_1773850105446.png" class="w-full h-full object-cover" alt="Isarva team collaboration workspace" width="640" height="640" loading="lazy" />
                 </div>
                 <div class="relative z-10 flex flex-col h-full">
                   <h3 class="text-xl font-bold text-gray-900 mb-4">About Isarva</h3>

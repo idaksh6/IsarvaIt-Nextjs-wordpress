@@ -234,8 +234,7 @@ export default function PoshactModuleExplorer({ jumpModuleId }) {
                       alt={`${active.name} screenshot`}
                       className={`stage-img ${switching ? "is-switching" : ""}`}
                       loading="lazy"
-                      decoding="async"
-                    />
+                      decoding="async" width={1200} height={800} />
                     <div className="absolute inset-0 bg-gradient-to-t from-indigo-900/25 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition flex items-end justify-center pb-4">
                       <span className="rounded-full bg-white/95 backdrop-blur px-4 py-2 text-xs text-slate-700 font-medium border border-slate-200 shadow-sm inline-flex items-center gap-2">
                         <Search className="w-3.5 h-3.5 text-indigo-600" />
@@ -310,8 +309,7 @@ export default function PoshactModuleExplorer({ jumpModuleId }) {
             src={active.image}
             alt={`${active.name} full screenshot`}
             className="max-w-full max-h-[90vh] w-auto h-auto rounded-xl shadow-2xl object-contain relative z-[1]"
-            onClick={(e) => e.stopPropagation()}
-          />
+            onClick={(e) => e.stopPropagation()} width={1200} height={800} />
         </div>
       )}
     </section>

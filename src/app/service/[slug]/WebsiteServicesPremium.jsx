@@ -542,8 +542,7 @@ export default function WebsiteServicesPremium({ service, servicesData }) {
                   <img
                     src="/website_services_hero.png"
                     alt="Premium Website Services by Isarva"
-                    className="w-full h-[480px] lg:h-[520px] object-cover"
-                  />
+                    className="w-full h-[480px] lg:h-[520px] object-cover" width={1200} height={800} />
                   <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/10 via-transparent to-transparent" />
                   <div className="absolute bottom-6 left-6 float-badge rounded-2xl px-5 py-3">
                     <div className="flex items-center gap-3">
@@ -608,8 +607,7 @@ export default function WebsiteServicesPremium({ service, servicesData }) {
                     <img
                       src="/website_redesign_service.png"
                       alt="Website Redesign Service — Before & After"
-                      className="w-full object-cover rounded-3xl"
-                    />
+                      className="w-full object-cover rounded-3xl" width={1200} height={800} />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent rounded-3xl" />
                   </div>
 
@@ -770,8 +768,7 @@ export default function WebsiteServicesPremium({ service, servicesData }) {
                     <img
                       src={subServices[activeTab].image}
                       alt={subServices[activeTab].title}
-                      className="w-full object-cover transition-all duration-500"
-                    />
+                      className="w-full object-cover transition-all duration-500" width={1200} height={800} />
                   </div>
                 </div>
               </div>
@@ -943,8 +940,7 @@ export default function WebsiteServicesPremium({ service, servicesData }) {
               <img
                 src="/web_process_team.png"
                 alt="Isarva Website Development Team"
-                className="w-full h-[480px] object-cover"
-              />
+                className="w-full h-[480px] object-cover" width={1200} height={800} />
               {/* Overlay with info */}
               <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/60 flex items-center lg:text-left text-center">
                 <div className="px-10 lg:px-16 max-w-xl team-info-container">
@@ -1091,8 +1087,7 @@ export default function WebsiteServicesPremium({ service, servicesData }) {
               <img
                 src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1400&h=500&fit=crop&q=80"
                 alt="Website performance results and analytics"
-                className="w-full h-64 lg:h-80 object-cover"
-              />
+                className="w-full h-64 lg:h-80 object-cover" width={96} height={96} />
               <div className="absolute inset-0 bg-gradient-to-r from-emerald-900/70 via-emerald-800/50 to-emerald-800/50 flex items-center">
                 <div className="px-10 lg:px-16">
                   <p className="text-emerald-300 text-sm font-bold capitalize tracking-widest mb-3">

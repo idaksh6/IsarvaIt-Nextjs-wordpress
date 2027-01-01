@@ -431,8 +431,7 @@ function SupportFeatureSection({ onImageClick }) {
                   <img
                     src={activeFeature.image}
                     alt={activeFeature.label}
-                    className="w-full h-full object-contain bg-white"
-                  />
+                    className="w-full h-full object-contain bg-white" width={1200} height={800} />
                 </motion.div>
               </AnimatePresence>
             </div>
@@ -510,8 +509,7 @@ function SupportFeatureSection({ onImageClick }) {
                 <img
                   src={activeFeature.image}
                   alt={activeFeature.label}
-                  className="w-full h-auto object-contain"
-                />
+                  className="w-full h-auto object-contain" width={1200} height={800} />
               </motion.div>
             </AnimatePresence>
           </div>
@@ -587,8 +585,7 @@ function SupportFeatureSection({ onImageClick }) {
                           <img
                             src={feature.image}
                             alt={feature.label}
-                            className="w-full h-auto object-contain bg-white"
-                          />
+                            className="w-full h-auto object-contain bg-white" width={1200} height={800} />
                         </div>
                         <p className="text-[#6b7280] text-[13px] leading-relaxed m-0">
                           {feature.desc}
@@ -1009,8 +1006,7 @@ function ReportsSection({ onImageClick }) {
                         <img
                           src={d.image}
                           alt={d.title}
-                          className="w-full h-auto object-cover transition-transform duration-700 group-hover/img:scale-[1.03]"
-                        />
+                          className="w-full h-auto object-cover transition-transform duration-700 group-hover/img:scale-[1.03]" width={1200} height={800} />
 
                         {/* Corner Zoom Indicator (Mobile only) */}
                         <div className="lg:hidden absolute top-3 right-3 z-20 bg-white/90 backdrop-blur-md p-2 rounded-xl shadow-lg border border-purple-50 flex items-center gap-1.5 active:scale-95 transition-transform">
@@ -1130,8 +1126,7 @@ function AnalyticsSection({ onImageClick }) {
                       <img
                         src={analyticsData[activeAnalysisIdx].image}
                         alt={analyticsData[activeAnalysisIdx].title}
-                        className="w-full h-auto object-contain"
-                      />
+                        className="w-full h-auto object-contain" width={1200} height={800} />
                     </motion.div>
                   </AnimatePresence>
                 </div>
@@ -1291,8 +1286,7 @@ function BrandMark({ size = "md", layout = "horizontal" }) {
         <img
           src="/Favicon.png"
           alt="Isarva Logo"
-          className={`${dims} object-contain mb-1 shrink-0`}
-        />
+          className={`${dims} object-contain mb-1 shrink-0`} width={64} height={64} />
         <h2 className="leading-none">
           <span className={`block font-black text-[#349f48] ${size === "xs" ? "text-base" : size === "sm" ? "text-lg md:text-xl" : "text-3xl"} tracking-tight`}>
             AMC
@@ -1310,8 +1304,7 @@ function BrandMark({ size = "md", layout = "horizontal" }) {
       <img
         src="/Favicon.png"
         alt="Isarva Logo"
-        className={`${dims} object-contain shrink-0`}
-      />
+        className={`${dims} object-contain shrink-0`} width={64} height={64} />
       <h2 className="leading-none">
         <span className={`block font-black text-[#349f48] ${size === "xs" ? "text-sm" : size === "sm" ? "text-base" : "text-xl sm:text-2xl"} tracking-tight`}>
           AMC
@@ -2010,8 +2003,7 @@ function AmcModuleOverviewSection() {
                   <img
                     src="/products/support/amc_calendar.svg"
                     alt="AMC Calendar"
-                    className="w-20 h-20 object-contain shrink-0 filter drop-shadow-[0_8px_16px_rgba(0,0,0,0.15)]"
-                  />
+                    className="w-20 h-20 object-contain shrink-0 filter drop-shadow-[0_8px_16px_rgba(0,0,0,0.15)]" width={160} height={160} />
                   <p className="text-[10.5px] text-slate-600 font-extrabold leading-snug">
                     Timebar visually tracks AMC timeline with exact start, end dates, progress % and days left.
                   </p>
@@ -2437,8 +2429,7 @@ export default function ProductDetailPremiumSupportStaging({
               <img
                 src="/products/support/support_dashboard_img_1.jpg"
                 alt="Support Dashboard Preview"
-                className="w-full object-contain lg:h-[668px] h-full shadow-2xl transition-transform duration-700 group-hover/hero:scale-[1.02]"
-              />
+                className="w-full object-contain lg:h-[668px] h-full shadow-2xl transition-transform duration-700 group-hover/hero:scale-[1.02]" width={1600} height={1049} />
               <div className="absolute inset-0 bg-black/0 group-hover/hero:bg-black/5 transition-colors"></div>
             </div>
           </div>
@@ -2510,8 +2501,7 @@ export default function ProductDetailPremiumSupportStaging({
                 <img
                   src="/products/support/Project info graphicsnew.webp"
                   alt="ISS Workflow Desktop"
-                  className="w-full h-auto rounded-[2rem]"
-                />
+                  className="w-full h-auto rounded-[2rem]" width={1600} height={900} />
               </div>
             </motion.div>
 
@@ -2527,8 +2517,7 @@ export default function ProductDetailPremiumSupportStaging({
                 <img
                   src="/products/support/iss_flow_pm_mobile.webp"
                   alt="ISS Project Management Flow"
-                  className="w-full h-auto rounded-2xl"
-                />
+                  className="w-full h-auto rounded-2xl" width={682} height={1024} />
               </motion.div>
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
@@ -2540,8 +2529,7 @@ export default function ProductDetailPremiumSupportStaging({
                 <img
                   src="/products/support/iss_flow_ticket_mobile.webp"
                   alt="ISS Ticket Management Flow"
-                  className="w-full h-auto rounded-2xl"
-                />
+                  className="w-full h-auto rounded-2xl" width={682} height={1024} />
               </motion.div>
             </div>
           </div>
@@ -2561,8 +2549,7 @@ export default function ProductDetailPremiumSupportStaging({
                 <img
                   src="/products/support/ticket_management.jpg"
                   alt="Support Application Dashboard"
-                  className="w-full h-auto object-cover transition-transform duration-500 group-hover/img:scale-105"
-                />
+                  className="w-full h-auto object-cover transition-transform duration-500 group-hover/img:scale-105" width={1600} height={1049} />
                 <div className="absolute inset-0 bg-black/0 group-hover/img:bg-black/5 transition-colors"></div>
               </div>
               {/* Decorative elements */}
@@ -2781,8 +2768,7 @@ export default function ProductDetailPremiumSupportStaging({
               <img
                 src={lightboxImage}
                 alt="Popup Preview"
-                className="max-w-full max-h-[90vh] object-contain cursor-default"
-              />
+                className="max-w-full max-h-[90vh] object-contain cursor-default" width={1200} height={800} />
               <button
                 onClick={() => setLightboxImage(null)}
                 className="absolute top-4 right-4 w-10 h-10 bg-white/10 hover:bg-white/20 text-white rounded-full flex items-center justify-center transition-colors group"

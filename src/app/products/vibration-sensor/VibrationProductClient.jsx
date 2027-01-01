@@ -169,8 +169,7 @@ export default function VibrationProductClient() {
                   alt="Industrial Vibration & Temperature Sensor Probe Unit"
                   className="w-full h-[200px] sm:h-auto object-contain max-h-[200px] sm:max-h-[360px] lg:max-h-[400px] mx-auto rounded-xl"
                   loading="eager"
-                  decoding="async"
-                />
+                  decoding="async" width={1200} height={800} />
               </div>
 
               <div className="mt-auto pt-5 sm:pt-6 w-full flex flex-col items-center gap-3">
@@ -230,8 +229,7 @@ export default function VibrationProductClient() {
                       src={item.image}
                       alt={item.title}
                       className="max-h-full max-w-full w-auto h-auto object-contain mx-auto rounded-xl"
-                      loading="lazy"
-                    />
+                      loading="lazy" width={1200} height={800} />
                   </div>
                 </div>
 
@@ -272,8 +270,7 @@ export default function VibrationProductClient() {
               src={systemArchitecture.image}
               alt="Vibration Sensor Architecture Diagram"
               className="w-full h-auto object-contain max-h-[550px] mx-auto rounded-xl"
-              loading="lazy"
-            />
+              loading="lazy" width={1200} height={800} />
             <p className="mt-6 text-center text-xs sm:text-sm text-slate-500 font-medium max-w-3xl mx-auto">
               {systemArchitecture.description}
             </p>
@@ -312,8 +309,7 @@ export default function VibrationProductClient() {
                   src={benefitsData.image}
                   alt="Industrial Vibration & Temperature Diagnostics"
                   className="w-full h-auto object-contain max-h-[420px] mx-auto rounded-xl"
-                  loading="lazy"
-                />
+                  loading="lazy" width={1200} height={800} />
               </div>
             </div>
           </div>
@@ -370,8 +366,7 @@ export default function VibrationProductClient() {
                   <img
                     src={info.image}
                     alt={info.title}
-                    className="max-h-full max-w-full object-contain"
-                  />
+                    className="max-h-full max-w-full object-contain" width={1200} height={800} />
                 </div>
                 <h3 className="text-lg font-bold text-slate-900 mb-2">{info.title}</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">{info.description}</p>

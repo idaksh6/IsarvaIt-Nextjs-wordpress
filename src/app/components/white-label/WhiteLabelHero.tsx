@@ -100,8 +100,7 @@ const WhiteLabelHero = ({ onContact }: { onContact: () => void }) => {
               <img
                 src="/white_label_handshake.webp"
                 alt="White-Label Agency Partnership"
-                className="w-full h-full object-cover aspect-[4/3]"
-              />
+                className="w-full h-full object-cover aspect-[4/3]" width={1024} height={1024} />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none" />
             </motion.div>
 

@@ -153,8 +153,7 @@ export default function ProductDetailPremium({
               <img
                 src="/products/hrms/Main-img.jpg"
                 alt="Dashboard Preview"
-                className="w-full object-contain lg:h-[668px]  h-full shadow-2xl"
-              />
+                className="w-full object-contain lg:h-[668px]  h-full shadow-2xl" width={1600} height={1049} />
             </div>
           </div>
         </motion.div>
@@ -169,8 +168,7 @@ export default function ProductDetailPremium({
                 <img
                   src="/products/hrms/Reporting-&-analytics.jpg"
                   alt="HRMS Dashboard"
-                  className="w-full h-auto object-cover"
-                />
+                  className="w-full h-auto object-cover" width={1600} height={1049} />
               </div>
               {/* Decorative elements */}
               <div className="absolute -top-6 -left-6 w-32 h-32 bg-[#22C55E] opacity-10 rounded-full blur-3xl"></div>
@@ -798,8 +796,7 @@ function FeaturePlaceholder({ feature }) {
         style={{
           maxWidth: "100%",
           maxHeight: "100%",
-        }}
-      />
+        }} width={1200} height={800} />
     </div>
   );
 }
@@ -876,8 +873,7 @@ function HrmsFeatureSection() {
                   <img
                     src={activeFeature.image}
                     alt={activeFeature.label}
-                    className="w-full h-full object-contain bg-white"
-                  />
+                    className="w-full h-full object-contain bg-white" width={1200} height={800} />
                 </motion.div>
               </AnimatePresence>
             </div>
@@ -955,8 +951,7 @@ function HrmsFeatureSection() {
                 <img
                   src={activeFeature.image}
                   alt={activeFeature.label}
-                  className="w-full h-auto object-contain"
-                />
+                  className="w-full h-auto object-contain" width={1200} height={800} />
               </motion.div>
             </AnimatePresence>
           </div>
@@ -1032,8 +1027,7 @@ function HrmsFeatureSection() {
                           <img
                             src={feature.image}
                             alt={feature.label}
-                            className="w-full h-auto object-contain bg-white"
-                          />
+                            className="w-full h-auto object-contain bg-white" width={1200} height={800} />
                         </div>
                         <p className="text-[#6b7280] text-[13px] leading-relaxed m-0">
                           {feature.desc}
@@ -1130,8 +1124,7 @@ function FeatureShowcase() {
                   <img
                     src={slide.img}
                     alt={slide.title}
-                    className="w-full h-auto"
-                  />
+                    className="w-full h-auto" width={1200} height={800} />
                 </div>
                 {isCenter && (
                   <motion.div

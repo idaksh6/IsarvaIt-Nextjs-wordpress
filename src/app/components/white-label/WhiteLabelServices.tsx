@@ -134,8 +134,7 @@ const WhiteLabelServices = () => {
                 <img
                   src={service.image.src}
                   alt={service.title}
-                  className="object-cover group-hover:scale-110 transition-transform duration-700 w-full h-full"
-                />
+                  className="object-cover group-hover:scale-110 transition-transform duration-700 w-full h-full" width={1200} height={800} />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent" />
 
                 <div className="absolute bottom-6 left-10 right-10">

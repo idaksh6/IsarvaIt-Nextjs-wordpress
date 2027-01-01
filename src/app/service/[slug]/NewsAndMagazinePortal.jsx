@@ -210,8 +210,7 @@ export default function NewsAndMagazinePortal({ service, servicesData }) {
                   <img
                     src="/Services/News-portal/Hero-mockup.png"
                     alt="Custom news portal responsive layout mockups on tablet and mobile next to editor dashboard"
-                    className="w-full h-auto object-cover"
-                  />
+                    className="w-full h-auto object-cover" width={1024} height={1024} />
                   <div className="absolute inset-0 bg-gradient-to-t from-violet-950/10 to-transparent" />
                 </div>
 
