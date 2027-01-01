@@ -104,8 +104,7 @@ function HeroSection() {
             className="text-[28px] sm:text-[40px] md:text-[46px] lg:text-[50px] xl:text-[54px] font-extrabold tracking-tight text-[#102A43] leading-[1.12] mb-2.5 sm:mb-3 font-display text-center sm:text-left"
           >
             Web &amp; Software <br />
-            Development Company <br />
-            <span className="text-[#00A86B]">in Mangalore</span>
+            Development Company
           </h1>
 
           {/* Slogan Subheading */}
